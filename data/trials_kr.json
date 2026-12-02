@@ -1,6 +1,130 @@
 {
- "updated": "2026-12-01T10:05:27+00:00",
+ "updated": "2026-12-02T16:57:36+00:00",
  "items": [
+  {
+   "nct": "NCT06973187",
+   "title": "A Study to Evaluate the Safety and Efficacy of Tacabrutideg (BGB-16673) Compared to Pirtobrutinib in Adults With Relapsed/Refractory Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma",
+   "phase": "Phase 3",
+   "status": "모집 중",
+   "sponsor": "BeOne Medicines",
+   "conditions": [
+    "Chronic Lymphocytic Leukemia",
+    "Small Lymphocytic Lymphoma"
+   ],
+   "interventions": [
+    "Tacabrutideg",
+    "Pirtobrutinib"
+   ],
+   "korea": true,
+   "sites": [
+    {
+     "name": "Pusan National University Hospital",
+     "city": "Seogu"
+    },
+    {
+     "name": "Seoul National University Bundang Hospital",
+     "city": "Seongnam-si"
+    },
+    {
+     "name": "Gyeongsang National University Hospital",
+     "city": "Jinju"
+    },
+    {
+     "name": "The Catholic University of Korea, Seoul St Marys Hospital",
+     "city": "SeochoGu"
+    },
+    {
+     "name": "Severance Hospital Yonsei University Health System",
+     "city": "SeodaemunGu"
+    },
+    {
+     "name": "Seoul National University Hospital",
+     "city": "Seoul"
+    }
+   ],
+   "start": "2025-09-04",
+   "updated": "2026-12-02"
+  },
+  {
+   "nct": "NCT06846671",
+   "title": "A Study of Tacabrutideg (BGB-16673) Compared to Investigator's Choice in Participants With Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma Previously Exposed to Both Bruton Tyrosine Kinase (BTK) and B-cell Leukemia/Lymphoma 2 Protein (BCL2) Inhibitors",
+   "phase": "Phase 3",
+   "status": "모집 중",
+   "sponsor": "BeOne Medicines",
+   "conditions": [
+    "CLL",
+    "Chronic Lymphocytic Leukemia",
+    "SLL"
+   ],
+   "interventions": [
+    "Tacabrutideg",
+    "Bendamustine",
+    "Idelalisib",
+    "Rituximab",
+    "Venetoclax"
+   ],
+   "korea": true,
+   "sites": [
+    {
+     "name": "Dong A University Hospital",
+     "city": "Seogu"
+    },
+    {
+     "name": "Kyungpook National University Hospital",
+     "city": "Junggu"
+    },
+    {
+     "name": "National Cancer Center (Korea)",
+     "city": "IlsandongGu GoyangSi"
+    },
+    {
+     "name": "Chonnam National University Hwasun Hospital",
+     "city": "HwasunGun"
+    },
+    {
+     "name": "Samsung Medical Center",
+     "city": "GangnamGu"
+    },
+    {
+     "name": "The Catholic University of Korea, Seoul St Marys Hospital",
+     "city": "SeochoGu"
+    },
+    {
+     "name": "Seoul National University Hospital",
+     "city": "Seoul"
+    }
+   ],
+   "start": "2025-04-10",
+   "updated": "2026-12-01"
+  },
+  {
+   "nct": "NCT07519772",
+   "title": "A Clinical Study of MK-1045 in People With Non-Hodgkin Lymphoma (MK-1045-008)",
+   "phase": "Phase 1/Phase 2",
+   "status": "모집 중",
+   "sponsor": "Merck Sharp & Dohme LLC",
+   "conditions": [
+    "Lymphoma, Non-Hodgkin",
+    "Lymphoma, Follicular",
+    "Lymphoma, Large B-Cell, Diffuse"
+   ],
+   "interventions": [
+    "MK-1045"
+   ],
+   "korea": true,
+   "sites": [
+    {
+     "name": "Seoul National University Hospital ( Site 0800)",
+     "city": "Seoul"
+    },
+    {
+     "name": "The Catholic University of Korea, Yeouido St. Mary's Hospital ( Site 0801)",
+     "city": "Seoul"
+    }
+   ],
+   "start": "2026-05-03",
+   "updated": "2026-12-01"
+  },
   {
    "nct": "NCT06785818",
    "title": "Long-term Follow up Local Registry Study of Kymriah in South Korea",
@@ -64,36 +188,6 @@
    "updated": "2026-11-30"
   },
   {
-   "nct": "NCT07634471",
-   "title": "A Clinical Trial of MK-1045 and Rituximab in People With Follicular Lymphoma (MK-1045-007)",
-   "phase": "Phase 2/Phase 3",
-   "status": "모집 중",
-   "sponsor": "Merck Sharp & Dohme LLC",
-   "conditions": [
-    "Follicular Lymphoma"
-   ],
-   "interventions": [
-    "MK-1045",
-    "Rituximab",
-    "Rituximab biosimilar",
-    "Bendamustine",
-    "Cyclophosphamide",
-    "Vincristine",
-    "Prednisone",
-    "Prednisolone",
-    "Doxorubicin Hydrochloride"
-   ],
-   "korea": true,
-   "sites": [
-    {
-     "name": "Samsung Medical Center ( Site 0801)",
-     "city": "Seoul"
-    }
-   ],
-   "start": "2026-06-22",
-   "updated": "2026-11-30"
-  },
-  {
    "nct": "NCT06943872",
    "title": "A Study to Investigate Progression-Free Survival With Sonrotoclax Plus Obinutuzumab Or Sonrotoclax Plus Rituximab Compared With Venetoclax Plus Rituximab Treatment In Patients With Relapsed and/or Refractory Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (CELESTIAL-RRCLL)",
    "phase": "Phase 3",
@@ -141,6 +235,36 @@
     }
    ],
    "start": "2025-06-11",
+   "updated": "2026-11-30"
+  },
+  {
+   "nct": "NCT07634471",
+   "title": "A Clinical Trial of MK-1045 and Rituximab in People With Follicular Lymphoma (MK-1045-007)",
+   "phase": "Phase 2/Phase 3",
+   "status": "모집 중",
+   "sponsor": "Merck Sharp & Dohme LLC",
+   "conditions": [
+    "Follicular Lymphoma"
+   ],
+   "interventions": [
+    "MK-1045",
+    "Rituximab",
+    "Rituximab biosimilar",
+    "Bendamustine",
+    "Cyclophosphamide",
+    "Vincristine",
+    "Prednisone",
+    "Prednisolone",
+    "Doxorubicin Hydrochloride"
+   ],
+   "korea": true,
+   "sites": [
+    {
+     "name": "Samsung Medical Center ( Site 0801)",
+     "city": "Seoul"
+    }
+   ],
+   "start": "2026-06-22",
    "updated": "2026-11-30"
   },
   {
@@ -199,6 +323,28 @@
    "updated": "2026-11-30"
   },
   {
+   "nct": "NCT05358379",
+   "title": "A Study to Investigate THT140, in Subjects With Advanced Solid Tumors and Lymphoma",
+   "phase": "Phase 1/Phase 2",
+   "status": "모집 중",
+   "sponsor": "Tethra Biosciences Inc.",
+   "conditions": [
+    "Solid Tumor, Adult Lymphoma"
+   ],
+   "interventions": [
+    "THT140"
+   ],
+   "korea": true,
+   "sites": [
+    {
+     "name": "Seoul National University Hospital",
+     "city": "Seoul"
+    }
+   ],
+   "start": "2022-04-14",
+   "updated": "2026-11-27"
+  },
+  {
    "nct": "NCT06392477",
    "title": "A Study to Evaluate the Safety and Activity of SAR448501/DR-0201 in Patients With Relapsed/ Refractory B-Cell Non-Hodgkin Lymphoma",
    "phase": "Phase 1",
@@ -234,28 +380,6 @@
     }
    ],
    "start": "2024-07-08",
-   "updated": "2026-11-27"
-  },
-  {
-   "nct": "NCT05358379",
-   "title": "A Study to Investigate THT140, in Subjects With Advanced Solid Tumors and Lymphoma",
-   "phase": "Phase 1/Phase 2",
-   "status": "모집 중",
-   "sponsor": "Tethra Biosciences Inc.",
-   "conditions": [
-    "Solid Tumor, Adult Lymphoma"
-   ],
-   "interventions": [
-    "THT140"
-   ],
-   "korea": true,
-   "sites": [
-    {
-     "name": "Seoul National University Hospital",
-     "city": "Seoul"
-    }
-   ],
-   "start": "2022-04-14",
    "updated": "2026-11-27"
   },
   {
@@ -334,28 +458,6 @@
    "updated": "2026-11-25"
   },
   {
-   "nct": "NCT07952776",
-   "title": "Prospective Cohort Study of First-Line Polatuzumab-R-CHP in Newly Diagnosed Large B-Cell Lymphoma",
-   "phase": "",
-   "status": "모집 예정",
-   "sponsor": "Samsung Medical Center",
-   "conditions": [
-    "Diffuse Large B-Cell Lymphoma (DLBCL)"
-   ],
-   "interventions": [
-    "POLA-R-CHP"
-   ],
-   "korea": true,
-   "sites": [
-    {
-     "name": "Samsug Medical Center",
-     "city": "Seoul"
-    }
-   ],
-   "start": "2026-12-30",
-   "updated": "2026-11-25"
-  },
-  {
    "nct": "NCT06500273",
    "title": "Consolidation of First-Line MRD+ Remission With Cema-cel in Patients With LBCL",
    "phase": "Phase 2",
@@ -413,6 +515,28 @@
    "updated": "2026-11-25"
   },
   {
+   "nct": "NCT07952776",
+   "title": "Prospective Cohort Study of First-Line Polatuzumab-R-CHP in Newly Diagnosed Large B-Cell Lymphoma",
+   "phase": "",
+   "status": "모집 예정",
+   "sponsor": "Samsung Medical Center",
+   "conditions": [
+    "Diffuse Large B-Cell Lymphoma (DLBCL)"
+   ],
+   "interventions": [
+    "POLA-R-CHP"
+   ],
+   "korea": true,
+   "sites": [
+    {
+     "name": "Samsug Medical Center",
+     "city": "Seoul"
+    }
+   ],
+   "start": "2026-12-30",
+   "updated": "2026-11-25"
+  },
+  {
    "nct": "NCT07101328",
    "title": "A Study of LY4152199 in Participants With Previously Treated B-cell Malignancies (BAF_FRontier-1 )",
    "phase": "Phase 1",
@@ -440,38 +564,6 @@
    ],
    "start": "2026-05-28",
    "updated": "2026-11-24"
-  },
-  {
-   "nct": "NCT05139017",
-   "title": "A Study of Zilovertamab Vedotin (MK-2140) in Combination With Standard of Care in Participants With Relapsed or Refractory Diffuse Large B-Cell Lymphoma (rrDLBCL) (MK-2140-003)",
-   "phase": "Phase 2/Phase 3",
-   "status": "모집 중",
-   "sponsor": "Merck Sharp & Dohme LLC",
-   "conditions": [
-    "DLBCL",
-    "Diffuse Large B-Cell Lymphoma"
-   ],
-   "interventions": [
-    "Zilovertamab vedotin",
-    "Rituximab",
-    "Gemcitabine",
-    "Oxaliplatin",
-    "Bendamustine",
-    "Granulocyte Colony-Stimulating Factor (G-CSF)"
-   ],
-   "korea": true,
-   "sites": [
-    {
-     "name": "Seoul National University Hospital-Oncology ( Site 0302)",
-     "city": "Seoul"
-    },
-    {
-     "name": "Samsung Medical Center ( Site 0300)",
-     "city": "Seoul"
-    }
-   ],
-   "start": "2022-01-14",
-   "updated": "2026-11-23"
   },
   {
    "nct": "NCT05254743",
@@ -509,6 +601,38 @@
     }
    ],
    "start": "2022-07-22",
+   "updated": "2026-11-23"
+  },
+  {
+   "nct": "NCT05139017",
+   "title": "A Study of Zilovertamab Vedotin (MK-2140) in Combination With Standard of Care in Participants With Relapsed or Refractory Diffuse Large B-Cell Lymphoma (rrDLBCL) (MK-2140-003)",
+   "phase": "Phase 2/Phase 3",
+   "status": "모집 중",
+   "sponsor": "Merck Sharp & Dohme LLC",
+   "conditions": [
+    "DLBCL",
+    "Diffuse Large B-Cell Lymphoma"
+   ],
+   "interventions": [
+    "Zilovertamab vedotin",
+    "Rituximab",
+    "Gemcitabine",
+    "Oxaliplatin",
+    "Bendamustine",
+    "Granulocyte Colony-Stimulating Factor (G-CSF)"
+   ],
+   "korea": true,
+   "sites": [
+    {
+     "name": "Seoul National University Hospital-Oncology ( Site 0302)",
+     "city": "Seoul"
+    },
+    {
+     "name": "Samsung Medical Center ( Site 0300)",
+     "city": "Seoul"
+    }
+   ],
+   "start": "2022-01-14",
    "updated": "2026-11-23"
   },
   {
@@ -616,56 +740,6 @@
    "updated": "2026-11-13"
   },
   {
-   "nct": "NCT07519772",
-   "title": "A Clinical Study of MK-1045 in People With Non-Hodgkin Lymphoma (MK-1045-008)",
-   "phase": "Phase 1/Phase 2",
-   "status": "모집 중",
-   "sponsor": "Merck Sharp & Dohme LLC",
-   "conditions": [
-    "Lymphoma, Non-Hodgkin",
-    "Lymphoma, Follicular",
-    "Lymphoma, Large B-Cell, Diffuse"
-   ],
-   "interventions": [
-    "MK-1045"
-   ],
-   "korea": true,
-   "sites": [
-    {
-     "name": "Seoul National University Hospital ( Site 0800)",
-     "city": "Seoul"
-    },
-    {
-     "name": "The Catholic University of Korea, Yeouido St. Mary's Hospital ( Site 0801)",
-     "city": "Seoul"
-    }
-   ],
-   "start": "2026-05-03",
-   "updated": "2026-11-13"
-  },
-  {
-   "nct": "NCT07109219",
-   "title": "Study of AZD4512 Monotherapy or in Combination With Anticancer Agents in Participants With Acute Lymphoblastic Leukemia",
-   "phase": "Phase 1/Phase 2",
-   "status": "모집 중",
-   "sponsor": "AstraZeneca",
-   "conditions": [
-    "B-cell Acute Lymphoblastic Leukemia (B-ALL)"
-   ],
-   "interventions": [
-    "AZD4512 monotherapy"
-   ],
-   "korea": true,
-   "sites": [
-    {
-     "name": "Research Site",
-     "city": "Seoul"
-    }
-   ],
-   "start": "2025-11-12",
-   "updated": "2026-11-13"
-  },
-  {
    "nct": "NCT02332668",
    "title": "A Study of Pembrolizumab (MK-3475) in Pediatric Participants With an Advanced Solid Tumor or Lymphoma (MK-3475-051/KEYNOTE-051)",
    "phase": "Phase 1/Phase 2",
@@ -691,77 +765,26 @@
    "updated": "2026-11-13"
   },
   {
-   "nct": "NCT06149286",
-   "title": "A Trial to Find Out if Odronextamab Combined With Lenalidomide is Safe and Works Better Than Rituximab Combined With Lenalidomide in Adult Participants With Follicular Lymphoma and Marginal Zone Lymphoma",
-   "phase": "Phase 3",
+   "nct": "NCT07109219",
+   "title": "Study of AZD4512 Monotherapy or in Combination With Anticancer Agents in Participants With Acute Lymphoblastic Leukemia",
+   "phase": "Phase 1/Phase 2",
    "status": "모집 중",
-   "sponsor": "Regeneron Pharmaceuticals",
+   "sponsor": "AstraZeneca",
    "conditions": [
-    "Relapsed/Refractory Follicular Lymphoma",
-    "Relapsed/Refractory Marginal Zone Lymphoma (R/R MZL)"
+    "B-cell Acute Lymphoblastic Leukemia (B-ALL)"
    ],
    "interventions": [
-    "Odronextamab",
-    "Lenalidomide",
-    "Rituximab"
+    "AZD4512 monotherapy"
    ],
    "korea": true,
    "sites": [
     {
-     "name": "St. Vincents Hospital - The Catholic University of Korea",
-     "city": "Suwon"
-    },
-    {
-     "name": "Jeonbuk National University Hospital",
-     "city": "Jeonju"
-    },
-    {
-     "name": "Gachon University Gil Medical Center",
-     "city": "Incheon"
-    },
-    {
-     "name": "Inje University Busan Paik Hospital",
-     "city": "Busan"
-    },
-    {
-     "name": "Pusan National University Hospital",
-     "city": "Busan"
-    },
-    {
-     "name": "Yeyungnam University Medical Center",
-     "city": "Daegu"
-    },
-    {
-     "name": "Yonsei University Health System",
+     "name": "Research Site",
      "city": "Seoul"
-    },
-    {
-     "name": "Asan Medical Center",
-     "city": "Seoul"
-    },
-    {
-     "name": "Samsung Medical Center",
-     "city": "Seoul"
-    },
-    {
-     "name": "Yeouido St. Marys Hospital",
-     "city": "Seoul"
-    },
-    {
-     "name": "Seoul St Marys Hospital",
-     "city": "Seoul"
-    },
-    {
-     "name": "Seoul National University Hospital",
-     "city": "Seoul"
-    },
-    {
-     "name": "Ulsan University Hospital",
-     "city": "Ulsan"
     }
    ],
-   "start": "2023-12-28",
-   "updated": "2026-11-12"
+   "start": "2025-11-12",
+   "updated": "2026-11-13"
   },
   {
    "nct": "NCT07387926",
@@ -852,55 +875,76 @@
    "updated": "2026-11-12"
   },
   {
-   "nct": "NCT06846671",
-   "title": "A Study of Tacabrutideg (BGB-16673) Compared to Investigator's Choice in Participants With Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma Previously Exposed to Both Bruton Tyrosine Kinase (BTK) and B-cell Leukemia/Lymphoma 2 Protein (BCL2) Inhibitors",
+   "nct": "NCT06149286",
+   "title": "A Trial to Find Out if Odronextamab Combined With Lenalidomide is Safe and Works Better Than Rituximab Combined With Lenalidomide in Adult Participants With Follicular Lymphoma and Marginal Zone Lymphoma",
    "phase": "Phase 3",
    "status": "모집 중",
-   "sponsor": "BeOne Medicines",
+   "sponsor": "Regeneron Pharmaceuticals",
    "conditions": [
-    "CLL",
-    "Chronic Lymphocytic Leukemia",
-    "SLL"
+    "Relapsed/Refractory Follicular Lymphoma",
+    "Relapsed/Refractory Marginal Zone Lymphoma (R/R MZL)"
    ],
    "interventions": [
-    "Tacabrutideg",
-    "Bendamustine",
-    "Idelalisib",
-    "Rituximab",
-    "Venetoclax"
+    "Odronextamab",
+    "Lenalidomide",
+    "Rituximab"
    ],
    "korea": true,
    "sites": [
     {
-     "name": "Dong A University Hospital",
-     "city": "Seogu"
+     "name": "St. Vincents Hospital - The Catholic University of Korea",
+     "city": "Suwon"
     },
     {
-     "name": "Kyungpook National University Hospital",
-     "city": "Junggu"
+     "name": "Jeonbuk National University Hospital",
+     "city": "Jeonju"
     },
     {
-     "name": "National Cancer Center (Korea)",
-     "city": "IlsandongGu GoyangSi"
+     "name": "Gachon University Gil Medical Center",
+     "city": "Incheon"
     },
     {
-     "name": "Chonnam National University Hwasun Hospital",
-     "city": "HwasunGun"
+     "name": "Inje University Busan Paik Hospital",
+     "city": "Busan"
+    },
+    {
+     "name": "Pusan National University Hospital",
+     "city": "Busan"
+    },
+    {
+     "name": "Yeyungnam University Medical Center",
+     "city": "Daegu"
+    },
+    {
+     "name": "Yonsei University Health System",
+     "city": "Seoul"
+    },
+    {
+     "name": "Asan Medical Center",
+     "city": "Seoul"
     },
     {
      "name": "Samsung Medical Center",
-     "city": "GangnamGu"
+     "city": "Seoul"
     },
     {
-     "name": "The Catholic University of Korea, Seoul St Marys Hospital",
-     "city": "SeochoGu"
+     "name": "Yeouido St. Marys Hospital",
+     "city": "Seoul"
+    },
+    {
+     "name": "Seoul St Marys Hospital",
+     "city": "Seoul"
     },
     {
      "name": "Seoul National University Hospital",
      "city": "Seoul"
+    },
+    {
+     "name": "Ulsan University Hospital",
+     "city": "Ulsan"
     }
    ],
-   "start": "2025-04-10",
+   "start": "2023-12-28",
    "updated": "2026-11-12"
   },
   {
@@ -940,6 +984,39 @@
    ],
    "start": "2022-06-09",
    "updated": "2026-11-06"
+  },
+  {
+   "nct": "NCT05091424",
+   "title": "A Study Evaluating the Safety, Efficacy, and Pharmacokinetics of Mosunetuzumab and a Combined Regimen of Mosunetuzumab and Venetoclax in Participants With Relapsed or Refractory Chronic Lymphocytic Leukemia",
+   "phase": "Phase 1",
+   "status": "모집 중",
+   "sponsor": "Hoffmann-La Roche",
+   "conditions": [
+    "Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma"
+   ],
+   "interventions": [
+    "Mosunetuzumab",
+    "Tocilizumab",
+    "Venetoclax",
+    "Rituximab"
+   ],
+   "korea": true,
+   "sites": [
+    {
+     "name": "Seoul National University Hospital",
+     "city": "Seoul"
+    },
+    {
+     "name": "Seoul St Mary's Hospital",
+     "city": "Seoul"
+    },
+    {
+     "name": "Yeouido St. Mary's Hospital",
+     "city": "Seoul"
+    }
+   ],
+   "start": "2022-03-07",
+   "updated": "2026-11-05"
   },
   {
    "nct": "NCT06084936",
@@ -1017,82 +1094,6 @@
    "updated": "2026-11-05"
   },
   {
-   "nct": "NCT05091424",
-   "title": "A Study Evaluating the Safety, Efficacy, and Pharmacokinetics of Mosunetuzumab and a Combined Regimen of Mosunetuzumab and Venetoclax in Participants With Relapsed or Refractory Chronic Lymphocytic Leukemia",
-   "phase": "Phase 1",
-   "status": "모집 중",
-   "sponsor": "Hoffmann-La Roche",
-   "conditions": [
-    "Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma"
-   ],
-   "interventions": [
-    "Mosunetuzumab",
-    "Tocilizumab",
-    "Venetoclax",
-    "Rituximab"
-   ],
-   "korea": true,
-   "sites": [
-    {
-     "name": "Seoul National University Hospital",
-     "city": "Seoul"
-    },
-    {
-     "name": "Seoul St Mary's Hospital",
-     "city": "Seoul"
-    },
-    {
-     "name": "Yeouido St. Mary's Hospital",
-     "city": "Seoul"
-    }
-   ],
-   "start": "2022-03-07",
-   "updated": "2026-11-05"
-  },
-  {
-   "nct": "NCT06588478",
-   "title": "A Study Evaluating the Efficacy and Safety of Pirtobrutinib in Participants With Relapsed or Refractory Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma",
-   "phase": "Phase 2",
-   "status": "모집 중",
-   "sponsor": "Loxo Oncology, Inc.",
-   "conditions": [
-    "Chronic Lymphocytic Leukemia",
-    "Small Lymphocytic Lymphoma"
-   ],
-   "interventions": [
-    "Pirtobrutinib"
-   ],
-   "korea": true,
-   "sites": [
-    {
-     "name": "Pusan National University Hospital",
-     "city": "Busan"
-    },
-    {
-     "name": "Chonnam National University Hwasun Hospital",
-     "city": "Hwasun-gun"
-    },
-    {
-     "name": "Seoul National University Hospital",
-     "city": "Seoul"
-    },
-    {
-     "name": "Samsung Medical Center",
-     "city": "Seoul"
-    },
-    {
-     "name": "The Catholic Univ. of Korea Seoul St. Mary's Hospital",
-     "city": "Seoul"
-    },
-    {
-     "name": "The Catholic University of Korea, Yeouido St. Mary's Hospital",
-     "city": "Seoul"
-    }
-   ],
-   "start": "2025-01-03",
-   "updated": "2026-11-04"
-  },
-  {
    "nct": "NCT06091865",
    "title": "A Study to Compare How Well Odronextamab Combined With Chemotherapy Works and How Safe it is Against Rituximab Combined With Chemotherapy, in Adult Patients With Previously Untreated Diffuse Large B-cell Lymphoma",
    "phase": "Phase 3",
@@ -1157,6 +1158,49 @@
     }
    ],
    "start": "2023-12-13",
+   "updated": "2026-11-04"
+  },
+  {
+   "nct": "NCT06588478",
+   "title": "A Study Evaluating the Efficacy and Safety of Pirtobrutinib in Participants With Relapsed or Refractory Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma",
+   "phase": "Phase 2",
+   "status": "모집 중",
+   "sponsor": "Loxo Oncology, Inc.",
+   "conditions": [
+    "Chronic Lymphocytic Leukemia",
+    "Small Lymphocytic Lymphoma"
+   ],
+   "interventions": [
+    "Pirtobrutinib"
+   ],
+   "korea": true,
+   "sites": [
+    {
+     "name": "Pusan National University Hospital",
+     "city": "Busan"
+    },
+    {
+     "name": "Chonnam National University Hwasun Hospital",
+     "city": "Hwasun-gun"
+    },
+    {
+     "name": "Seoul National University Hospital",
+     "city": "Seoul"
+    },
+    {
+     "name": "Samsung Medical Center",
+     "city": "Seoul"
+    },
+    {
+     "name": "The Catholic Univ. of Korea Seoul St. Mary's Hospital",
+     "city": "Seoul"
+    },
+    {
+     "name": "The Catholic University of Korea, Yeouido St. Mary's Hospital",
+     "city": "Seoul"
+    }
+   ],
+   "start": "2025-01-03",
    "updated": "2026-11-04"
   },
   {
@@ -1634,50 +1678,6 @@
    "updated": "2026-09-30"
   },
   {
-   "nct": "NCT06973187",
-   "title": "A Study to Evaluate the Safety and Efficacy of Tacabrutideg (BGB-16673) Compared to Pirtobrutinib in Adults With Relapsed/Refractory Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma",
-   "phase": "Phase 3",
-   "status": "모집 중",
-   "sponsor": "BeOne Medicines",
-   "conditions": [
-    "Chronic Lymphocytic Leukemia",
-    "Small Lymphocytic Lymphoma"
-   ],
-   "interventions": [
-    "Tacabrutideg",
-    "Pirtobrutinib"
-   ],
-   "korea": true,
-   "sites": [
-    {
-     "name": "Pusan National University Hospital",
-     "city": "Seogu"
-    },
-    {
-     "name": "Seoul National University Bundang Hospital",
-     "city": "Seongnam-si"
-    },
-    {
-     "name": "Gyeongsang National University Hospital",
-     "city": "Jinju"
-    },
-    {
-     "name": "The Catholic University of Korea, Seoul St Marys Hospital",
-     "city": "SeochoGu"
-    },
-    {
-     "name": "Severance Hospital Yonsei University Health System",
-     "city": "SeodaemunGu"
-    },
-    {
-     "name": "Seoul National University Hospital",
-     "city": "Seoul"
-    }
-   ],
-   "start": "2025-09-04",
-   "updated": "2026-09-28"
-  },
-  {
    "nct": "NCT06454149",
    "title": "Cohort Study for Gastric MALT Lymphoma",
    "phase": "",
@@ -1823,65 +1823,6 @@
    "updated": "2026-08-19"
   },
   {
-   "nct": "NCT06257394",
-   "title": "Treatment of Pediatric Very High-risk Acute Lymphoblastic Leukemia in Korea",
-   "phase": "Phase 2",
-   "status": "모집 중",
-   "sponsor": "Hyoung Jin Kang",
-   "conditions": [
-    "Acute Lymphoblastic Leukemia, Pediatric"
-   ],
-   "interventions": [
-    "Dasatinib(Sprycel) arm",
-    "Non-Dasatinib(Sprycel) arm"
-   ],
-   "korea": true,
-   "sites": [
-    {
-     "name": "Kyungpook National University Chilgok-Hospital",
-     "city": "Daegu"
-    },
-    {
-     "name": "Chungnam National University Hospital",
-     "city": "Daejeon"
-    },
-    {
-     "name": "Chonnam National University Hwasun Hospital",
-     "city": "Hwasun"
-    },
-    {
-     "name": "Jeju National University Hospital",
-     "city": "Jeju City"
-    },
-    {
-     "name": "Seoul National University Hospital",
-     "city": "Seoul"
-    },
-    {
-     "name": "Severance Hospital",
-     "city": "Seoul"
-    },
-    {
-     "name": "Asan Medical Center",
-     "city": "Seoul"
-    },
-    {
-     "name": "Samsung Medical Center",
-     "city": "Seoul"
-    },
-    {
-     "name": "Seoul saint Mary's Hospital",
-     "city": "Seoul"
-    },
-    {
-     "name": "Pusan National University Yangsan Hospital",
-     "city": "Yangsan"
-    }
-   ],
-   "start": "2024-10-20",
-   "updated": "2026-07-29"
-  },
-  {
    "nct": "NCT05827549",
    "title": "Evaluation of Treatment Efficacy According to Risk Group in Relapsed Childhood Acute Lymphoblastic Leukemia",
    "phase": "Phase 2",
@@ -1946,6 +1887,65 @@
     }
    ],
    "start": "2024-04-04",
+   "updated": "2026-07-29"
+  },
+  {
+   "nct": "NCT06257394",
+   "title": "Treatment of Pediatric Very High-risk Acute Lymphoblastic Leukemia in Korea",
+   "phase": "Phase 2",
+   "status": "모집 중",
+   "sponsor": "Hyoung Jin Kang",
+   "conditions": [
+    "Acute Lymphoblastic Leukemia, Pediatric"
+   ],
+   "interventions": [
+    "Dasatinib(Sprycel) arm",
+    "Non-Dasatinib(Sprycel) arm"
+   ],
+   "korea": true,
+   "sites": [
+    {
+     "name": "Kyungpook National University Chilgok-Hospital",
+     "city": "Daegu"
+    },
+    {
+     "name": "Chungnam National University Hospital",
+     "city": "Daejeon"
+    },
+    {
+     "name": "Chonnam National University Hwasun Hospital",
+     "city": "Hwasun"
+    },
+    {
+     "name": "Jeju National University Hospital",
+     "city": "Jeju City"
+    },
+    {
+     "name": "Seoul National University Hospital",
+     "city": "Seoul"
+    },
+    {
+     "name": "Severance Hospital",
+     "city": "Seoul"
+    },
+    {
+     "name": "Asan Medical Center",
+     "city": "Seoul"
+    },
+    {
+     "name": "Samsung Medical Center",
+     "city": "Seoul"
+    },
+    {
+     "name": "Seoul saint Mary's Hospital",
+     "city": "Seoul"
+    },
+    {
+     "name": "Pusan National University Yangsan Hospital",
+     "city": "Yangsan"
+    }
+   ],
+   "start": "2024-10-20",
    "updated": "2026-07-29"
   },
   {
@@ -2216,6 +2216,34 @@
    "updated": "2026-04-30"
   },
   {
+   "nct": "NCT06552559",
+   "title": "Selinexor With ICE Chemotherapy in Secondary Central Nervous System Involving B-cell Non-Hodgkin Lymphoma",
+   "phase": "Phase 1/Phase 2",
+   "status": "모집 중",
+   "sponsor": "Samsung Medical Center",
+   "conditions": [
+    "B-cell Lymphoma Recurrent",
+    "B-cell Lymphoma Refractory",
+    "CNS Metastases"
+   ],
+   "interventions": [
+    "Selinexor"
+   ],
+   "korea": true,
+   "sites": [
+    {
+     "name": "Samsung Cancer Research Institute",
+     "city": "Seoul"
+    },
+    {
+     "name": "Samsung Medical Center",
+     "city": "Seoul"
+    }
+   ],
+   "start": "2024-05-01",
+   "updated": "2026-04-23"
+  },
+  {
    "nct": "NCT05245656",
    "title": "A Study Comparing Rituximab/Bendamustin(RB) Alternating With Rituximab/Bendamustin/Cytarabin(RBAC) With RB Therapy in Elderly Patients With Mentle Cell Lymphoma",
    "phase": "Phase 2",
@@ -2258,34 +2286,6 @@
     }
    ],
    "start": "2020-11-02",
-   "updated": "2026-04-23"
-  },
-  {
-   "nct": "NCT06552559",
-   "title": "Selinexor With ICE Chemotherapy in Secondary Central Nervous System Involving B-cell Non-Hodgkin Lymphoma",
-   "phase": "Phase 1/Phase 2",
-   "status": "모집 중",
-   "sponsor": "Samsung Medical Center",
-   "conditions": [
-    "B-cell Lymphoma Recurrent",
-    "B-cell Lymphoma Refractory",
-    "CNS Metastases"
-   ],
-   "interventions": [
-    "Selinexor"
-   ],
-   "korea": true,
-   "sites": [
-    {
-     "name": "Samsung Cancer Research Institute",
-     "city": "Seoul"
-    },
-    {
-     "name": "Samsung Medical Center",
-     "city": "Seoul"
-    }
-   ],
-   "start": "2024-05-01",
    "updated": "2026-04-23"
   },
   {

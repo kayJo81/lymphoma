@@ -1,27 +1,107 @@
 {
- "updated": "2026-12-01T09:57:54+00:00",
+ "updated": "2026-12-02T16:49:33+00:00",
  "items": [
   {
-   "title": "Editors highlights from Future Oncology",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzY1VuZW9tb0djQlhLZWJxc0NtZ2VCRHNsREpwR05KT3VjMDBnRlRZajJQcTl4MUhJYkQteW5LRHQ1dWFIMk5LMjZfZ3phckM2dlQtd08yWmotQXpZc3dyUHBXTnZwc1JvdENOSUpNWVFfZENNTno4MU5oMVVUQQ?oc=5",
-   "source": "Oncology Central",
-   "date": "2026-12-01T08:44:21+00:00",
+   "title": "FDA Approved Immunotherapies: The First Half of 2026",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZRGc1SkdBOW5UVldyV3djYlZ0am1UTjRaYl9PMzk4NGlDTUtzTWxoZ2NlcG83cWhSM25Ma0JmWER0X2lnaHEyNTB3aDVpNWNCV0xIaU9rZVdVX19VUFFJ?oc=5",
+   "source": "Oncodaily",
+   "date": "2026-12-02T15:56:58+00:00",
+   "lang": "en",
+   "topic": "신약"
+  },
+  {
+   "title": "FDA Grants Breakthrough Therapy Designation to New CAR T-Cell Therapy for Relapsed or Refractory Large B-Cell Lymphoma",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93YXpiaXVsV3RCSnYyb3g1T2FyYm80cFNSbjQtNTY5N0wxOHkxc2tWQXdVb3pSTDRZTERTeG9obXI5RzNuSzczcGR2Y1E4MWZtX05BcTAxMlV1bGJaTXB2Qm0zQkE4NlNfaHc?oc=5",
+   "source": "Oncodaily",
+   "date": "2026-12-02T15:53:48+00:00",
+   "lang": "en",
+   "topic": "신약"
+  },
+  {
+   "title": "Merck to Present New Data at ASH 2026 Annual Meeting Highlighting Broad Hematology Pipeline",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa1NLZDh2M3VnTk9SVmhweXlZYmg5cnRKMGl6ZlU4d3NrZk5KLUtCa1pYRFRLLUZCbFMwVjBGU3RFS1NWV2RRWVZvZmlSUXNreG0tSkpLSGJOSjdjby14T0R2Z1g5VnZMWDE4cGZvQmd3NFB5OHlGd3hvcFVNeEcxNnRwdnlCY2RidlZLTE5IVThXbFpPazdpM2l6cUphSV96RkRGTXd4T2dRUFZfNDRrUS1EQlJRRXRpTWRKT1RBdm4ydUtiWVlrUjU2dw?oc=5",
+   "source": "BioSpace",
+   "date": "2026-12-02T12:39:52+00:00",
    "lang": "en",
    "topic": "임상"
+  },
+  {
+   "title": "다양한 암 치료에 사용되는 희귀 의약품 목록을 확대하자는 제안.",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYm5HdVdHYTRfLTNLWGRidmRTVnFtNjRkS1l3UFFaVnJ6enRKWjRtb3Z4NXBLcnE5OHdjb2ltaVlUX0pKRDFkdzNwckFjSHJDQzc2X2M2M3ZnSk9DOFF1bGJkb2Vrbnh6QzJfLVJLZzUwaURXeXM1cXpqTnhESkM0VDMtdGNPaXBmWFB0MUVIaG5BeGc?oc=5",
+   "source": "Vietnam.vn",
+   "date": "2026-12-02T09:36:28+00:00",
+   "lang": "ko",
+   "topic": "치료"
+  },
+  {
+   "title": "Lyell’s Ronde-cel Gets FDA Breakthrough Status for Lymphoma",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX0M3Vzg0c0NGZ29BbTlGbjFTWTVrZGlVczk1N3hDU2RpOGxUWG1JeEUxeG9MbnJscWFNYVFER09TcjgwRktCeGhRYzdxTkcxbHBoX3hHcDJVQjdwZEs2OVNTOW1NV2JyZG5RZHNqZnVwSUpRWE83b1ZfbDkxcTFTdGE1VXgtRnFYb2hpelpuWFFESmhXRE5JWVpOUVByVG9hcXNyYQ?oc=5",
+   "source": "The Clinical Trial Vanguard",
+   "date": "2026-12-02T07:38:11+00:00",
+   "lang": "en",
+   "topic": "신약"
+  },
+  {
+   "title": "첨단재생의료 원료세포 수입 허용…희귀 림프종 치료계획엔 임상시험 결과 인정",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90WUFzemltZkV3eEFtdU10VVpkVkFFSTBlZTB5TEtUVHlQTVVDV2Y5OXZheUIyRmpob0ZRMzd3SXhkVWpIYm5UeTJMcGJueURnd2F4SlhyQzVUd1lvdUhuVXpyTHU4RXlXUWNtanlR?oc=5",
+   "source": "간호사신문",
+   "date": "2026-12-02T06:25:34+00:00",
+   "lang": "ko",
+   "topic": "임상"
+  },
+  {
+   "title": "12월 1일부터 국내 개발 항암신약 림카토주 등 희귀‧난치질환 치료제 건강보험 적용 확대",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13MUdSbTQySXBzOVpUZXNhRzhpWXVSYTdzQ1JjcnNDc3ptd0VuTVdsc29OTlhsSFh6elNWMFhzZk1wUmZrRjJ6S3l1UzhXTWYxQmxZ?oc=5",
+   "source": "유스연합",
+   "date": "2026-12-02T02:51:39+00:00",
+   "lang": "ko",
+   "topic": "치료"
+  },
+  {
+   "title": "Conference MDAngle: ASH 2026 Diffuse Large B-Cell Lymphoma",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY2NXYkdWbEkxQ3A2VVRmVFQxQ0FVTEZKYklRLWI1cXFDRWRNNTZVVkp2Q1BUZ1loRnkxcUxHbkYwT2pkY05RWjFkR1cwUkFyMWVBV2VpZkh4MXQ0ZmlsZmNJSVNpd29ZVV96WmFhT3p4YnlTV3pVYjNMT0cxWWlBU2c2cHNOSUdJ?oc=5",
+   "source": "Medscape",
+   "date": "2026-12-01T20:05:51+00:00",
+   "lang": "en",
+   "topic": "임상"
+  },
+  {
+   "title": "Oncology Drugs Fast-Tracked by the FDA in November 2026",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaklLZE9odF9oLVUzRDdIYzVuVUlUTVo3Rl92eFhCZXYtaFRHeUU3TVNISnpKZ05JUlhIa245VXJ2U1BZeVhVaFNJdkZkU29UVnE4a0xxeG12U051RFB0ZkNmcHZIUmYwXzk4N2tlX0M4RC1jM3ZIR3BBYlRrVllMdGNGNF9QaktLVXl2RE8wRG1pdnVrS0h0N2xRNVdyOW1RUHMycw?oc=5",
+   "source": "Oncology News Central",
+   "date": "2026-12-01T17:59:17+00:00",
+   "lang": "en",
+   "topic": "신약"
+  },
+  {
+   "title": "FDA, Lyell Immunopharma의 림프종 치료제 ronde-cel에 혁신치료제 지정",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DV1g5NWVZTUoybkM1cWtnWDhfVFZSOXVodzNNV2twRkNFQ3o1WkhNZFlwWmFwWFFYZk9TeUtWQklnX05UMmkyT2ZCT2t2QS1tOF84Y3lLdWRiX3NmTE16QmZrRUxYY1UxZXcxbGtLOA?oc=5",
+   "source": "Investing.com 한국어",
+   "date": "2026-12-01T13:13:00+00:00",
+   "lang": "ko",
+   "topic": "신약"
+  },
+  {
+   "title": "Marker Therapeutics, 림프종 치료제 개발에 미 국방부 지원금 420만 달러 확보",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8ySjlvUjcyM29vWjR6OU5DTzdfRjVCcFpNTTdlRTRFS3VHOWhaZERyQXpCMXYweWw5aXRPSUlNcFBCTHFQNktCT1pKS0QzMjFjWWRJSGNTUGJZSlZuWlE2TS01U2NNb2VzSFNnQnpvcWM?oc=5",
+   "source": "Investing.com 한국어",
+   "date": "2026-12-01T12:21:00+00:00",
+   "lang": "ko",
+   "topic": "신약"
+  },
+  {
+   "title": "Waters wins FDA clearance for ready-made blood cancer flow tests",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQzhQemg2NFlJZWd2aXNYWkhHcWRzeGR1LTR2V1lVR0pkOHhycXJ6NUhfYmNXSUNBcldkcTNTYzY0ZmkzdmRtMFhkQ1llbHlQeFdncmwzTUV1OXJ6T0g4M3N5eGd2VFgxQWNvNWNMQjhqd3NxVU1IZktqMEhpd3kxNm5ITFRZUjdoUUx3WFFMYXdVMzQ0TVp2a0tZQnk?oc=5",
+   "source": "R&D World",
+   "date": "2026-12-01T08:00:00+00:00",
+   "lang": "en",
+   "topic": "신약"
   },
   {
    "title": "국산 면역항암 CAR-T치료제 급여 적용…희귀·난치질환 본인부담 7%로 인하",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBMXFoc1lBZUc0R2xvUXlWLXFUb2NYQm45QnBnMG5vZVV1N1JtbW5BbVg1UEY0bFdJYWp5QjktY3ZNS3M2YnlnODlTS0RySnRqS1diMQ?oc=5",
    "source": "DongA Science",
    "date": "2026-12-01T01:48:00+00:00",
-   "lang": "ko",
-   "topic": "치료"
-  },
-  {
-   "title": "\"국산 CAR-T 림카토 급여, 안정 공급·대기 기간 단축 기대\"",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZSFZlOTM3SWtGXzNpYXFKSUZENUxodHh3UGJaVnlPZ1NzRVNZVFN6ME93TjhZNjdpU3Y4dGFuNnhmUS1sM01kejl0aXl2Q2hFQUlGSlczRDh2Ui1JN0NkbkR0VzN5TkQwc3dn?oc=5",
-   "source": "메디칼업저버",
-   "date": "2026-12-01T01:17:13+00:00",
    "lang": "ko",
    "topic": "치료"
   },
@@ -42,22 +122,6 @@
    "topic": "신약"
   },
   {
-   "title": "Legend doses first patient with its second in vivo CAR-T, targeting BCMA",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSWRTbEdTOXRUS2RvZUpVZWxFNlJ1MzRVQ0pia0dFZnBtN2tod1l2cER6RE13blpiMG5aTU1iaHI4Z1JKR2Y4c3U3QnZaNU5sWjljdXB4Z2ZhNEhLNXZaNVQ4RGFSYzh4dWZGTElRVGdrSDdWYWpNU29SaFpXcG1FQTNoSG1fekRi?oc=5",
-   "source": "AllSci",
-   "date": "2026-11-30T17:06:37+00:00",
-   "lang": "en",
-   "topic": "신약"
-  },
-  {
-   "title": "Lower Chemo Doses, Similar Responses: Pola-R-CHP in Patients Over 80 With DLBCL",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWXBWS2hOWnBEZ0xqQXV0NVhyQlBMOFVlMS01ZTRvVXJsREdOT0dUVE1SLVRLMi1HSml5VDZKaVoxNG1TYmNSdXJORmQwX0ZnLTZESWRRMmRVRnh0d2d6RHRaVXdPVTRIZzZNWW81Wm1UR2wtVExMT3ZIRmwtdHl5d0t2ZU8tblBxS1ZZbTVfOEhOZzVuSVlTSnhvZUZ2VUJVQXJsTnVB?oc=5",
-   "source": "The American Journal of Managed Care",
-   "date": "2026-11-30T17:05:06+00:00",
-   "lang": "en",
-   "topic": "신약"
-  },
-  {
    "title": "국산 CAR-T ‘림카토주’ 등 중증·희귀질환 치료제 3종 12월 1일부터 건보 적용",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JcDloNFhZa1NyMm41NW02MWcwdGR4bkNJUGhLY3M4S3A5eVMxVXJrQmVxSDhmN0k2R2tEQ0VpRkhGVTZOV25Fems0eEdkeW5sSmUzZDljdmRCbmFzd2tiMWc2QXRIS1RjTmZUVDktNjk?oc=5",
    "source": "https://www.medicalworldnews.co.kr/",
@@ -74,20 +138,20 @@
    "topic": "신약"
   },
   {
-   "title": "Ascentage Pharma Completes Phase III AML Trial Enrollment",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc0hVaG4zdlhJWTJQUFFRMENkVGRMNmt2TUlWVnZ0cnRGRDB5ZXoxWDhUcnpGZFo3X21JdEt6NTNuYm52QldHU3ZVcktjeXJET2xDN2hTeUhlX0hXWVd0REhoeG13UVFwSE5qT202MVNmVTNhUXAtZzJ5dFZybUhKRTBVS3h4dFo4REdxcVJ3OE14TzBzYmxsMGhVaGJLMzhp?oc=5",
-   "source": "grafa.com",
-   "date": "2026-11-30T13:31:00+00:00",
+   "title": "BeOne Medicines Presents New Data Reinforcing Its Hematology Leadership at ASH 2026",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTl9fTjhHZmc2SFFpZDNmRGI0V3RCTF9ZTlM0Z2pKTmJBaFFhdHVkNVhHN195Q2trZzZvd2p1YmNJWnVqVGt4a2RfSU5NekU2RHdGZzZaMUg3UXdxdTUzMlBPckJDdWNKaXZnNWltZGNRb0tmR3BRbE92b0tLQTNEMi1QSk9rTlBDWmFXYjZ6d2dNN0taRWgxM1hhN0EwdUxEaFVWcGxVYndCUmc2bmxmQ2JfZG5OTl9kaXFoQjhUcDM?oc=5",
+   "source": "BioSpace",
+   "date": "2026-11-30T14:07:02+00:00",
    "lang": "en",
-   "topic": "신약"
+   "topic": "임상"
   },
   {
-   "title": "BeOne Medicines Presents New Data Reinforcing Its Hematology Leadership at ASH 2026",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVENYUXVvTUR1eGtGNVBINDEwM0tmeTdTSEJNYzNsc0J0SHMwLVpSYzVlSlRPQVlFOWI0RjdBSkpPUW9vX24xdEJWLXpkRmNGU09SV2I3VmxNbW9GSjB0Qkp5Q3BBNXlYVXBTOFpFb0RBWl9NSUh6dzIwRkFmb1F5SnYzMnA0UnBxcFVpcEFIaDgtS3lIaDNPQ3g0LXFSbW9pajR0WkFWU0Q4OXpQV0NCbFhyWjV0VnpY?oc=5",
-   "source": "Quantisnow",
-   "date": "2026-11-30T11:48:04+00:00",
-   "lang": "en",
-   "topic": "신약"
+   "title": "재발·불응 림프종, CAR-T 치료 기회 넓어졌지만…2차 급여는 과제",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ESXBYcUhmbHl3aUQ4MzgyWVpHLUdSV2xmQW9nRDlRd2FldWN4a2Z4d0hpaENfVTJNWVNHZ0s4eFR2eUJ4aW9MYy1LZWc5T1ZZWVdfWndQNGVlSWQyOTFCbkduWQ?oc=5",
+   "source": "쿠키뉴스",
+   "date": "2026-11-30T13:47:36+00:00",
+   "lang": "ko",
+   "topic": "치료"
   },
   {
    "title": "12월부터 림프종 CAR-T·혈우병·시신경척수염 치료제 건강보험 확대 적용",
@@ -146,12 +210,20 @@
    "topic": "신약"
   },
   {
-   "title": "내일부터 국내 개발 항암신약 '림카토주' 건보 적용",
+   "title": "내일부터 국내 개발 항암신약 '림카토' 건보 적용",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QbjJON0M0WU9iMHkwN3dfMGtXV0hJV2RrMjk2aHlkVEdoLTBmRzZRdnd1QzQwZFZZbHQwY2ZuVXlDMnc3QXBQak1uRDhBUS0yMzRCYm94THR5dHZ5RmtJZmV5NDgya2pVNDVmUVFzOF8zQQ?oc=5",
    "source": "의협신문",
    "date": "2026-11-30T04:36:00+00:00",
    "lang": "ko",
    "topic": "신약"
+  },
+  {
+   "title": "중증·희귀질환 치료제 3종, 12월 1일 급여 확대",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WQ1JqbUhfNWx2U1lUVnhENDBNSzlyR3dHSVpidzNmTUh1N3FtYU9XLTV2blBLdzA5YzE4cEZZM0pkdTVSSFFfcVNrYWR2UDktRDV3RnMzTkFDd3ZmVE1OeWwzdl9sUjJYSW1USDhwU0Z5akQ4aHNj?oc=5",
+   "source": "더파마뉴스",
+   "date": "2026-11-30T03:58:00+00:00",
+   "lang": "ko",
+   "topic": "치료"
   },
   {
    "title": "항암제 림카토주·혈우병 치료제 하임파지프리필드펜, 내일부터 건보 적용",
@@ -202,14 +274,6 @@
    "topic": "신약"
   },
   {
-   "title": "12월부터 국산 항암신약 '림카토주' 등 건강보험 급여 - 머니투데이",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82WDRBcEt6bFVMYkhWWTFwZ0lYWFJXUzFSNG9NTTY1UWhBYVYybEpQZ1ZwZWxuN2VIck5La0stSnFiQWZ0M0tLRXB4YjFGT2NrelppQ2RGY080QnlKZDc1RnpBY29uRFRBS1d0SUlGONIBb0FVX3lxTE82WDRBcEt6bFVMYkhWWTFwZ0lYWFJXUzFSNG9NTTY1UWhBYVYybEpQZ1ZwZWxuN2VIck5La0stSnFiQWZ0M0tLRXB4YjFGT2NrelppQ2RGY080QnlKZDc1RnpBY29uRFRBS1d0SUlGOA?oc=5",
-   "source": "머니투데이",
-   "date": "2026-11-30T03:00:00+00:00",
-   "lang": "ko",
-   "topic": "신약"
-  },
-  {
    "title": "12월부터 토종 신약 '림카토주' 보험 적용...\"중증난치질환 보장성 강화\"",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uWjlNMnNqN1hjc0E2b1plSnN3ZHRTMTRSMzhNMkZvMnZHaks2OXRIalFtbzRTWDBLaHFSYmJ5RlZpYjctcGZjSGptVDRicm9XaFNiUzYyVEtfdzZGeEwzTDBZNkNUUlZQaGt3SURIcw?oc=5",
    "source": "뉴스더보이스헬스케어",
@@ -229,6 +293,14 @@
    "title": "내일부터 국산 항암신약 '림카토주' 등 건강보험 적용 확대",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mdk9JOVNUZWpTd1U3cFl0WjA1TE9lOU1CMjBYNUhKaW4tSDdfUU03UFJKS3l0aWltZkc1V1h5bkk4V3dZWERjdGJOYmVhRFZsVHBUa2xROUpGOVJGQm9KWtIBeEFVX3lxTE0tdGtVV09ra1hPSU0yZWlGZG4zZk5LSk9KNlFmbmgwMVVmVHJKLXBXdFIzRU43a09JUm9NRjhHRi1obWRWOEVPWGFQWXFpSlRfZVdudnBKbXQ4QjNZYU9qYWdZb0tLZ2h5cDU3UWRuQVlyY1BRQmQ1cw?oc=5",
    "source": "뉴시스",
+   "date": "2026-11-30T03:00:00+00:00",
+   "lang": "ko",
+   "topic": "신약"
+  },
+  {
+   "title": "12월부터 국산 항암신약 '림카토주' 등 건강보험 급여 - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JTE1TNHcyY1VGSXhkdWZqYVBvUU9lZk5CZV9YOTZLVGdOR2sxcXZZNi1KY0dfbWJzMnZDWDVRVDJ6NXk0Z0FoeEJ6bTBFR1F0M2o1SEE4X0FLb01tb3lBVC1GMTBuSVJDODJ5NXYtLTRINFZvVjFz0gF8QVVfeXFMTXZDeTJnM0haTTlqbzdtcmZ3Z0tHRG16U1ZLRlFfT0hxcFZHNWpMSGE5N0FHd19ROHVtSm1lTDZyOVRvNU5KVjZLc2FsVm15cm9rZDAxXzlRZ2xOdkI4dUVWZ0Fvc3Q1QklDUTFnSFNQVDVZZ0Z6Y0VQWG1xdA?oc=5",
+   "source": "머니투데이",
    "date": "2026-11-30T03:00:00+00:00",
    "lang": "ko",
    "topic": "신약"
@@ -258,22 +330,6 @@
    "topic": "치료"
   },
   {
-   "title": "ABBV vs PRTK stock comparison - side by side",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qYWdhMi1TV3NVNWJqbGdNNEJBam8waWNhaHBSS09MNUNNYVRkYXlyMFo2Y0ZFaGdhUlN4aDlSbHpOME1HVDRzTVVOTU1xR1ZkeEZYbGN3Z004cVU?oc=5",
-   "source": "Quantisnow",
-   "date": "2026-11-30T01:11:42+00:00",
-   "lang": "en",
-   "topic": "신약"
-  },
-  {
-   "title": "Myth Buster: Tumor Shrinkage Is the Only Meaningful Measure of Treatment Success",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVndUclBnX2xXU3lUcS1JRVBfMDdrdWRIWmVHSUhjSVM1bndKWGRud2JaZHlPN1NSQkYxZjFUMDBoa1UzMk1EVjJ2ajVBTzE4Yk45X3plUXRsRmstQ001UG1oeXlJcVU1SERLbkVmcjF6Y29hRFhleENHVkEtcFJRUUJlV0preXZXX0xIQzdkT3VMYkVsU0F6cmY5ZWhVZ0EyU2cwSVloX09lVzVkdFczcnpGUDBqcUFlZnI5V1ZfMUpoempj?oc=5",
-   "source": "HMP Global Learning Network",
-   "date": "2026-11-30T00:44:02+00:00",
-   "lang": "en",
-   "topic": "신약"
-  },
-  {
    "title": "소문난 ‘항암 맛집’ 보령 … 백혈병ㆍ림프종 신약 또 ‘요리 중’",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oS0pZVkdmdVI0aUU0Vnc2dUpuMHJNVElnTEZhd0JLR1hsOTgwRzNrVGtsXzI0WWFtQ0RxemV3emNpck9fR0pLa0d2QVVyVGVwb0p6aF85eF9VV0ZNaUJFM1VSdDFUdmhPaXo4em5aMF93Z9IBdkFVX3lxTE5SdGxXMzNuemJBU3hoNDBQZ1IwWXV3SmxZVHpMdTRWc3FWMmMybzI4cGJ4dTJfRzhTSzU4WXplcDBfdG91MDRMdnZNWm9xUnAwSU9SWmZKUU5tZFVHeExGMXVvMnM3M3ROeVpJQWk1ZWVITXFQTFE?oc=5",
    "source": "메디소비자뉴스",
@@ -290,17 +346,9 @@
    "topic": "신약"
   },
   {
-   "title": "Dupixent Lawsuit for T-Cell Lymphoma",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPd045TzFIcDJtMXEwOW1pcTVkUGx6Y3Y3Q1pYVmlDV18wY3JxUFZ0SjZFdV9aQ01nVXdzbWJ3SExjLVcwb0xNdnhCcFJSYTdUX1lEemlldUw0a2dJSWpkaHQwZ3VXdVF5SkxYVmcyYUQyeGZlR2RLOHhBSnI0RTZnOHNZWWR6dTA?oc=5",
-   "source": "Lawsuit Information Center",
-   "date": "2026-11-27T16:38:30+00:00",
-   "lang": "en",
-   "topic": "신약"
-  },
-  {
    "title": "Peripheral T-cell Lymphoma Market Forecast: A 7% CAGR Through 2036 Signals Opportunities for Emerging Targeted and CAR-T Therapies | DelveInsight",
-   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPU05OdWVkd3dGalp2dUtrU0tXYy12T0FQVzZiRnRmR1dISTN3UG9DVDNOM1NFNFU4YWtTX1JVSjl1elVGYnVxbXVuSFFCMzlZam5GRHlNN2pQNjJsd0pob2tVMFFCcXRmU2w5OGNudHRSQjYwNnllMUx1b1JRRTFpVE91Rzh3SU8zSHNVMFNKNHB2andMckpXRlBSYmg5amRPOWp6V25qcWFBTk1oR3ljVGl5bE5JRGFpX3IzZ2NSS1k1ZS00eXkwblpvMzNpNkhYVU1yeExhSzUzVXp5cnpxQ2RxWnRqWWRXNG1fY3lzem9vYTQwMlRHSG5GaTNWcFo2OS1GZHNmYkVveC1WdWdOMmxtZVMxdkZnZlVOb1V0bzNXdkxC?oc=5",
-   "source": "PR Newswire",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUkh5Sy1pUjZvUjBrczVhcmNnb1ZMaHl3RXlDVElYemdpU0RsWGRwWTc3NDZua3hZVUtpbVVfaDZQT1dZZmo3N1hqSWo3V085X295REVEaWJ2VWFJcFQ5TFRiRVdTRmlFMzhROUhnYlNGTWJHVi1pQWxjTkRrTWtDczdZNnd4YTIwM1loNmtfWV95QTk1ZEpXZHB3?oc=5",
+   "source": "Yahoo Finance",
    "date": "2026-11-27T16:37:00+00:00",
    "lang": "en",
    "topic": "신약"
@@ -348,7 +396,7 @@
   {
    "title": "Epcoritamab/R-CHOP Yields High Response Rates in Newly Diagnosed LBCL",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTEw1TGRwNG9kYkVjSnp4UFNmbmZmZDM0akJTVUU5UnBjTUpLcDRZVVZrUU10X0pmVEhXMGdpcVlUaDhLR3dKYnJmdU1LVDhlRlJMYTFVdEtMaFo2UEpFUXMtZ3hyTFdNMnhPWXRjM1FhS2lVajNLMzRyaWowbUl6Q0Jfazd0VkRwWGNuc1ZqTUxsMXo0UUxBQzE1M0h5cE9GZm9PNg?oc=5",
-   "source": "Targeted Onc",
+   "source": "Targeted Oncology",
    "date": "2026-11-25T13:01:36+00:00",
    "lang": "en",
    "topic": "임상"
@@ -370,30 +418,6 @@
    "topic": "신약"
   },
   {
-   "title": "FDA Approves Adjuvant Giredestrant Monotherapy for Early-Stage Breast Cancer",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU1JjUjYwQ3FWc3RFOTBYMEVxWXhIQ2pad3lPTDNtZDd3TFFiYk9VY1k5QTJ1SE8wNzBPUWVSUm5FeTJaNGN4TjQ2bWdKYUZmUlFpeG5EWHkwcEFvLWFDajF0OVBSLTZLTG5FZzV2LWpnUjdWUmR1TUlUR180MTktVkt4WnZKSk85ZXN0YURhdENYQkFWWTV1YjRrRHNBeGNVaTlEcWJGd0VDUVl1dGR4QlFmbGlPN3BoVXkxc1JhT3dRUQ?oc=5",
-   "source": "The ASCO Post",
-   "date": "2026-11-23T18:21:54+00:00",
-   "lang": "en",
-   "topic": "신약"
-  },
-  {
-   "title": "CARsgen Reports First Clinical Data for In Vivo CD19/CD20 CAR-T CT1182 in Relapsed B-Cell Lymphoma",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTWF4VW8zSGZNUHU5R01zelFMcmdlOXRzNTdRY1FpaTBrYnBnTHpCeFNaSVRhRUJHc2Roa3Z0RUUxQ2ZRbHZrZjU0MzRWbDZrNlB5eVI4VTJBNHNhUDVHSzhoNjdqY0d5UHpQSUk4eVlaTGVSZGdJdTFlOWxZYzl5OHJFSlFEM0h1YWF6VXVWcGM3emwtc0EzVGpDLXpCZUlsM0NZY1dBelJQWDF6QmJWbi1HYlBoZ1lLUTZVSzVnNEJWQU9jOFVGQXFlZnlIY2k1dDJ4VmtXTW4?oc=5",
-   "source": "BioPharm International",
-   "date": "2026-11-23T17:43:17+00:00",
-   "lang": "en",
-   "topic": "신약"
-  },
-  {
-   "title": "In Vivo CAR-T Shrunk or Cleared Lymphoma in 5 of 6 Patients—but the Evidence Is Still Very Early",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTUY2eHBlM0NXS0xiQU82cjFvcndSRUloNW5tWEhQWkpla3ZHaVBGNEhDeHFOeFZMTjBjRlFuZW90MldkMC1XV1BrTWR5VXcwWE9xN1EtaWlCZVN2RTZoMTRDVGhoQjI4Tld6d2ZkSENMQ01ZMHhwTGhYMUZWZ1Q4Ng?oc=5",
-   "source": "Medical Daily",
-   "date": "2026-11-23T14:23:42+00:00",
-   "lang": "en",
-   "topic": "신약"
-  },
-  {
    "title": "SK플라즈마-에임드바이오와공동개발, ADC 항암 신약 美 임상 1상 추진",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zSXpHVHRYT1ZXNWtQNXhwTU1VRjFPYzg3dzFxcHI5QjBTTGNtLUF4aFV3NWRDajBUVUZuNVE3SkdvLW80NGU2UUdzT3J3MnpZdm54WFlaeHVrOU5laHhobVZlVjJWS1AwNkVR?oc=5",
    "source": "마일드경제",
@@ -402,19 +426,27 @@
    "topic": "신약"
   },
   {
-   "title": "SK Plasma and Aimed Bio submit US trial application for cancer drug",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQby1UMVJfcjg1WXZFRFI3S3E2UkhaSVRfQzVsalgzVlMwZmx6eUFBTVpGOUQ4eF8wUS1pc1FCYXhoSXNFUjNTbjZSdWp0QlFNN0xWekVpbDV0ampyMkhnYmlBTmZHZ3pqUl9NV05RcHFNcktEcm5URDBqVzEwRUVNONIBlAFBVV95cUxOSzdJUkNYcTJHMWFXVlhqb3BESkstcVNjSDN5WVQ5bExXd1NnelVqSUxySmFPNW5seTZMSkE2YmhHOGc3OXdSVy1jcE5zSWdWNENTNDFabllXN2hJS0VYSmhESGRtcTFtSjB4c2Uwb0tkVDJCZXU3U1pSMkQ0OV83NVg3TURpSzQ5ZTZrclRyeDZnVVU2?oc=5",
+   "title": "SK플라즈마·에임드바이오, ADC 신약 美 1상 시험계획 제출",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcFktbEo1R0xNQWc4UHVCRFl5ZUJGT2ZvR1NPaG10VWt6RzY3TmRJcGkwbDJ4bTN5a3pqbzlMb3FleDc3enRfdzNYZkdTV0xZRjJnZVFWUl9wUDdoWE1ZTGdaUnhYdkFpMVRqcFVHaGd6Rk9CQXZRbllyTmctdDQ3WjNSRHlNQTTSAZsBQVVfeXFMTU5mdE5BdERsWmQ5QXIyMkFfTTgyOVg4S0JBVDZkemFjNEpDUzQyMkRNcDQ1QVhaT1VIbWtuSGVmUWV4M0hJM3FsU3BRaG1maERrWkRJTlYwcXk4T1J6OWFvQzVOOFk0NHNaRENrbXFNbnRLNDNFVnFhVmhEa3oySkd1bVNuSTJGVWVXVW5yWVFpVEh3cG90enZkUTg?oc=5",
    "source": "Chosunbiz",
-   "date": "2026-11-23T08:28:00+00:00",
-   "lang": "en",
+   "date": "2026-11-23T08:37:00+00:00",
+   "lang": "ko",
    "topic": "신약"
   },
   {
-   "title": "SK플라즈마·에임드바이오, ADC 신약 미국 1상 IND 제출",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ra1B2Mm9rekk0NFk4NXhERFNjN09PMVpFaDJfWFpnZlhQUVNoS2p2QVE3Y1Q2cUFBNjRFSTJGN3NKb1NUVXBndFYwS1NvclFM?oc=5",
-   "source": "데일리팜",
-   "date": "2026-11-23T08:13:09+00:00",
+   "title": "지씨셀, 세포치료제 'GCC2005' 국가신약개발사업 연속 선정",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2UU4zY3NGV0xYSjlvakJsTDNDdldsbjl6blcyWmNXcUlOdDU1SUh4aTc4dzVmaEdHVnI5cXdsZEtDdklNbVFCSVFDZHBmYlNQMEdfMlRWZW81NTZ5ckotbXVoRzE4TnE5cEdoZ3dzb9IBc0FVX3lxTE5qdnozZlJiaTNqNklmMGZ5Ml9NZjRrWW1iRDAwNHlPck45TkRma1UwMUNWemFJbnBQSjhZV01hU0ZrTmYwX1BQSmRkTHd1T1FQbHIwM1VPdldMYmI1clJXY0UtTUY4OGQ4VVpaQ0piVzRZRGc?oc=5",
+   "source": "뉴스웍스",
+   "date": "2026-11-23T08:00:00+00:00",
    "lang": "ko",
+   "topic": "신약"
+  },
+  {
+   "title": "In Vivo CAR-T Shrunk or Cleared Lymphoma in 5 of 6 Patients—but the Evidence Is Still Very Early",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTUY2eHBlM0NXS0xiQU82cjFvcndSRUloNW5tWEhQWkpla3ZHaVBGNEhDeHFOeFZMTjBjRlFuZW90MldkMC1XV1BrTWR5VXcwWE9xN1EtaWlCZVN2RTZoMTRDVGhoQjI4Tld6d2ZkSENMQ01ZMHhwTGhYMUZWZ1Q4Ng?oc=5",
+   "source": "Medical Daily",
+   "date": "2026-11-23T08:00:00+00:00",
+   "lang": "en",
    "topic": "신약"
   },
   {
@@ -426,26 +458,10 @@
    "topic": "임상"
   },
   {
-   "title": "SK플라즈마·에임드바이오 \"ADC 항암 신약, 美 임상 1상 추진\"",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT1JONk9IaW1FMldxOU9OMl9MMnNoMDVmMFVNSGFsRFYya010MXEwX1d4ZEJGNDZoMVl2VDgwc1lBRU1JZ0ZBbnBpMWljYms1WVNncTllUHZtSHFBa0JGRGlXd0VsVHVkWFJFTUlhbXpFRTlhdElBRUl4TXdZVkQ5Y1hn?oc=5",
-   "source": "아시아경제",
-   "date": "2026-11-23T07:39:00+00:00",
-   "lang": "ko",
-   "topic": "신약"
-  },
-  {
    "title": "SK플라즈마·에임드바이오, ADC 항암 신약 美 임상 1상 추진 - 머니투데이",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1dW5ZVE8wZXFuUmwxQVJQM2ltVDRkQzA5dWpsdDBlTDlKeDBjRVBGeFEtZWRJb1hvZFlDdGRFS1hubzF0NWx0ZXE4OGpYNjZjM1gyQWFKdWphODBrUkNGTGh3OTVzSEYtLXfSAW9BVV95cUxNbi1iNXV4LTlNenNpaEduZEFGODEyOTNybHAtMUJhVWNubnNabEoxM1lGdVpncGtCeFp1Y0EwTzIyelR2Z0JHMXdsOTRlTVZ5dzNicEd2dldyQ0c4cXpzSDVsZ1R1VlJscHRQaEk4S1E?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pY2lPYkNRRkpoTHRYUmZjZm9hZlE3S25zNlQ3MG83MTFzcEpfaXBNcnpjcEJEUHpxZ1R3VzRDU2Z4RUQ3SmFoamkwR1B0djZXS1VzVWJfR3M3bjVaUnZ1MzExWUktRUFBQUpYYzlpcHY0QnJlY1pB0gF8QVVfeXFMTmlfOVoxal9rNEhJSnRnMGxJdWlWQkRtVGxZOWJmNHdkRlgxY09BN3pzazhmRWV4RnJja2FJOTVNWHI2am84S1h2WFZfQmZ0d1JiWDh3R0JGOENacTlTSHBTRFliaGJNNzB2ZDhHU1UxVDVoS01Ec1BtaVEyUQ?oc=5",
    "source": "머니투데이",
    "date": "2026-11-23T07:22:41+00:00",
-   "lang": "ko",
-   "topic": "신약"
-  },
-  {
-   "title": "SK플라즈마-에임드바이오, ADC 신약 美 1상 IND 제출",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2WERSc1FsSWNST1NaWVJtX2l0QkhZb0RsZ0dfNExsS3A1dXZYd1pxaEd5ZE1CZVZKMER3eldVeEpFd1NWLXZqRkZTVHZCYUt3aXFQMy03eW4xUQ?oc=5",
-   "source": "한국경제",
-   "date": "2026-11-23T07:19:14+00:00",
    "lang": "ko",
    "topic": "신약"
   },
@@ -454,22 +470,6 @@
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LZFVDaWxySjBPbXVZRS1TYWdaZFRoa3BubmJuY2VNRkRZYVViV0dWTXRJSHU0blFIVHgxNjFOWG9MSDVDOWdrWjhDS1ZZeHBUSkk0bi11ZW8wbkRhNkppR2hRQ0R6VUkydVFr?oc=5",
    "source": "메디칼업저버",
    "date": "2026-11-23T06:27:58+00:00",
-   "lang": "ko",
-   "topic": "신약"
-  },
-  {
-   "title": "Tirabrutinib: Addressing High Unmet Need in Relapsing/Remitting Primary Central Nervous System Lymphoma",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTno5azBZYmx2Yk1OTzdKbkNsMjFIMU13M2hjSGd4RXhTYWZ1bU1hRFFVajlTZmxmdE03RTR1SmtTcGphS193QzQwYjVXU2tNR0pSXzhwQVdHSm9qbVljTjZzX1VuTHNRZHMweHAwQ2V1bFBrOEVJZkFnakV2Z2JoMThmM25WTGlIVDhlQ1RHRnRERExhNWlpRUotbkpfdnc2MDI5c2xCYzh4bjdvT1Q4VHdOVjZsX18wZkZnaFNWRVRXOTc2WnZvcUM4MTdJZ1FyYldLVl8xdzc?oc=5",
-   "source": "Memorial Sloan Kettering Cancer Center",
-   "date": "2026-11-23T05:00:00+00:00",
-   "lang": "en",
-   "topic": "임상"
-  },
-  {
-   "title": "지씨셀, 세포치료제 'GCC2005' 국가신약개발사업 연속 선정",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2UU4zY3NGV0xYSjlvakJsTDNDdldsbjl6blcyWmNXcUlOdDU1SUh4aTc4dzVmaEdHVnI5cXdsZEtDdklNbVFCSVFDZHBmYlNQMEdfMlRWZW81NTZ5ckotbXVoRzE4TnE5cEdoZ3dzb9IBc0FVX3lxTE5qdnozZlJiaTNqNklmMGZ5Ml9NZjRrWW1iRDAwNHlPck45TkRma1UwMUNWemFJbnBQSjhZV01hU0ZrTmYwX1BQSmRkTHd1T1FQbHIwM1VPdldMYmI1clJXY0UtTUY4OGQ4VVpaQ0piVzRZRGc?oc=5",
-   "source": "뉴스웍스",
-   "date": "2026-11-23T02:31:46+00:00",
    "lang": "ko",
    "topic": "신약"
   },
@@ -498,22 +498,6 @@
    "topic": "신약"
   },
   {
-   "title": "바이젠셀 NK/T세포림프종 치료제, 식약처 신속처리대상 지정",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEbll3Ujd0elhSSWE5MzlGclIwMlhHLTNHMXpXOFRqOEdrTXdlRGpGdDdlczVjdG1mb2JqeHFLdTExQmtqdzRic0gyeUtfY18tQ1NxUW9NOFUzUk01eFlBZFpzWQ?oc=5",
-   "source": "쿠키뉴스",
-   "date": "2026-11-21T22:01:19+00:00",
-   "lang": "ko",
-   "topic": "신약"
-  },
-  {
-   "title": "The OncFive: Top Oncology Articles for the Week of 11/15",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQa0p6QVBDWFRQeDRNME44dGNJVFBhOGd2MExPa3kySHdOc2ZOT01oUFBBRVp4ZDNHZmxGek1lY08tT0syMGppN1FiN1NwRmx5RGg3T0Mwb1ZxUW5lRjJtNnFVVDV6anlCVC1DUUFlRUxLdFdYdERTeVUxdzdrNEdMZ3ZEYjN5YWlPZVlObw?oc=5",
-   "source": "OncLive",
-   "date": "2026-11-21T13:13:58+00:00",
-   "lang": "en",
-   "topic": "신약"
-  },
-  {
    "title": "국산 CAR-T치료제 ‘림카토', \"연내 급여 출시\"…큐로셀의 약속 지켜지나",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ubGJ0ZTNLVHhsMFJva2lCT2Q3Uk9KWmdyOXpGQ2JlZGpEbW5ZNU00amVMUEZFVk5MWl94R2NVdk5nbkFJeXVLQVpvdHFpWVVCZm05Q3VSUkkxaW1rRVJnZ0s3ajFZYXFQaTNFU3Z3eEYtdw?oc=5",
    "source": "코리아헬스로그",
@@ -522,28 +506,20 @@
    "topic": "신약"
   },
   {
+   "title": "필수 항암제 품절에 긴급도입…비급여에 환자 부담 '100배'",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LalZ0SmtxRkFFaFhPdThVcXZ3c3lRNkd4LXBBN0V4UjhYT2RkLVpHb2lGSXUzMmo1ZklKaEdtaVNMcEJFTWxwVUhTZ1A2V05WS2swQVc4R0xoSVZ3UVlGRVB3UElLUWZlV2kw?oc=5",
+   "source": "메디파나뉴스",
+   "date": "2026-11-21T08:00:00+00:00",
+   "lang": "ko",
+   "topic": "치료"
+  },
+  {
    "title": "Fixed-duration pirtobrutinib plus venetoclax–rituximab versus venetoclax–rituximab for patients with previously treated chronic lymphocytic leukaemia or small lymphocytic lymphoma (BRUIN CLL-322): an open-label, multicentre, randomised, controlled, phase",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZmoteGxMUkRiSlEyOEk3clNvSWNXYzZDenp1MGtPSlhrcGNQN1l4dWN1R3FwblhXd0ZxdzRIWW9fZzlCN3JEU21fYmhlQ3k2SFNraWduX1lFS3M1UVpyUmNQVzBfU3dqNGNFZHNHQ25CX2hzQjBMN3pjN2RUd2YwcG5idzlmajJYY0hN?oc=5",
    "source": "The Lancet",
    "date": "2026-11-21T08:00:00+00:00",
    "lang": "en",
    "topic": "임상"
-  },
-  {
-   "title": "FDA Removes PCNSL Limitation From Liso-Cel Label",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUDZ0M3UwRy1GbzZYX0hYLTJTeTJ6Y3hrbkVoOVNNTFF2eWQwZmFzUmtocEdiS0RoT3JRRlVKUDVxR2prdkJmTXZLalNkSEZhLWdrczc0blVBamNxdW01REZ6TFM4QXFCTzZUUzAwZ21scFZMNnpPdVdHTWdPZm5iRDV6S05MUjAt?oc=5",
-   "source": "Targeted Onc",
-   "date": "2026-11-21T01:25:42+00:00",
-   "lang": "en",
-   "topic": "신약"
-  },
-  {
-   "title": "필수 항암제 품절에 긴급도입…비급여에 환자 부담 '100배'",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LalZ0SmtxRkFFaFhPdThVcXZ3c3lRNkd4LXBBN0V4UjhYT2RkLVpHb2lGSXUzMmo1ZklKaEdtaVNMcEJFTWxwVUhTZ1A2V05WS2swQVc4R0xoSVZ3UVlGRVB3UElLUWZlV2kw?oc=5",
-   "source": "메디파나뉴스",
-   "date": "2026-11-20T21:00:00+00:00",
-   "lang": "ko",
-   "topic": "치료"
   },
   {
    "title": "대한혈액학회, 혈액암 치료 막는 3대 제도 장벽 개선 촉구",
@@ -562,9 +538,9 @@
    "topic": "신약"
   },
   {
-   "title": "The 4 Stages of Mantle Cell Lymphoma",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9iLVA2SGJOUTZVMkM0ci1SdVZYc0xVNTJadGtHS2tFMG1ON1p5TVhwRWxtYnNFS05UdHJfV3JPTDBKU2lwcGx2Vzd2cnVOTWJCbnYyYTNlVXFKc19RLXByNWNYQk80MU05WDJBd1BibU5yUkFP?oc=5",
-   "source": "Everyday Health",
+   "title": "FDA Removes PCNSL Limitation From Liso-Cel Label",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUDZ0M3UwRy1GbzZYX0hYLTJTeTJ6Y3hrbkVoOVNNTFF2eWQwZmFzUmtocEdiS0RoT3JRRlVKUDVxR2prdkJmTXZLalNkSEZhLWdrczc0blVBamNxdW01REZ6TFM4QXFCTzZUUzAwZ21scFZMNnpPdVdHTWdPZm5iRDV6S05MUjAt?oc=5",
+   "source": "Targeted Oncology",
    "date": "2026-11-20T08:00:00+00:00",
    "lang": "en",
    "topic": "신약"
@@ -581,31 +557,15 @@
    "title": "Phase III GLOW trial: 67-month follow-up of 1L ibrutinib + venetoclax in CLL",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVTFBX3JVdW9feXdaRFNQMjhfOWh5dEZyVFp1ZkpIMFg4ZUtjYU9nVTJIR3EzXy1ua0IwTHEtWjB2dWlRajZWMDU1NDlMOGxvWVdCeGZ3T2ZnaTNoUllYYnlyVC1PeXVSNXhNN3N5aS10ZGkyR1NVZkROUVJnSTYxVUJueTdMNGg0VnRpWUtlUVViUDhoVVZFdTNLemI1NU9nRW9DU29RWHJ5WHBucmdnUWJqSUVobGZF?oc=5",
    "source": "Lymphoma Hub",
-   "date": "2026-11-19T18:19:21+00:00",
-   "lang": "en",
-   "topic": "임상"
-  },
-  {
-   "title": "FDA Roundup: Oncology Drug Approvals in 2026",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOczFIZWVqV0xrU3BhMGJfUXdUZEMyalJUSWlJdGxROW1mU2dLbFhQYl8xUHVyclBjRHBNcktBa3ZhYTJMQkljY3RRX01BWkpaRC1oUWtrQmVTVzltYVFQUnBxeGhRYlNtRXJyZmljdzMtNE9HeVU4Vl9zRHplYnBFNmt1S1BrQQ?oc=5",
-   "source": "Cancer Therapy Advisor",
    "date": "2026-11-19T08:00:00+00:00",
    "lang": "en",
-   "topic": "신약"
+   "topic": "임상"
   },
   {
    "title": "FDA clears BD OneFlow cancer tests",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbjMxY0xFRWdLWlczaFlnVTMxbWxONzZEejhrYmFOc3pZTXZYaXFyWk1Uc3AyeDE4SkotWGE5Q25HcU1OUmdhNW4wSmpXRnd3d1JUWmppeXdDZG5EenpFYjNzN0xHM0dPcGVGMDc5bGJLU1J3Ymx5RGlWWU42aFNFNFVoeUhXUHB1cTFXWVBQUTc4ZElYYTBKZmZBS0RZWmUyTmo3R2dEY3VqdXNXLWdVYThSaXRlOXNmci1VdE56dHRFQWpvQnVRbGwxd1lYbnh2cmVF?oc=5",
    "source": "SelectScience",
-   "date": "2026-11-19T05:14:16+00:00",
-   "lang": "en",
-   "topic": "신약"
-  },
-  {
-   "title": "Arsenic Trioxide Promotes STUB1-Mediated Degradation of NPM-ALK in Lymphoma",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZGpfNWRMMUR1eWhrcjBuQ3dES0NYUW9vQkpkQ2RDYmNJQkl3cFBPNndFUjBjdVpRRU8zOHlVUzBnVGE4bzcyZ25tOEpWbzlBdzlaTDhDVnh2NWxFVjRTZ2hKYTdwVUk1ZGxHTThManFabno0c0ZCaE04U1J1Qjl0VS1yeEtXbXctZ0hpSzRIYXlnM2pKcjVmVUZTN1YtT2h6VEE?oc=5",
-   "source": "Bioengineer.org",
-   "date": "2026-11-18T19:41:26+00:00",
+   "date": "2026-11-19T04:42:50+00:00",
    "lang": "en",
    "topic": "신약"
   },
@@ -642,33 +602,17 @@
    "topic": "신약"
   },
   {
-   "title": "Nelkarmi wins FDA accelerated approval for ALK-positive lung cancer after alectinib or multiple prior therapies",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdG9FN29qYzhJbkprd0Z6MTVnUVdFenlnWEdTX2V3eUJOWTk5WjBzUkFFaENkUGw5eVRmYWRaaUVDLVVveHRscks0UGtTYm5ELXdKaXFXQmV4dzlXY2ZkMEYxMXU2T1RJc01xLVNjdW5STEtjM3RKUUE0ZzFfQk53X3BIVXJiQ2NQTHBpWjF0d3Q2VEgyMVQ5N2hObHk?oc=5",
-   "source": "Medical Daily",
-   "date": "2026-11-18T08:00:00+00:00",
-   "lang": "en",
-   "topic": "신약"
-  },
-  {
-   "title": "GSK wins US approval for second lung cancer drug from Nuvalent deal",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUWRSSGMweUNPUm1sMm96VnpFd0RFZ3lPY1hHRF94NmtJNzVQdVl2QzhtbVNUTjdnUjdPMVltd2pta0wxeDRTS3B5NlZ4V1MtOGNPamJsalI0dkNjS0NMVmlQcVQzd3ZLU2hJSGNGNDhOa1dUcUtOVS1XWTgtWktyWWV2cDMzYUYwdVo5XzBieTE?oc=5",
-   "source": "PRESS Insider",
-   "date": "2026-11-18T08:00:00+00:00",
-   "lang": "en",
-   "topic": "신약"
-  },
-  {
-   "title": "5 Blood Cancer Studies to Watch at ASH 2026",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TN0xSc2RHRnBvZGpOSHNGR1ZYQ1JLcWVaUGNTbkRUa0M2dTNlbl80RXVpMWpfRUtfSGJPRGJVa1FvQmVaeF9mSGtsUmtuSFZLOGV2ZXRYb0NteUNXWVI3cGlmS1lQdGl6V19jNmk2MzJrVzd4WnpUTm5Hdk1vcDg?oc=5",
-   "source": "Cure Today",
+   "title": "Merck axes $2.7B BTK inhibitor program after seeing phase 3 data",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLVlaZmo3dVBjNkQ1S1pvR3BfeHBGV1NjNmJjT216eXNtaG5ySWZ6YU5RZWNuOW5lSk4zbHA5ZjloNHpEYkNINnVENTdyQWlIYTRWVktWWmtLbDlCR0RyRGY1SlJiOFY3eVpQdzZtQ2tPTzJBR1N3ZklJVmZfQWwtVDdBdExIX0M4YjNueDlIbURsaFhEZ3JfU2R0N1RXTUpZRWc?oc=5",
+   "source": "Fierce Biotech",
    "date": "2026-11-18T08:00:00+00:00",
    "lang": "en",
    "topic": "임상"
   },
   {
-   "title": "Merck axes $2.7B BTK inhibitor program after seeing phase 3 data",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLVlaZmo3dVBjNkQ1S1pvR3BfeHBGV1NjNmJjT216eXNtaG5ySWZ6YU5RZWNuOW5lSk4zbHA5ZjloNHpEYkNINnVENTdyQWlIYTRWVktWWmtLbDlCR0RyRGY1SlJiOFY3eVpQdzZtQ2tPTzJBR1N3ZklJVmZfQWwtVDdBdExIX0M4YjNueDlIbURsaFhEZ3JfU2R0N1RXTUpZRWc?oc=5",
-   "source": "Fierce Biotech",
+   "title": "5 Blood Cancer Studies to Watch at ASH 2026",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TN0xSc2RHRnBvZGpOSHNGR1ZYQ1JLcWVaUGNTbkRUa0M2dTNlbl80RXVpMWpfRUtfSGJPRGJVa1FvQmVaeF9mSGtsUmtuSFZLOGV2ZXRYb0NteUNXWVI3cGlmS1lQdGl6V19jNmk2MzJrVzd4WnpUTm5Hdk1vcDg?oc=5",
+   "source": "Cure Today",
    "date": "2026-11-18T08:00:00+00:00",
    "lang": "en",
    "topic": "임상"
@@ -704,14 +648,6 @@
    "date": "2026-11-17T21:01:31+00:00",
    "lang": "en",
    "topic": "임상"
-  },
-  {
-   "title": "City of Hope researchers present outpatient CAR T advances, novel cell therapies and targeted regimens at ASH 2026",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1GRDl3QnRZWGtFTGFDaUo2RDdvUk01Z2stY2IxQk9XNU1sckpHS1dZRVFRVmxaQXFYVnVyLWt1UERMMlpRbjNEOTl6TlQweEZEaUpDVzlZMm1MVjlQ?oc=5",
-   "source": "EurekAlert!",
-   "date": "2026-11-17T20:17:19+00:00",
-   "lang": "en",
-   "topic": "신약"
   },
   {
    "title": "China’s Basic Insurance to Cover CAR T-Cell Cancer Therapy",
@@ -762,49 +698,9 @@
    "topic": "신약"
   },
   {
-   "title": "FDA Approves Nelkarmi for Previously Treated ALK+ Lung Cancer",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX3JNODRhck5QM0pnMkVvMGpKR0E2dmJ1ZVdsTldWd294OFU2aklmQU1wLXc4aEtUZGRqRXZhQ00zUEdGa1RwWFpwVVB3Q1JPeVFyVE5nVDFneTM2bFlEZEVvTXZYMkZNem9DSU92WVBWYVd2WWsyUHBidGRiSXNySWFpWnVMRS15cG5NLTQ3SElKeURjdUhzeQ?oc=5",
-   "source": "Cure Today",
-   "date": "2026-11-17T08:00:00+00:00",
-   "lang": "en",
-   "topic": "신약"
-  },
-  {
-   "title": "FDA Approves Giredestrant Plus Everolimus for ESR1 -Mutant Advanced Breast Cancer",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQllyRkhtR1FKZHFORk1JWDdjVVZkZ01IMEF0Sm16Rl9OdGJpMTFIemM5cTRscHVJTjBlTnhjWGF0YmFuTm5UMDJDd3JVc0RnUjlTNWhZXzlmVlI2SDFmdHo1RDR5bFc3MTZSeU5kR2gxTEgyTDNlYnlsaVA3VENBNmVyVEpNOEFSZTJsQkRQUXlHZk5UR0RXcFg0V0hRZ3JyYmtzVzNGV2JtNm1TU1FFNzVzdmwyQU9uenc2b1R4a0ZXRm1oN19F?oc=5",
-   "source": "The ASCO Post",
-   "date": "2026-11-17T08:00:00+00:00",
-   "lang": "en",
-   "topic": "신약"
-  },
-  {
-   "title": "FDA Grants Accelerated Approval to Neladalkib in Pretreated ALK+ NSCLC",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ1ViN19DTXhBSVJWb01NWS0yUmJySl9EU0hyeFp5THNpaXg3WXV0Mks0ZDYzSGs2MDJtNG56UE1WYi1iQlY2bThZTEx6R1hSSjZyeG5yYW9FeVg5bUFtcDNwTzZIM3BNU2xhS1JvZ2ZhdVJGdVF6aHlFTDNDXzlPbVcwOWhLQnNkNTk5VzVtNXFKdWo0U005bzk0N0cwZDJkbVZuMHdlWXc?oc=5",
-   "source": "Oncology Nursing News",
-   "date": "2026-11-17T08:00:00+00:00",
-   "lang": "en",
-   "topic": "신약"
-  },
-  {
-   "title": "Lawsuit Alleges Dupixent Eczema Treatment Triggered Cutaneous T-Cell Lymphoma",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHJXOW54WVN2cFdwMDFvS2R6U3VMSGpFMmFLaXVzVVQxQ01aMHZNSFNBczJjcHh2bzBWM1lRR3F0VUJkalM3VHVIc0VVNWdQVnZxSUhCcERoaHBxWDM3bU5kb0JWWVNUbmNYX0tmZGxJMnB6NVN2ZE1BWXUxYzFyanhKY3R5bVJnU01kQTNCbVd2Z3g4ZFlBLXBrSm1uaUVvWmZ5VGRoUnoyU0k?oc=5",
-   "source": "AboutLawsuits.com",
-   "date": "2026-11-17T08:00:00+00:00",
-   "lang": "en",
-   "topic": "신약"
-  },
-  {
-   "title": "Neladalkib Accelerated Approval: What ALK Drug Developers Should Know",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONllOMEoxRm9vZ0ZfeDdMeVllMFdIN3FCNWdjOHJQdzNUODg4RzBISHV2MDlIV2ZDS3B4UnVLa1k5MnFuOFpvLWpiQkl2TGRNSDlkWkpSbkQxOFdiM3h2VVhxekh2d0g3LWdTNGJBVFZaajRpVGQ2bHF5ekxkMElrLXJhQTAxM1dqRU9KNkktZ2Vqc3dDeFZYRk02V0xGOExK?oc=5",
-   "source": "PharmTech.com",
-   "date": "2026-11-17T08:00:00+00:00",
-   "lang": "en",
-   "topic": "신약"
-  },
-  {
-   "title": "Nelkarmi (neladalkib) approved in the US for previously-treated advanced ALK-positive non-small cell lung cancer",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQWdIc0d0Vi1haGczWjdwNGpfeUZzeHN3SDBkUHNpbl9keWU4MGdvdkJNOTUyZkVOOVlqdkhVUTc2c3M0M0FYZnFxU0pDc0lnMEE1Q2hyT2p1WUl6LU1fb1ZLSGRmNWFZYWxURTJLRlJxcWVDQ2dEelAwWVRxSGFUck9KQWRFVzdWTEpES1RRalVjWG5YU0kzR0s3SWFLbWVlSE1BVWM5SUNEMlNhLXhoMnd4UGU2ejN0OU4xdEt1RGxXRzBNUUtXVFpFektCWXg3czFlYTlFZWNjeU5VSkdablJOQXM?oc=5",
-   "source": "BioSpace",
+   "title": "City of Hope researchers present outpatient CAR T advances, novel cell therapies and targeted regimens at ASH 2026",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1GRDl3QnRZWGtFTGFDaUo2RDdvUk01Z2stY2IxQk9XNU1sckpHS1dZRVFRVmxaQXFYVnVyLWt1UERMMlpRbjNEOTl6TlQweEZEaUpDVzlZMm1MVjlQ?oc=5",
+   "source": "EurekAlert!",
    "date": "2026-11-17T08:00:00+00:00",
    "lang": "en",
    "topic": "신약"
@@ -818,36 +714,20 @@
    "topic": "치료"
   },
   {
-   "title": "FDA approves Zimrixby (rituximab) and Garzulys (insulin aspart) biosimilars",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWEZYU05vSkJlR1B6d3ZzVHZhekVmUldkeXo4Ty1jQ1J2Y0JMYTRFXzVJU3ZWS1ZzZUc3TlRoaTRUODBCRXZ0NThENGRTQVJNVlZDc193QnRjd0ltZ0NOTmJVS2lXMTVyT0dCaXRzTE5YSXBQY1RLOGFfelY5WHBmajJPbUk4Y3FDdkFWMzJuclB3amgwYkk2ZFV5Y0pqODFacndoQkI3MHk1QVhIZF95ZA?oc=5",
-   "source": "Generics and Biosimilars Initiative",
-   "date": "2026-11-17T01:37:25+00:00",
-   "lang": "en",
-   "topic": "신약"
-  },
-  {
    "title": "큐로셀, CAR-T 치료제 '안발셀' 임상 1/2상 계획 변경승인 신청",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zNXVsenJUczBwTGh5RnZ1TklyYkF1X0pnc3c5S0MtaW1YT1U2RXBDY1NUNXhnQ2xDV2psS2l2T05RRTdlVHFaWUl0NHFPQ3pJUldhU2JJNkNMR2xDX1dKSVdBTVBZUVlk?oc=5",
    "source": "CBC뉴스",
    "date": "2026-11-16T08:00:00+00:00",
    "lang": "ko",
+   "topic": "신약"
+  },
+  {
+   "title": "큐로셀, 거대 B세포 림프종 1/2상 임상시험계획 변경승인 신청",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9yTkxabFU3Sk5mVTJ6dTJKNU5PaFp3clZUN1pWMTNORDlfdWhzSUg5cEFNYW5ZVlRQYTV2T1paVnBLQQ?oc=5",
+   "source": "코메디닷컴",
+   "date": "2026-11-16T08:00:00+00:00",
+   "lang": "ko",
    "topic": "임상"
-  },
-  {
-   "title": "Glofitamab (Columvi): Mechanism of Action, Dosing, Clinical Uses, Trials, and Side Effects",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CWElXSkZ2V3hYVlp5YlF0dDZOQ21IcDBUN1Vpclg4LTk3amlqam1Sa3A0TkxSWGNqQUNtNTZQNzVrT0tRTEJDUzNBZ1NBb3o1aXpVVjVhenRSOWNlWEhV?oc=5",
-   "source": "Oncodaily",
-   "date": "2026-11-14T08:00:00+00:00",
-   "lang": "en",
-   "topic": "신약"
-  },
-  {
-   "title": "Welcome Back Dr. Debbie Stephens",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYjdSbkNDUmJyN3lNVURVOUhPUXIwbzlnbVdkc0hVdEdHMi1BbS05azVJeW1SOWZ2S3FNSlR3OXhBN0JWbng3ak9uOU5md3dENzdvRHo1YlhJb2I3M0UzWlZ0RlkyNjFoSEpuT3hKQ2E0Y21yX3J0QkhJdUxUbjhVZzNZZ0dPQjhWN0NrNGVrMmJNbDBsNG1PMW5KSmgyM2FmdnNMMHFaejVhZmVXWXl0WUxjNkhDX3NpZHJyZXFWeTB0Zw?oc=5",
-   "source": "School of Medicine | University of Utah",
-   "date": "2026-11-14T08:00:00+00:00",
-   "lang": "en",
-   "topic": "신약"
   },
   {
    "title": "노보메디슨, 한미 도입 'BTK 저해제' 식약처 GIFT 지정",
@@ -858,9 +738,17 @@
    "topic": "신약"
   },
   {
-   "title": "노보메디슨, IPO 앞두고 임상 탄력…\"내년 신약 품목허가 신청 목표\" - 머니투데이",
+   "title": "노보메디슨, IPO 앞두고 임상 탄력…\"내년 신약 품목허가 신청 목표\"",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oNDZTSkFEY3FmTUwxODBQSkZEelpadmU4YWN2VUtkZTlTQnBKeGc3bi1PWFB0c0QtdHFUb0s0dF9RMVFaYTBHcW9EbC1NQ0FESGZoSDJpRGExLU1FeFBDZkZjbF9vY3VWNXfSAW9BVV95cUxNajhVX2dYdlJjSTdjcmh5QTcwdk9hXzNySXptVWxtREZWOG9heE85WFcwQzNRR3B6QmZmOEdMUlhYTE1tZmxSbkxZWWZlX1c4eXltZWxRemJvenpyZlNIRU9GdmlLNnFHdnhTZUVlN2M?oc=5",
    "source": "머니투데이",
+   "date": "2026-11-13T08:00:00+00:00",
+   "lang": "ko",
+   "topic": "신약"
+  },
+  {
+   "title": "큐로셀, 3분기 누적 순손실 353억…\"림카토 급여 등재 추진\"",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mM2wyNXJHSDR6c3FRTVpuRFQ0V2Y4Z2dkamNXWTgyWEwwNkV1ZW9tZW56OUJSNXVNV29sRTBfNWluTWYwdDV1WHhZRUtxRHpxSTQ5Vg?oc=5",
+   "source": "바이오북미디어",
    "date": "2026-11-13T08:00:00+00:00",
    "lang": "ko",
    "topic": "신약"
@@ -877,30 +765,6 @@
    "title": "Prizlon-cel Earns FDA RMAT and Fast Track Designations in Relapsed LBCL",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcGpQNzdack1sckpiVmV5WDNLZmxfUkNmOGI0Q3planhvZ1Y4Q2Z4RGRZMFljVm1ielU4NGpvekhWLWozRlBFMnZwbzZ3cGFXOW1jWGp5Tng1a1lhVElkYkFXcURJOVpqNTFqOVJ3cDhSaENxZE4yVzZhTE5BcE9NR3VHLUVLNVd2NGhlaG9iQTl2RWZtUE9uOHQ1UEVOWGVjNDQ2VGxKeTlrdw?oc=5",
    "source": "CancerNetwork",
-   "date": "2026-11-13T08:00:00+00:00",
-   "lang": "en",
-   "topic": "신약"
-  },
-  {
-   "title": "FDA approves Pimjetmi for adults living with rare tumor TGCT",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WcmVnNVZjM2MwYkFVc0xBQmg4NGRTU0dXdU1ra1lkODBOM2gyTmEyQTFkT3VsT1hocHpSV3RxblFmRXFScTVfdU5Rd2VkQ2xMY01WSUhWaEM3Zi1kZ29UWUdENFNCcWM?oc=5",
-   "source": "The Cancer Letter",
-   "date": "2026-11-13T08:00:00+00:00",
-   "lang": "en",
-   "topic": "신약"
-  },
-  {
-   "title": "Adopted Girl's Neck Mass Looked Like Lymphoma Until a Gene Test Found a Rare Immune Disorder",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOE9rZzN6NlN3eXRCMlBZOTRsdk1nQktUaTJsOHVldnBqSHdfX1NYcW5scUxsM19PTGZxRVBKX1RoVjJOUFhXY0ZfT2ZhMHpwY2NycXVFazZoU3Ryemkzdjd0WHVsT1hIU2g1dmNTU0RfWGFfYTExdFVyQURiekZUOExseW9ObEZ6aWc?oc=5",
-   "source": "Medical Daily",
-   "date": "2026-11-13T08:00:00+00:00",
-   "lang": "en",
-   "topic": "신약"
-  },
-  {
-   "title": "Molecular Designs Gets FDA Clearance for Flu, RSV Assay",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZlVJVHRELTdoUmphV2V6c05mODVCbS1KSGstaUU1WldiWmY3dG9zZlJYcGh0NVRUVnF1MWJMU2lxaGJFM0hzQVgwUGR2VFF1S3RBUUl3S0lpaW9Id3h1N3ZQNGQ2S2dES01YSkFiX0FLYzNtMmpVNl9nMjBWU1BYUkk4eDhrX2NQWUhGbngyQlFZbFYxZ1YtLUNPUHBOcHdZLW5nZDVuMGE?oc=5",
-   "source": "GenomeWeb",
    "date": "2026-11-13T08:00:00+00:00",
    "lang": "en",
    "topic": "신약"
@@ -954,6 +818,14 @@
    "topic": "신약"
   },
   {
+   "title": "위암·유방암·림프종 치료제, 건강보험 급여 첫 관문 통과",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5la2h3ajJ3Q3dJWDdnOGpsSU1aalVpYjVONDFJMWtwUWM1VlJla29aSmxnVWFQSTNadzhrM1FhMmZ1U0RBaVJySl9HcHdrUmxSdmxheDZZOWltaUhSbUpNSU1LVjg3MW9WTHln?oc=5",
+   "source": "현대경제",
+   "date": "2026-11-12T08:00:00+00:00",
+   "lang": "ko",
+   "topic": "신약"
+  },
+  {
    "title": "예스카타, 림프종 2차 치료 급여 첫 관문 통과…리포락셀, 위암·유방암 급여기준 설정",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yYXl5Y1dZRUZ2LV9seTdJVVU3UUpWT2JoQmFHYkxaRnd3dko5MWgtdGJaeC1ybklSU2RxTER3bTF3SnlNN3V0Q3Zka0xKTGV1RENfLXI5RDQzQUhjNG50SnpyTjdaZzA?oc=5",
    "source": "헬스코리아뉴스",
@@ -978,14 +850,6 @@
    "topic": "신약"
   },
   {
-   "title": "Epcoritamab (Epkinly): Mechanism of Action, Dosing, Clinical Uses, Trials, and Side Effects",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BRWlqQmxOeWpGd1dmdGZjRTFyRmtXejQ2QkJPclp3ZWZOMkFPaXZMS21GVmhybkN2UWswWl9HTHY5U0lSTHVuTUNKQUV0bjg4dWtWSC1BZ0dfX2V3TnU0Vg?oc=5",
-   "source": "Oncodaily",
-   "date": "2026-11-12T08:00:00+00:00",
-   "lang": "en",
-   "topic": "신약"
-  },
-  {
    "title": "Mosunetuzumab (Lunsumio, Lunsumio Velo): Mechanism of Action, Dosing, Clinical Uses, Trials, and Side Effects",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tRzMwSEVQUXB3ZGJqQ2s3dEdzbkNHSVRQX19Ha2c4aDItRzdhUldYQ3hBaUw5TFdiUUdCY3dTZU9abVNaNzBHTFVUU0dKN2w2di1VNmhFTmxsTWhNUVdtMVFkT0w?oc=5",
    "source": "Oncodaily",
@@ -994,12 +858,12 @@
    "topic": "신약"
   },
   {
-   "title": "Brentuximab Vedotin (Adcetris): Mechanism of Action, Dosing, Clinical Uses, Trials, and Side Effects",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kUHdVSFpkclJCOERjUS1XSjliazA5QWJWcGVZUk5MTElrVGl6bl92YnkxeWJtZnpkTU05WE9uWERzM0htZHAzSXdleDhydzBJaHhsem9RMmsyamRQMkVsRw?oc=5",
-   "source": "Oncodaily",
+   "title": "Global Phase 3 Trial Show Nivolumab Plus HBI-8000 Improved Progression-Free Survival in Advanced Melanoma",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVTVYVm1hQlRJWFdlMk5RbnVvbkQ1R3RROVh0SWJ0TFc3NXlXRndSeS1yU09tWjB3TU4zelJkT2ZaclBlc2I0andUSUpZZ1lLT19acGV1SV9qWUQ2eXdYZnFKaXVYQWxVNW5PU2QwQUxzWjZtMTAwSXhOS2JJNlFsSkdaN191X041Y0xpMFIyNW11QXplWkcwTWhHZExheElBMWhlZTdvNjRoUl85cXZpeWlkSEstSERPYUN5dkFYcS12Um1NSHVRZ0Fkb2s?oc=5",
+   "source": "HMP Global Learning Network",
    "date": "2026-11-12T08:00:00+00:00",
    "lang": "en",
-   "topic": "신약"
+   "topic": "임상"
   },
   {
    "title": "DeLLphi-305 Trial Shows Tarlatamab Plus Durvalumab Improved Outcomes in Extensive-Stage Small Cell Lung Cancer",
@@ -1008,30 +872,6 @@
    "date": "2026-11-12T08:00:00+00:00",
    "lang": "en",
    "topic": "임상"
-  },
-  {
-   "title": "위암·유방암·림프종 치료제, 건강보험 급여 첫 관문 통과",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5la2h3ajJ3Q3dJWDdnOGpsSU1aalVpYjVONDFJMWtwUWM1VlJla29aSmxnVWFQSTNadzhrM1FhMmZ1U0RBaVJySl9HcHdrUmxSdmxheDZZOWltaUhSbUpNSU1LVjg3MW9WTHln?oc=5",
-   "source": "현대경제",
-   "date": "2026-11-12T00:18:39+00:00",
-   "lang": "ko",
-   "topic": "신약"
-  },
-  {
-   "title": "FDA grants RMAT and fast track designations to prizloncabtagene autoleucel for R/R LBCL",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdjVuNG0wSVJHZzBRVVNJcHltZXY3dDR6NDRaeXd1dWNla213S3ROSkwxbmZjUENSVjJTdGdiZFNaTTduZGhuTkJvU0g0Z2pNMGQ2QmJ3bFZTc2lkc2RVM214YzhZWHNPLTBZSVB6YVBlQ2VmWWlIbEsyaGZZQ0lUdDRVUXkwb0tpYmlCdDczcG4ySU85REp3bmItUE5EMTRLR3JWZ3pxUkNNVHJKcWpXUWo5TXlCeG4wZ0pFXzIyMFpsaFZaMnp3a21R?oc=5",
-   "source": "Lymphoma Hub",
-   "date": "2026-11-11T21:01:00+00:00",
-   "lang": "en",
-   "topic": "신약"
-  },
-  {
-   "title": "IASO Bio Secures China IND Approval for In Vivo CAR-T Therapy IASO208",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNXzlsRWZKb01Kc0R1TU9SRWVPQWViSTgybWlnME00OTlpZVNkY1c4ZmZqbVVFWGJpNUQ1TnZjSF9JRGhqZXBFclk1M3JjcXZQNGR5Q21ramhDVTNVWFpPVXVmMlNXcEQtMi11ZGRkdXVpbnlYa3JILU9MUk9qMnBVQ3h5d3h2LVQzZjBJRnBycHQ2ejRfZmtfeUVaYjF3RzEwbGY4YU13UFFCcU90dVdHZWxLRQ?oc=5",
-   "source": "BioPharma APAC",
-   "date": "2026-11-11T19:23:14+00:00",
-   "lang": "en",
-   "topic": "신약"
   },
   {
    "title": "암환자 항암제 건강보험 적용 확대 추진…위암·유방암·림프종 치료 접근성 개선",
@@ -1050,6 +890,14 @@
    "topic": "치료"
   },
   {
+   "title": "종양내과학회, 공급불안 항암제 6종 국가필수의약품 지정 요청",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Kb3JQV2g0SHk3LXhjSThDbzNlbnBKNm5KYlNVWGwyVm8xQlRFaDdSb1h1MXpnNlFoM1VFdG5tRERnTlJuYjNFblZTMzI2aWVyaW1iVDFtRWdQVHZtdjZqX0JucFJScGlia3c?oc=5",
+   "source": "의학신문",
+   "date": "2026-11-11T08:00:00+00:00",
+   "lang": "ko",
+   "topic": "치료"
+  },
+  {
    "title": "리포락셀·예스카타 급여기준 설정…테빔브라는 암종별 판단 갈려",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00WjhmalhvbHRjSnBreHc0c29BMy1IaE4yYnFVanFiZzNGSkdTTk9pODMweWozc0NCdVRkVFp5ZW91cUdORS10Nk56ZXR1ZzN5WFQzbW1NdHZZcmNObVE5UGgzQnQ?oc=5",
    "source": "서울경제TV",
@@ -1058,25 +906,9 @@
    "topic": "치료"
   },
   {
-   "title": "'암 환자 치료 선택지 넓어지나'… 심평원, 항암제 4개 요양급여 기준 '심의'",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfY3QxNEJsZ0ViZGFVbW9HUTQzbFFLaWRrS3k3Um1jcnRvMzdPbkdGeV8tNUJ0NVVMTElVaGVnc0NrcUVVNmpOdW1zZFlJc2JGZWdWb2Flb3NiODlXaXVLM3p1M0oyQjVtQnBSYmpR?oc=5",
-   "source": "국제뉴스",
-   "date": "2026-11-11T08:00:00+00:00",
-   "lang": "ko",
-   "topic": "치료"
-  },
-  {
    "title": "After CAR-T Failure in Diffuse Large B-Cell Lymphoma, What Comes Next?",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yQ0lCSjZ3WWdoOEdyRzRIaHE1UUhHZHN0M0tOUUVmM1ZsREZ0V0VoRG95RHlPS19yZHh4UVFtMjF5SXJMYjZUVmVTa2NVLWVzWjVnYzBJQlZhZVlrQUJGVQ?oc=5",
    "source": "MedPage Today",
-   "date": "2026-11-11T08:00:00+00:00",
-   "lang": "en",
-   "topic": "신약"
-  },
-  {
-   "title": "Sonrotoclax-Based Regimens Elicit Responses in Relapsed/Refractory MCL",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWUR6MnJTNDVXQ281OVpmVmxsOHhvUDJIRE5PQk5qUGlYRmszdk1OODNmMEFyZXBVMjRiN2ZMTnZZLV9GQ1F4RXVWU2JJTXc0V1hRODd5SlNrYWxMeEFwVktFdXRaeEtBVXE4U1Rwdk5TREtqbFM2a0xRaVgycXdkQkdWN3hsYklTb1lLemlrYWZBZ0lVRHhrQlprdW5MYmtJ?oc=5",
-   "source": "OncLive",
    "date": "2026-11-11T08:00:00+00:00",
    "lang": "en",
    "topic": "신약"
@@ -1094,6 +926,14 @@
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZFYxd2hOVjVCNy1UNE5iXzFaeTgwOGNnWGdhZ3Q3TUZjYnJvZDYwSGhtZm42bl9IOEt2QldBaVZDT21UaDA3UE1GUzNzajQwMHp1NVpyMzlJSmFrX1gzenpHeDZVMk8zMFNiTmF0dWt6SFdibmItMmZuNU9MVjREejkzRHZtRjlxdU9YTGxRYWFTMUZweDNuNFo0MTd3eTNZR3VSUFdXa2hEb09oazEwbV9IbGN2bUFTSTBtc2VHdl80YWU2Vk9GZk1fY1k3QS1KdGd4eGRFTTZzd1RKaUVFRDI1WTVCSVg0ZEE?oc=5",
    "source": "BioPharm International",
    "date": "2026-11-10T15:46:41+00:00",
+   "lang": "en",
+   "topic": "신약"
+  },
+  {
+   "title": "AbelZeta Receives FDA RMAT and Fast Track Designations for Prizlon-cel in Relapsed or Refractory Large B-Cell Lymphoma",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQa25NUFlOejl0R19lV1oyZFNQcFpOeWFXTUNZMmFqY1FkTjN3WEg4WTFfdW9lc3JZc0F6SnRPSzVhSnRpM0dWLWw2bnFxX0t0S1hTYVktRHZGb1B3NjFBaGJyRVUzdmRtTEI5cTlCQkpxN1BxSkh5S2szR0tRVGtBczZOWFY1ZXNreDE2MU5WWkMtYXNJeGVjM0xSR1FiUURyR0VKWmJJeENyOFR6dGdneDZrZjc3ZVRQRklGX3JNOXpMelVFQW1CdnRlWmhONVQ1MGNVMGlYMXhvZk5lTUZvRFlDNGN5TjNYUm54dzlpSWdvU2gxMjNZNGZTUHFpaWJPZFBFag?oc=5",
+   "source": "PR Newswire",
+   "date": "2026-11-10T13:30:00+00:00",
    "lang": "en",
    "topic": "신약"
   },
@@ -1122,33 +962,9 @@
    "topic": "신약"
   },
   {
-   "title": "Phase II TRANSCEND FL trial: 3-year follow-up of liso-cel in R/R FL",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRV9yVVdITXVMUDBnVzkxeFdPbEVCOE52bmZmXzVDUnJHNE9UZXhoam13clRvM2VYTk1KLWZITlRnVWxSZ1E4MEJhem9TY1NqS0NBUlF0TVFsWEcyX19HcW5KdW92Wmlhd0lJZWdwYlUtWWlPY3M1eEREMWVjUWE0ZU0xRkNCMVNmb2tpb1J2OVFkYm5aMUZWdURwcjZsSkxqaVFCNFJVSFFCZXhJcVE?oc=5",
-   "source": "Lymphoma Hub",
-   "date": "2026-11-10T08:00:00+00:00",
-   "lang": "en",
-   "topic": "신약"
-  },
-  {
-   "title": "AbelZeta Receives FDA RMAT and Fast Track Designations for Prizlon-cel in Relapsed or Refractory Large B-Cell Lymphoma",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdHlfWEhRZGhjd0ZPbkhfZGc0N1MyR3hhWlhTVGsyLURNYkRqRHcxZ1Bvby1HNTRzVkRLLUtabUFZbGJsVHV1aHlwQklfZnZlTDBCb3dOd25tTTdaWXAxa1Rvd2NsWkExUFBPc2RnVVRNcGFSM1JQNUR2dWNhMTRFclB4TnhhVjFzZnEtWU1GVWNPck5PcC04?oc=5",
-   "source": "Yahoo Finance",
-   "date": "2026-11-10T08:00:00+00:00",
-   "lang": "en",
-   "topic": "신약"
-  },
-  {
    "title": "Waters Achieves FDA 510(k) Clearance for Ready-to-Use Flow Cytometry Clinical Tests for Leukemia and Lymphoma",
    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTFVRTVdHTDhOVjNCRFg4NU51S0F2WmZXa2I0Qmd0UkpCVENTNnhrbzgyOUstSVVZLThlbV9PX3pBTnNnUmQtWEtnZ0kzRGRsUUtpWmNCMmRLMmdrSFo4UFhoN181U2hTTmVBN2VuMlJkNkJ1U2Q4V3h3QW5PTFpJUWNkc1FCQVlxc2lZRkc4NlhvcnlLZU1RaUpBU2t1YTA0WVRoWjloZUVSMmZKTzZWYlNWa0dPem1DYWNERVhVNzBtODN3N201X09ydWoxSW5ndVBsSVlxdWVWX3dfd1JNVnAwNmxvR2ZDZ3VtLVNadkRKM1ExR2c?oc=5",
    "source": "PR Newswire",
-   "date": "2026-11-10T08:00:00+00:00",
-   "lang": "en",
-   "topic": "신약"
-  },
-  {
-   "title": "FDA clears blood cancer tests that cut 95% of manual lab steps",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTzNJb0loTmhIQ0JIcXNvRlhDUS12QlY5NjFZX0pLNk1ENzZRM3lSUEN3ekNLS3RHOVc4RjJqelFpUUtZT3QwQThHVWZEX1RRZUkwZ3F4amNRZ0pXaTdwdVAteFRySVNYLVB1OThON0VuaXJERm5nc3RjWEVHTEpCbzV4a0Z1YVZ5QTJoVFhCT0h6SjdMblYtcTdteXcwNjRONnNQUm9tbFlQNG55MXBOY1k2aDdGcGtGNTh5UGpR?oc=5",
-   "source": "Stock Titan",
    "date": "2026-11-10T08:00:00+00:00",
    "lang": "en",
    "topic": "신약"
@@ -1162,6 +978,14 @@
    "topic": "신약"
   },
   {
+   "title": "Phase II TRANSCEND FL trial: 3-year follow-up of liso-cel in R/R FL",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRV9yVVdITXVMUDBnVzkxeFdPbEVCOE52bmZmXzVDUnJHNE9UZXhoam13clRvM2VYTk1KLWZITlRnVWxSZ1E4MEJhem9TY1NqS0NBUlF0TVFsWEcyX19HcW5KdW92Wmlhd0lJZWdwYlUtWWlPY3M1eEREMWVjUWE0ZU0xRkNCMVNmb2tpb1J2OVFkYm5aMUZWdURwcjZsSkxqaVFCNFJVSFFCZXhJcVE?oc=5",
+   "source": "Lymphoma Hub",
+   "date": "2026-11-10T08:00:00+00:00",
+   "lang": "en",
+   "topic": "임상"
+  },
+  {
    "title": "Optimizing Treatment for Relapsed/Refractory Follicular Lymphoma",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTzQ2TFZIa3diaERDWUFUdTM2LThfSU9RSUlDOU1SMUltU1N6ZlhXNGNmN1U1Y3VRQnh0bUgtTktHV1pQRTYyZUJnZGtwQkpDdnVEOVNZeWtBOXdVT0VrNTBBQVgxZzY4UzBzRXVyREJCb19FTlZscWhhclN6d0JNQW5wcGd3RFdiZ215alVvaVUzc2ZGSTdHT0xpeXBmdXJoVkVfLWRIZ1BCNjRCQUN4Sg?oc=5",
    "source": "The ASCO Post",
@@ -1173,14 +997,6 @@
    "title": "Trailblazing a decade of CAR T-cell therapy",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTGJhZDJMUEg4cGxfTnJGcmJnTTFsdHROLW94N1RYZlp4UzA1ZktvNl9zbmNuWTdyaU9EOG9IZW42X3kzLURHYmZpd25nWWpqQS1ScVB6RUFnR2NlUEM4RzhBb3laaFJNdGQ2N1ZIWjVjdVVNNk5zNWh1UVdSWFVxZXFsSlFDcmVhSlVOelRpanRCNlFYWjVWMzgzdmdSU3V5dE1aVGVYVGxKLUhOU1lRRHA4VQ?oc=5",
    "source": "Nebraska Medicine Omaha, NE",
-   "date": "2026-11-10T08:00:00+00:00",
-   "lang": "en",
-   "topic": "신약"
-  },
-  {
-   "title": "Zamto-Cel Shows Promise in Patients With Lymphoma Who Are Ineligible for Transplantation",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLVF5SUEyc1ZFWVlhbW85QTRCZlhxUDRXRXVCejJHTFVuSktLYWt6bU5hMDAtaVU3VDBCbk9NSjBkUFVubmk4b2xkNlR6aXh5UDdpRVNoVWRiX1JGRDhoYUl0SldCbGdmTklubHZ2Z29Hb0dyQk9zY2pVMDJPbUNFQndqeWZIbnpwcUtpZWNJSkxRdGlkOS1Ub25PdnI2MzBPejdUbU50RVF1c2V6cmc?oc=5",
-   "source": "Medscape",
    "date": "2026-11-10T08:00:00+00:00",
    "lang": "en",
    "topic": "신약"
@@ -1200,6 +1016,190 @@
    "date": "2026-11-09T08:00:00+00:00",
    "lang": "ko",
    "topic": "임상"
+  },
+  {
+   "title": "CAR T-cell Therapy Market Growth Report [2026-2034]",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtY2oxOW9DS2pMc3pHN2lZOXI1aXpWODhFWU1mZ0pKeHF1SDR2UUF2NEpqc0Vhd21oNHVqdERxVFZ3Sk5DckFpdUV1WVRudWtqUzdpY0xiNHhHcUxfUzI4MEFlVUhqZnFGSWo5cGFiYWpnbkUyR1Blc2JSWmE?oc=5",
+   "source": "Fortune Business Insights",
+   "date": "2026-11-09T08:00:00+00:00",
+   "lang": "en",
+   "topic": "신약"
+  },
+  {
+   "title": "Can a domestic CAR-T trial bridge the gap for lymphoma patients awaiting Yescarta?",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxU0cwZXlqRngtLTRwRjNGNnlFX1J1MDBvUjhMaFdxRjBnS3hUUUFPUVZsOTZFbDhBUnVpajhsSVRHa3B0dTJDbk5pM0dTNGhjMmM3NUVWTG9OT20taVJMaklCNlgyMFdFaFMwMU9B0gFyQVVfeXFMTmo1eG1UQkRrN1M4ZWZJN1JuYnRYR2ZVX0ZrbE5JSkI0cGlUclNGZVhiS3ktYXdmNXVtRkdLS2NsbHJQd19neWlWM3BwWXlNWFg1b3dIaGVOZ255YlBYNzh3WXZlX0VFbVk4bFFteV9IcGdB?oc=5",
+   "source": "Korea Biomedical Review",
+   "date": "2026-11-09T08:00:00+00:00",
+   "lang": "en",
+   "topic": "신약"
+  },
+  {
+   "title": "Metabolic tumor volume trajectory during bridging and association with outcomes after CAR T infusion in large B-cell lymphoma",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6dnJYSUVEMzlLcS1ScXNtTmF3TFVQSVRZMHozZF85WFNTaWJQX0h5RXppTDFqZWJfTUxVbmxpRGVLajJENUl2aGRFQi00WmpJaGZnSnFneHJjaE8tckFj?oc=5",
+   "source": "Nature",
+   "date": "2026-11-09T08:00:00+00:00",
+   "lang": "en",
+   "topic": "신약"
+  },
+  {
+   "title": "미국 FDA, 비원 메디슨스의 브루킨사 병용요법에 외투세포림프종 1차 치료 우선심사 지정",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82TXVud3pNQ25jOFJlZkI3anBseHgzTEdxdWFKYXROYUxXcUtHOUdrZVJqNE5Hb0RqYm5uN2ZudFkwUXEzM3M2N1d4ZXd5N201NTZhMTVDM0NYenhCSDhvRklIeG5ZUdIBakFVX3lxTFBhX3dlcUx6U2hsNlZFRWNWZWVZX2Q2eUpHa1o5cks3V0xTWV9JcVBFSTZyODljQ1Y3Ri1DUHh1Sk1XUkJzVVRfVDZhUWZERFB5b01EWmQzRDRUdUxXUHNnYmExWng4ZFp5OFE?oc=5",
+   "source": "글로벌 비즈 뉴스",
+   "date": "2026-11-06T08:00:00+00:00",
+   "lang": "ko",
+   "topic": "치료"
+  },
+  {
+   "title": "FDA grants priority review to BeOne's zanubrutinib-rituximab combo for frontline MCL",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeE1LdHNWY3huZWM3eURzUjhnY0ZwM1FnRkNFYnFWMkN3SVBZanBkMkMtM3lla01FQ05BR3RMWlg0Qm55NFE1SnVEYmM3R0RLd3E1TjVxYnU4aXdId2pHaXRaV1B1aFRuc2x6enBwYlo0aU54dXd6T2JVRHB4a3lOVjN2bWpYNklmaXc?oc=5",
+   "source": "AllSci",
+   "date": "2026-11-06T08:00:00+00:00",
+   "lang": "en",
+   "topic": "신약"
+  },
+  {
+   "title": "Lyell Immunopharma Targets Mid-2027 Pivotal Data for Lymphoma CAR-T Therapy",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNalBadEpQckM1MzlkenpYQUJBRlh4dk9wNDFObENLVG9GbzdYcWNFa2pka0VmX0lsYjFwZjlvOTBpbmFrR0ZzU1VtWmxveEFZOXZNcUxFOU9mdXliZFVBbGhmZmNTSy14S3BndzZUYmtQOWJyT1MwVDVsbmJkeno0aDVPN2ZLWFVGcWJlZTd2Y0o0NDZiWWtjOVYtVEZ1S0RWb2JyR0xVeEZQcl93bFZENllITDE4SHlyeWhPbXgzTHVRYlN1R2VQSjQxMWhnc2x1a0E?oc=5",
+   "source": "TradingView",
+   "date": "2026-11-06T08:00:00+00:00",
+   "lang": "en",
+   "topic": "신약"
+  },
+  {
+   "title": "Dr Lee on Polatuzumab Vedotin/Glofitamab and CD19 CAR T-Cell Therapy in Pediatric Refractory Burkitt Lymphoma",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQWlCcHJwQXNiYmVqYmY0NkVTOFpUa3JmRldIVTUtSF8zVjc5cUd2Z0V6enJRODZlSkdaMTk5SzNQTnk2akN3QWN1OVZleEtVTXhyWjNHZDM2Rm9fUUppTlRITlhpNnBiR0VRTVdIWjFlQUlKN2FHQzJERFFTMXBaVXRaampwS1BhSU5oZnF6SHJ0dGdzMEZxNktvcno1Q2NvYXdpNDBtMGFUV3Zza0pqdHRlczhrY3piZU9VOVR4THJabk5meHMzS0d2RFRfblFVYXVadQ?oc=5",
+   "source": "OncLive",
+   "date": "2026-11-06T08:00:00+00:00",
+   "lang": "en",
+   "topic": "신약"
+  },
+  {
+   "title": "Lyell raises $80M to push lymphoma CAR-T toward FDA filing",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUzJPRW8zTHFxMFRuVnRrcUtHUmFRSDdVQWVxU00xc05YXzdUSDlzWlhhQWx1UHBRYU1rYlJ5QnpBSFRBRFJqejBwaU1RdnBGWFVJLXJUNzg3NUtncWRTbktodGJ3eG84Z3haUG5qN3hqeTRLTzlKV3J2Y004bzFqQXV1M3BEZXMwVWg1LVNfYjY2emNXTEE?oc=5",
+   "source": "Dealroom",
+   "date": "2026-11-05T19:58:54+00:00",
+   "lang": "en",
+   "topic": "신약"
+  },
+  {
+   "title": "지씨셀, 내달 美서 ‘CD5 표적 림프종 혈액암 세포치료제’ 임상 1a상 결과 발표",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hTDhNYTJsQjBQMTA0N1h3djdDY0dfRnRVanNHMk4zMkdSa2RkajlKN3ZxU2czS2NXWkJuTDkyNjRndDhTS0VXUWZNV1BLd0VxOFpaaDE3a0t2M1REOWtLSmFNbncwSHFCY0NWclJ4clVIck1TZmfSAWZBVV95cUxQRkNMcDRQdDh4azFVVGRQQjVBMWFhSEJwamhQU2pkQ3ZoZDFxV3VmemtQUEhJMldsMDhYSnlnS3Y4ak9wUlpQNWpXVi1KWFhJYmFFWXpQNWxjOWNrZTNoNDVacWNhQkE?oc=5",
+   "source": "동아일보",
+   "date": "2026-11-05T08:00:00+00:00",
+   "lang": "ko",
+   "topic": "신약"
+  },
+  {
+   "title": "지씨셀, T세포 림프종 CAR-NK 치료제 임상 결과 발표",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DZm8zWHQ3UFpzRGJMYWEzRUkxSDdwNWJieHlzSFNWdHRsNW1FM0F0RXB4WWRGOTZNVWF3eWRMLUU3QmJ1Um12d3A4dTlrcGliYVZaTlNXWFdObUVPNWF5YVI3MEotdXNOblE?oc=5",
+   "source": "천지일보",
+   "date": "2026-11-05T08:00:00+00:00",
+   "lang": "ko",
+   "topic": "신약"
+  },
+  {
+   "title": "지씨셀, 美학회서 혈액암 신약 초기 임상 결과 발표",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LeG05dTl0YTk1cGYyX18yZGhhMWtFbUxKdmFGRTBuQjZiUExPRDVILTUybVZqMzNCQXFuNXhJZXhkdWstNVlZVUxoWmM4dw?oc=5",
+   "source": "전자신문",
+   "date": "2026-11-05T08:00:00+00:00",
+   "lang": "ko",
+   "topic": "신약"
+  },
+  {
+   "title": "지씨셀, CD5 CAR-NK 치료제 임상 1a상 전체 데이터 ASH서 발표",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xb3kyRW5vcWRpd1JVUi1RMUlKU1prSkFwTGhFOEQzVjlEYjNQU203QkR4SklyU20zQTQ2Ml91T2ZaZWtkd1dWVXFnSDJaUUVEcEI0X29Jd1d3dw?oc=5",
+   "source": "한국경제",
+   "date": "2026-11-05T08:00:00+00:00",
+   "lang": "ko",
+   "topic": "신약"
+  },
+  {
+   "title": "지씨셀, ASH서 CD5 CAR-NK 치료제 ‘GCC2005’ 임상1a상 전체 데이터 발표",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03OE9IdUZOY2ZBUEpWZlJaUkR1VU9QWHIzbGRVZm14LXRBd1lSMWZ4NWpQcGcxQk5vaUo2R3BjNjZPanNqeE15a0hELXV0clFKTjdVcXkzeVZ1N1pJNGU0aGlCTVl3MTRaaVFoUdIBcEFVX3lxTE5QTmJRV0FQel9lS2ZrblR2S0IyV3pnTklxeEc3YWVXQmxaME1Rd0gwMnhnTDlISzJsbXN5RW5zc19qV1A2ME5leXROU2tWNmRSZEI3UTdCRG9qa2dJeUhoTVp4cUdBZmZuOEx2MnpnTmM?oc=5",
+   "source": "더바이오",
+   "date": "2026-11-05T08:00:00+00:00",
+   "lang": "ko",
+   "topic": "신약"
+  },
+  {
+   "title": "항암치료에도 재발·악화한 림프종⋯새 면역세포 치료에 환자 77% 암 흔적 사라져",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5nSmd1NTFBSEs0NWJqc3d6ZU55UTFaUUFkNHNwVDkwMDE2elhCRVFEMUV6cTBRV0V0X1FBS2ppalJwQQ?oc=5",
+   "source": "코메디닷컴",
+   "date": "2026-11-05T08:00:00+00:00",
+   "lang": "ko",
+   "topic": "신약"
+  },
+  {
+   "title": "\"임상 1a상서 완전관해 장기 유지\"…지씨셀, ASH 2026서 'GCC2005' 전체 결과 발표",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZbWdRMnliOGtqekZBaDJtQklvUjhoYkx6Qng5eUI4RFppejd2WDJ4VGdFTm5BWDZYZmx4b2dHc0txUEhDa3FVWXBaNE1mb2dUdW5BSzZRbU5oTTVvSTJMQ3RFUUZuZEgzcTU2N2ZhUzA?oc=5",
+   "source": "더페어",
+   "date": "2026-11-05T08:00:00+00:00",
+   "lang": "ko",
+   "topic": "신약"
+  },
+  {
+   "title": "GC셀, 'CD5 CAR-NK' 림프종 1상 \"전체데이터 발표\"",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01RDNLVXVsTkV5UGdyX0dCVlc0RzIzanpwTklURHRaRHpFaFB0ekR1Z0tPN2JJSHFialFqSUdjMmR6SnE1cDdfc01jM2tHRmRtQTQ5TGVWRQ?oc=5",
+   "source": "바이오스펙테이터",
+   "date": "2026-11-05T08:00:00+00:00",
+   "lang": "ko",
+   "topic": "임상"
+  },
+  {
+   "title": "[ASH 2026]리가켐바이오 CD19 ADC, 림프종 1상 ORR 53%…완전대사반응 29%",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBaNkF2M19CRWRqWFRGS3VuNVM3S3pOTkF6SVhoTkVTdmhEMldVZS1oMm53TGJ0MFREeWkyTUdRYzdhNGxfT1hqeXl5OW1nbWhhejBhYjdlUTFsTXRwUTZ5RkIwM2d5d3g5SV8tZzdZbnNuQQ?oc=5",
+   "source": "메디코파마",
+   "date": "2026-11-05T08:00:00+00:00",
+   "lang": "ko",
+   "topic": "임상"
+  },
+  {
+   "title": "지씨셀, ASH 2026서 CD5 CAR-NK 'GCC2005' 임상 1a상 결과 발표",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03V0JJOVktZzFwQW1SWEhyakFadmV0ZGczMW53NUtROXJXUTVTeGFITzZkQTNiMlNFZ3IwSmtVYXB4d0VETGJWaEIzM3pRWUUzNFhGbW51aDJkeHk3SEk2a0x3Mk9NdzNubmt2SQ?oc=5",
+   "source": "팜뉴스",
+   "date": "2026-11-05T08:00:00+00:00",
+   "lang": "ko",
+   "topic": "임상"
+  },
+  {
+   "title": "“T세포 림프종 세부 분류, 치료 성적 좌우, 정밀 진단 중요성 커져”",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oSnQwSGFEdm5XUm1vR3NzQjgxd3ZSZWhLTTM5WGRUMWd6ZWpYcEUzTzl2Tnhkc3QwLVFjZEQ0VW9NRUNMaG4wMGQ4WnVna0ZMMzVHanc1UEc?oc=5",
+   "source": "현대건강신문",
+   "date": "2026-11-05T08:00:00+00:00",
+   "lang": "ko",
+   "topic": "임상"
+  },
+  {
+   "title": "비원메디슨 ‘브루킨사’ 병용요법, 초치료 외투세포 림프종 FDA 우선심사 지정",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jNzAtVWZ1TEd6X1l3R2dzaFJYYkRuZFJIWV9PTmtqRlUxRFhybHBzOXRDaDcydlJJeGJLcnVpZVc0TWdnOTZudG5GMWJXSV9ad1pQM3RB?oc=5",
+   "source": "헬스오",
+   "date": "2026-11-05T08:00:00+00:00",
+   "lang": "ko",
+   "topic": "임상"
+  },
+  {
+   "title": "지씨셀, CD5 CAR-NK ‘GCC2005’ 임상 1a상 전체 데이터 ASH 발표",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBUZEhIYV9vMVVOUWxTRjNJeEI2Z3hqLWNTaFNuaHJtLVd0bU9MN0pxU2RpZGVORXVTN3VKNUFrYVBvRUpja1UxYXVldF9IbWZha2pRSWduWQ?oc=5",
+   "source": "MEDI:GATE NEWS",
+   "date": "2026-11-05T08:00:00+00:00",
+   "lang": "ko",
+   "topic": "치료"
+  },
+  {
+   "title": "지씨셀, CAR-NK 'GCC2005' 임상 1a상 안전성 확인",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55TzZkdldnVUR3cHhQcm1XV2hQdWRDWmltOTJ2OHBtczVCeWtrOXlPazJxUUl3U3Z2QU10Sl9wbTA0NUtJeWpHekJWS1JjZDhTZTl6Tk5n?oc=5",
+   "source": "데일리팜",
+   "date": "2026-11-05T08:00:00+00:00",
+   "lang": "ko",
+   "topic": "치료"
+  },
+  {
+   "title": "지씨셀 ‘GCC2005’, 최고 용량서도 용량제한독성 없어…ASH서 1a상 전체 공개",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmVWo0eUtrV2F1bzlrWGtGMFB2X2NfcHlCME1FSm9vTXFTZXNoQVEtVXlNN1ZwUmUyRHpzOVk3aENzcDNqZTBMTEl3SVBZbUstcTBRdmdhTmZnU0NSaGc?oc=5",
+   "source": "더구루",
+   "date": "2026-11-05T08:00:00+00:00",
+   "lang": "ko",
+   "topic": "치료"
   }
  ]
 }
