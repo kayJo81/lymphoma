@@ -1,6 +1,288 @@
 {
- "updated": "2026-12-03T21:01:46+00:00",
+ "updated": "2026-12-04T10:41:40+00:00",
  "items": [
+  {
+   "pmid": "43133734",
+   "title": "Glycine Chloramine Induces Spatially Patterned DNA Hypomethylation During Replication in Colorectal Cancer Cells.",
+   "journal": "Environmental and molecular mutagenesis",
+   "date": "2027 Jan",
+   "authors": [
+    "Damiano OM",
+    "Helem SJ",
+    "Hampton MB",
+    "Stevens AJ",
+    "Seddon AR"
+   ],
+   "doi": "10.1002/em.70095",
+   "types": [
+    "Journal Article"
+   ],
+   "title_ko": "글리신 클로라민은 대장암 세포에서 복제하는 동안 공간적으로 패턴화된 DNA 저메틸화를 유도합니다."
+  },
+  {
+   "pmid": "43133290",
+   "title": "Chemotherapy remains effective in ALK-TKI therapy: a retrospective analysis in ALK-positive advanced NSCLC.",
+   "journal": "BMC cancer",
+   "date": "2026 Aug 11",
+   "authors": [
+    "Li H",
+    "Ye L",
+    "Wang W",
+    "Cheng J",
+    "Hong W",
+    "Ji Y",
+    "Xu X"
+   ],
+   "doi": "10.1186/s12885-026-16673-0",
+   "types": [
+    "Journal Article"
+   ],
+   "title_ko": "화학요법은 ALK-TKI 치료에서 여전히 효과적입니다. ALK 양성 진행성 NSCLC에 대한 후향적 분석입니다."
+  },
+  {
+   "pmid": "43132890",
+   "title": "Targeting C4d to overcome resistance to antibody-based immunotherapy: an in vitro study.",
+   "journal": "Cancer immunology, immunotherapy : CII",
+   "date": "2026 Sep 13",
+   "authors": [
+    "Budka D",
+    "Stasiłojć G",
+    "Stasiłojć M",
+    "Kusowska A",
+    "Bieńkowski M",
+    "Bobrowicz M",
+    "Blom AM",
+    "Winiarska M",
+    "Okrój M"
+   ],
+   "doi": "10.1007/s00262-026-04567-w",
+   "types": [
+    "Journal Article"
+   ],
+   "title_ko": "항체 기반 면역요법에 대한 내성을 극복하기 위한 C4d 표적화: 시험관 내 연구."
+  },
+  {
+   "pmid": "43132647",
+   "title": "Protective effects of escin against ethanol-induced gastric mucosal injury in rats via regulation of TNF-α/NF-κB signaling pathway.",
+   "journal": "Journal of integrative medicine",
+   "date": "2026 Nov 16",
+   "authors": [
+    "Shen Y",
+    "Zhao XY",
+    "Zhou ZY",
+    "Han JL",
+    "Zhang HZ",
+    "Yin J",
+    "Si SP",
+    "Ding LJ",
+    "Ji L",
+    "Zhang YN",
+    "Lyu ZF",
+    "Tian WY",
+    "Lyu JL",
+    "Zhu HH",
+    "Chen FJ",
+    "Zhan Q",
+    "An FM"
+   ],
+   "doi": "10.1016/j.joim.2026.11.003",
+   "types": [
+    "Journal Article"
+   ],
+   "title_ko": "TNF-α / NF-κB 신호 전달 경로의 조절을 통해 쥐의 에탄올 유발 위 점막 손상에 대한 에스신의 보호 효과."
+  },
+  {
+   "pmid": "43132102",
+   "title": "Regulation of programmed cell death 1 ligand 1 (PD-L1) and programmed cell death 1 ligand 2 (PD-L2) in conventional dendritic cells.",
+   "journal": "Journal of immunology (Baltimore, Md. : 1950)",
+   "date": "2026 Nov 30",
+   "authors": [
+    "Blum AB",
+    "Macri C",
+    "Babaei D",
+    "Harvie M",
+    "Puppi M",
+    "Bridges CS",
+    "Daniel Lacorazza H",
+    "Villadangos JA",
+    "Mintern JD"
+   ],
+   "doi": "10.1093/jimmun/vkag318",
+   "types": [
+    "Journal Article"
+   ],
+   "title_ko": "기존 수지상 세포에서 프로그램된 세포 사멸 1 리간드 1(PD-L1) 및 프로그램된 세포 사멸 1 리간드 2(PD-L2)의 조절."
+  },
+  {
+   "pmid": "43131919",
+   "title": "Mantle cell lymphoma: Changing therapeutic questions across treatment eras.",
+   "journal": "Leukemia research",
+   "date": "2026 Nov 30",
+   "authors": [
+    "Falcone U"
+   ],
+   "doi": "10.1016/j.leukres.2026.108380",
+   "types": [
+    "Journal Article",
+    "Review"
+   ],
+   "title_ko": "맨틀 세포 림프종: 치료 시대에 따른 치료 질문의 변화."
+  },
+  {
+   "pmid": "43131594",
+   "title": "Prognostic utility of the endothelial activation and stress index (EASIX) in newly diagnosed, R-CHOP or equivalent-treated diffuse large b-cell lymphoma: a comparison with NCCN-IPI.",
+   "journal": "Cancer treatment and research communications",
+   "date": "2026 Dec 1",
+   "authors": [
+    "Bittar R",
+    "Wijaya D",
+    "Akhtari M"
+   ],
+   "doi": "10.1016/j.ctarc.2026.101571",
+   "types": [
+    "Journal Article"
+   ],
+   "title_ko": "새로 진단된 R-CHOP 또는 동등한 치료를 받은 미만성 거대 B세포 림프종에서 내피 활성화 및 스트레스 지수(EASIX)의 예후적 유용성: NCCN-IPI와의 비교."
+  },
+  {
+   "pmid": "43131427",
+   "title": "Pembrolizumab and Radiotherapy as Transplant-Sparing Salvage in Classic Hodgkin Lymphoma: A Multicenter Phase 2 Study.",
+   "journal": "Blood advances",
+   "date": "2026 Dec 3",
+   "authors": [
+    "Dreyfuss AD",
+    "Ganesan N",
+    "Alencar AJ",
+    "Boardman AP",
+    "Caron PC",
+    "Chang T",
+    "Davey T",
+    "David KA",
+    "Dogan A",
+    "Epstein-Peterson ZD",
+    "Falchi L",
+    "Ghione P",
+    "Hamlin PA",
+    "Horwitz SM",
+    "Imber BS",
+    "Intlekofer AM",
+    "Isrow D",
+    "Joffe E",
+    "Kumar A",
+    "LaRiviere MJ",
+    "Lue JK",
+    "Luttwak E",
+    "McNicholas M",
+    "Munayirji BG",
+    "Noy A",
+    "Owens CN",
+    "Palomba ML",
+    "Patel J",
+    "Plastaras JP",
+    "Santarosa AM",
+    "Schöder H",
+    "Shah GL",
+    "Steiner RE",
+    "Stuver RN",
+    "Svoboda J",
+    "Torka P",
+    "Vardhana SA",
+    "Zelenetz AD",
+    "Salles GA",
+    "Yahalom J",
+    "Moskowitz CH",
+    "Moskowitz AJ"
+   ],
+   "doi": "10.1182/bloodadvances.2026022109",
+   "types": [
+    "Journal Article"
+   ],
+   "title_ko": "고전적 Hodgkin 림프종의 이식 보존 구제 수단으로서의 Pembrolizumab 및 방사선 요법: 다기관 제2상 연구."
+  },
+  {
+   "pmid": "43131212",
+   "title": "The benefit of Pola-R-CHP in DLBclass-defined genetic subsets of newly diagnosed DLBCL in the POLARIX trial.",
+   "journal": "Blood",
+   "date": "2026 Dec 3",
+   "authors": [
+    "Calabretta E",
+    "Lu K",
+    "Zhao X",
+    "Stewart C",
+    "Palazzo M",
+    "Crombie JL",
+    "Murakami MA",
+    "Herrera AF",
+    "Lenz G",
+    "Morschhauser F",
+    "Jardin F",
+    "Chapuy B",
+    "Tyekucheva S",
+    "Sugidono M",
+    "Batlevi CL MD, PhD",
+    "Yan M",
+    "Harris W",
+    "Cazares O",
+    "Jiang Y",
+    "Armand P",
+    "Getz G",
+    "Shipp MA"
+   ],
+   "doi": "10.1182/blood.2026035571",
+   "types": [
+    "Journal Article"
+   ],
+   "title_ko": "POLARIX 시험에서 새로 진단된 DLBCL의 DLB클래스 정의 유전적 하위 집합에서 Pola-R-CHP의 이점."
+  },
+  {
+   "pmid": "43131066",
+   "title": "Selective ITK inhibition enters the T-cell lymphoma arena.",
+   "journal": "Blood",
+   "date": "2026 Dec 3",
+   "authors": [
+    "Haverkos B"
+   ],
+   "doi": "10.1182/blood.2026036071",
+   "types": [
+    "Editorial",
+    "Comment"
+   ],
+   "title_ko": "선택적 ITK 억제는 T 세포 림프종 분야로 들어갑니다."
+  },
+  {
+   "pmid": "43131062",
+   "title": "Refining lymphoma classification based on genetic subtypes.",
+   "journal": "Blood",
+   "date": "2026 Dec 3",
+   "authors": [
+    "Campo E"
+   ],
+   "doi": "10.1182/blood.2026035718",
+   "types": [
+    "Journal Article"
+   ],
+   "title_ko": "유전적 아형을 기반으로 림프종 분류를 개선합니다."
+  },
+  {
+   "pmid": "43130958",
+   "title": "Deepening of response during the first 12 weeks of epcoritamab therapy in older and frail patients with relapsed or refractory large B-cell lymphoma: a single-center real-world study.",
+   "journal": "International journal of hematology",
+   "date": "2026 Dec 3",
+   "authors": [
+    "Sato S",
+    "Sakaida Y",
+    "Sawazaki E",
+    "Tsunoda S",
+    "Kamata W",
+    "Togano T",
+    "Tanosaki R"
+   ],
+   "doi": "10.1007/s12185-026-04338-4",
+   "types": [
+    "Journal Article"
+   ],
+   "title_ko": "재발성 또는 불응성 거대 B세포 림프종을 앓고 있는 노년층 및 허약한 환자를 대상으로 한 에코리타맙 치료 첫 12주 동안 반응 심화: 단일 센터의 실제 연구."
+  },
   {
    "pmid": "43130376",
    "title": "Investigational drugs in early phase trials for Waldenström macroglobulinemia.",
@@ -55,7 +337,7 @@
    "types": [
     "Journal Article"
    ],
-   "title_ko": "치은 및 턱밑샘 조직의 내독소혈증으로 인한 구강 조직 손상: 보티옥세틴에 의한 조절."
+   "title_ko": "치은 및 악하선 조직의 내독소혈증으로 인한 구강 조직 손상: 보티옥세틴에 의한 조절."
   },
   {
    "pmid": "43130143",
@@ -197,7 +479,7 @@
     "Case Reports",
     "Journal Article"
    ],
-   "title_ko": "췌장 선암종을 모방한 급속히 확대되는 림프종: 동시 위출구 및 담도 폐쇄의 내시경 진단 및 최소 침습적 관리."
+   "title_ko": "췌장 선암종을 모방한 급속하게 확대되는 림프종: 동시 위출구 및 담도 폐쇄의 내시경 진단 및 최소 침습적 관리."
   },
   {
    "pmid": "43128227",
@@ -371,7 +653,7 @@
    "types": [
     "Journal Article"
    ],
-   "title_ko": "Ikaros 발현은 원발성 중추신경계 림프종의 나쁜 결과를 예측합니다."
+   "title_ko": "Ikaros 발현은 원발성 중추신경계 림프종의 불량한 결과를 예측합니다."
   },
   {
    "pmid": "43127821",
@@ -1081,7 +1363,7 @@
     "English Abstract",
     "Journal Article"
    ],
-   "title_ko": "[정중흉골절개술을 통한 수술적 생검으로 진단된 원발성 심장 미만성 거대 B세포 림프종:1예 보고]."
+   "title_ko": "[정중흉골절개술을 통한 생검으로 진단된 원발성 심장 미만성 거대 B세포 림프종:1예 보고]."
   },
   {
    "pmid": "43120689",
@@ -1139,262 +1421,6 @@
     "Case Reports"
    ],
    "title_ko": "림프종을 모방한 복강내 침범이 있는 유육종증: 조기 폐쇄의 진단적 함정."
-  },
-  {
-   "pmid": "43120408",
-   "title": "A preliminary evaluation of [¹⁸F] FDG and [¹⁸F] AlF-NOTA-Pentixafor PET/CT in gastric MALT lymphoma.",
-   "journal": "BMC medical imaging",
-   "date": "2026 Sep 24",
-   "authors": [
-    "Chen S",
-    "Li X",
-    "Cheng Z",
-    "Kou Y"
-   ],
-   "doi": "10.1186/s12880-026-02816-z",
-   "types": [
-    "Journal Article"
-   ],
-   "title_ko": "위 MALT 림프종에서 PET/CT에 대한 [1⁸F] FDG 및 [1⁸F] AlF-NOTA-Pentixa의 예비 평가."
-  },
-  {
-   "pmid": "43120369",
-   "title": "EXPRESS: Comparison of a modified once-every-3-week CHOP protocol (CHOP-3w) to CHOP-25 for feline large cell lymphoma: a retrospective study.",
-   "journal": "Journal of feline medicine and surgery",
-   "date": "2026 Dec 1",
-   "authors": [
-    "Andrews B",
-    "Martin O",
-    "Legendre A",
-    "Zhu X",
-    "Cowan C"
-   ],
-   "doi": "10.1177/1098612X261515435",
-   "types": [
-    "Journal Article"
-   ],
-   "title_ko": "명시적: 고양이 대세포 림프종에 대한 수정된 3주마다 1회 CHOP 프로토콜(CHOP-3w)과 CHOP-25의 비교: 후향적 연구."
-  },
-  {
-   "pmid": "43120253",
-   "title": "Fully automated determination of metabolic tumor volume in Hodgkin lymphoma.",
-   "journal": "EJNMMI physics",
-   "date": "2026 Sep 10",
-   "authors": [
-    "Ferdinandus J",
-    "Clement C",
-    "Tharmaseelan H",
-    "Koller P",
-    "Lopes L",
-    "Novak U",
-    "Pabst T",
-    "Lommen M",
-    "Pandya K",
-    "Roth K",
-    "Rominger A",
-    "Shi K",
-    "Borchmann P",
-    "Kobe C",
-    "Seifert R"
-   ],
-   "doi": "10.1186/s40658-026-00935-8",
-   "types": [
-    "Journal Article"
-   ],
-   "title_ko": "호지킨 림프종의 대사성 종양 부피를 완전 자동으로 측정합니다."
-  },
-  {
-   "pmid": "43120234",
-   "title": "Preferential Retention of the LMP-1 Promoter at EBV Integration Sites in Lymphomas: Evidence from Cartilage Hair Hypoplasia and Controls.",
-   "journal": "Journal of clinical immunology",
-   "date": "2026 Aug 28",
-   "authors": [
-    "Dickson ZW",
-    "Pyöriä L",
-    "Kangas A",
-    "Pello E",
-    "Hannolainen L",
-    "Mutka A",
-    "Kukkola HL",
-    "Huttunen P",
-    "Zidi-Mouaffak YHS",
-    "Hedman K",
-    "Taskinen M",
-    "Kovanen PE",
-    "Vakkilainen S",
-    "Perdomo MF",
-    "Mäkitie O"
-   ],
-   "doi": "10.1007/s10875-026-02063-5",
-   "types": [
-    "Journal Article"
-   ],
-   "title_ko": "림프종의 EBV 통합 부위에서 LMP-1 프로모터의 우선적 보유: 연골 모발 형성저하증 및 대조군의 증거."
-  },
-  {
-   "pmid": "43120223",
-   "title": "Surgical Decision‑Making and Reconstructive Strategies for Malignant Tumors of the Distal Humerus.",
-   "journal": "Current treatment options in oncology",
-   "date": "2026 Dec 2",
-   "authors": [
-    "Jiang C",
-    "Liu Y",
-    "Zhang Z",
-    "Shen Y",
-    "Jia K",
-    "Hu H",
-    "Wang B"
-   ],
-   "doi": "10.1007/s11864-026-01433-w",
-   "types": [
-    "Journal Article",
-    "Review"
-   ],
-   "title_ko": "원위 상완골 악성 종양에 대한 수술적 결정 및 재건 전략."
-  },
-  {
-   "pmid": "43119803",
-   "title": "Infectious Complications Related to Biologics in Chronic Lymphocytic Leukemia and B-cell Lymphoma.",
-   "journal": "Infectious disease clinics of North America",
-   "date": "2026 Dec 1",
-   "authors": [
-    "Singh V",
-    "Modi D",
-    "Monday L",
-    "Yang J"
-   ],
-   "doi": "10.1016/j.idc.2026.10.001",
-   "types": [
-    "Journal Article",
-    "Review"
-   ],
-   "title_ko": "만성 림프구성 백혈병 및 B세포 림프종의 생물학적 제제와 관련된 감염성 합병증."
-  },
-  {
-   "pmid": "43119552",
-   "title": "The ChorioAllantoic Membrane (CAM) assay as an in vivo model for B cell lymphoma.",
-   "journal": "Methods in cell biology",
-   "date": "2026 Jun 25",
-   "authors": [
-    "Chalhoub B",
-    "Mondragón L",
-    "Carrasco P",
-    "Carbonell AJ",
-    "Jego G",
-    "Durand M"
-   ],
-   "doi": "10.1016/bs.mcb.2026.06.005",
-   "types": [
-    "Journal Article"
-   ],
-   "title_ko": "B 세포 림프종에 대한 생체 내 모델로서의 ChorioAllantoic Membrane (CAM) 분석."
-  },
-  {
-   "pmid": "43119373",
-   "title": "[Clinicopathological analysis of primary serous cavity lymphoma: a cytological diagnostic approach in a study of six cases].",
-   "journal": "Zhonghua bing li xue za zhi = Chinese journal of pathology",
-   "date": "2026 Dec 8",
-   "authors": [
-    "Zhai XL",
-    "Liu ZY",
-    "Wang LX",
-    "Zhu F",
-    "Zhang JS",
-    "Chen L"
-   ],
-   "doi": "10.3760/cma.j.cn112151-20260623-00469",
-   "types": [
-    "Journal Article"
-   ],
-   "title_ko": "[원발성 장액강 림프종의 임상병리학적 분석: 6개 사례 연구의 세포학적 진단 접근법]."
-  },
-  {
-   "pmid": "43119106",
-   "title": "LRF, RBBP5 and PML cooperatively regulate chromatin dynamics at key oncogenic loci.",
-   "journal": "Biochimica et biophysica acta. Gene regulatory mechanisms",
-   "date": "2026 Dec 1",
-   "authors": [
-    "Dereki I",
-    "Fotopoulos V",
-    "Spella M",
-    "Chondrou V",
-    "Sgourou A"
-   ],
-   "doi": "10.1016/j.bbagrm.2026.195202",
-   "types": [
-    "Journal Article",
-    "Review"
-   ],
-   "title_ko": "LRF, RBBP5 및 PML은 주요 발암 유전자좌에서 염색질 역학을 협력적으로 조절합니다."
-  },
-  {
-   "pmid": "43119078",
-   "title": "B-cell aplasia and late infections after CD19 CAR T-cell: a case study illustration of long-term safety evaluation methods.",
-   "journal": "Transplantation and cellular therapy",
-   "date": "2026 Dec 1",
-   "authors": [
-    "Tilmont R",
-    "Delforge M",
-    "Gazeau N",
-    "Ordak M",
-    "Demaret J",
-    "Chauvet P",
-    "Srour M",
-    "Coiteux V",
-    "Magro L",
-    "Nudel M",
-    "Cavalieri D",
-    "Gower N",
-    "Sourisseau M",
-    "Plantier I",
-    "Amorim S",
-    "Keddar F",
-    "Bossard JB",
-    "Pinturaud M",
-    "Moreau AS",
-    "Alfandari S",
-    "Morschhauser F",
-    "Yakoub-Agha I",
-    "Beauvais D"
-   ],
-   "doi": "10.1016/j.jtct.2026.11.059",
-   "types": [
-    "Journal Article"
-   ],
-   "title_ko": "CD19 CAR T 세포 후 B 세포 무형성증 및 후기 감염: 장기 안전성 평가 방법에 대한 사례 연구 예시."
-  },
-  {
-   "pmid": "43118323",
-   "title": "Treatment barriers for patients with chronic lymphocytic leukemia/small lymphocytic lymphoma in Canada.",
-   "journal": "Expert review of anticancer therapy",
-   "date": "2026 Dec 1",
-   "authors": [
-    "Mota R",
-    "Geirnaert M",
-    "Yang L",
-    "Banerji V"
-   ],
-   "doi": "10.1080/14737140.2026.2772288",
-   "types": [
-    "Journal Article",
-    "Review"
-   ],
-   "title_ko": "캐나다의 만성 림프구성 백혈병/소림프구성 림프종 환자에 대한 치료 장벽."
-  },
-  {
-   "pmid": "43118306",
-   "title": "Finding their place: Bruton's tyrosine kinase inhibitors alone and in combination in marginal zone lymphoma.",
-   "journal": "Leukemia & lymphoma",
-   "date": "2026 Dec 1",
-   "authors": [
-    "Abeyakoon C",
-    "Opat S"
-   ],
-   "doi": "10.1080/10428194.2026.2772230",
-   "types": [
-    "Journal Article"
-   ],
-   "title_ko": "제자리 찾기: 변연부 림프종에서 브루톤 티로신 키나제 억제제 단독 및 병용."
   }
  ]
 }
