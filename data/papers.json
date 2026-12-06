@@ -1,6 +1,129 @@
 {
- "updated": "2026-12-05T02:55:03+00:00",
+ "updated": "2026-12-06T02:22:12+00:00",
  "items": [
+  {
+   "pmid": "43140356",
+   "title": "Radiation-Associated Angiosarcoma of the Breast: Contemporary Outcomes and Retrospective Assessment of Radiotherapy Omission Criteria for Primary Breast Cancer.",
+   "journal": "Cancer reports (Hoboken, N.J.)",
+   "date": "2026 Dec",
+   "authors": [
+    "Liefeld H",
+    "Paulateer M",
+    "Wright GP",
+    "Thompson JL"
+   ],
+   "doi": "10.1002/cnr2.70796",
+   "types": [
+    "Journal Article"
+   ],
+   "title_ko": "유방의 방사선 관련 혈관육종: 원발성 유방암에 대한 방사선요법 생략 기준의 현대적 결과 및 후향적 평가."
+  },
+  {
+   "pmid": "43140188",
+   "title": "Rapidly enlarging solitary thyroid Langerhans cell histiocytosis in an adult: a case report.",
+   "journal": "Journal of medical case reports",
+   "date": "2026 Nov 2",
+   "authors": [
+    "Yokoyama Y",
+    "Masuoka H",
+    "Kawano S",
+    "Kihara M",
+    "Hirokawa M",
+    "Hyodo T",
+    "Miyauchi A",
+    "Akamizu T"
+   ],
+   "doi": "10.1186/s13256-026-06767-5",
+   "types": [
+    "Journal Article"
+   ],
+   "title_ko": "성인의 급속하게 확대되는 단독 갑상선 랑게르한스 세포 조직구증: 증례 보고."
+  },
+  {
+   "pmid": "43139996",
+   "title": "Delayed progressive kidney disease associated with chimeric antigen receptor T-cell therapy in a patient with diffuse large B-cell lymphoma.",
+   "journal": "CEN case reports",
+   "date": "2026 Dec 5",
+   "authors": [
+    "Yamazaki M",
+    "Tate M",
+    "Kropp A",
+    "Mori N",
+    "Kurahashi S",
+    "Watanabe T"
+   ],
+   "doi": "10.1007/s13730-026-01211-5",
+   "types": [
+    "Journal Article"
+   ],
+   "title_ko": "미만성 거대 B세포 림프종 환자의 키메라 항원 수용체 T세포 치료와 관련된 지연성 진행성 신장 질환."
+  },
+  {
+   "pmid": "43139971",
+   "title": "Adverse event-driven therapeutic drug monitoring of lorlatinib: exposure and clinical outcomes following dose reduction.",
+   "journal": "Cancer chemotherapy and pharmacology",
+   "date": "2026 Dec 5",
+   "authors": [
+    "Guan G",
+    "Ma X",
+    "Wen Y",
+    "Zhao J"
+   ],
+   "doi": "10.1007/s00280-026-04984-9",
+   "types": [
+    "Journal Article"
+   ],
+   "title_ko": "로라티닙의 부작용 중심 치료 약물 모니터링: 용량 감소 후 노출 및 임상 결과."
+  },
+  {
+   "pmid": "43139803",
+   "title": "Redirecting immunity to redefine therapy: the bispecific antibody era in multiple myeloma and non-Hodgkin lymphoma.",
+   "journal": "Blood cancer journal",
+   "date": "2026 Dec 4",
+   "authors": [
+    "Zanwar S",
+    "Rajkumar SV",
+    "Kumar S"
+   ],
+   "doi": "10.1038/s41408-026-01687-5",
+   "types": [
+    "Editorial"
+   ],
+   "title_ko": "치료법을 재정의하기 위한 면역의 방향 전환: 다발성 골수종 및 비호지킨 림프종의 이중특이적 항체 시대."
+  },
+  {
+   "pmid": "43139091",
+   "title": "Intradermal needle embedding combined with Wuzi herbal hot compress for gastrointestinal reactions induced by CHOP chemotherapy in diffuse large B-cell lymphoma: a randomized controlled clinical study.",
+   "journal": "Fungal genetics and biology : FG & B",
+   "date": "2026 Dec 4",
+   "authors": [
+    "Xiao W",
+    "Lyu G",
+    "Wen X"
+   ],
+   "doi": "10.1016/j.fgb.2026.104132",
+   "types": [
+    "Journal Article"
+   ],
+   "title_ko": "미만성 거대 B세포 림프종에서 CHOP 화학요법으로 유발된 위장 반응에 대한 Wuzi 한방 온찜질과 결합된 피내 바늘 삽입: 무작위 대조 임상 연구."
+  },
+  {
+   "pmid": "43138669",
+   "title": "Genomic surveillance of Helicobacter pylori in Germany, 2021-2025: Stable resistance levels and declining prevalence of cag pathogenicity island.",
+   "journal": "International journal of medical microbiology : IJMM",
+   "date": "2026 Dec 4",
+   "authors": [
+    "Ailloud F",
+    "Spiessberger B",
+    "Schulz C",
+    "Suerbaum S"
+   ],
+   "doi": "10.1016/j.ijmm.2026.151754",
+   "types": [
+    "Journal Article"
+   ],
+   "title_ko": "독일의 헬리코박터 파일로리 게놈 감시(2021-2025년): 안정적인 저항성 수준 및 cag 병원성 섬의 유병률 감소."
+  },
   {
    "pmid": "43138542",
    "title": "Durable responses with fixed-duration mosunetuzumab plus polatuzumab vedotin in large B cell lymphoma: 3-year follow-up.",
@@ -290,7 +413,7 @@
     "Journal Article",
     "Review"
    ],
-   "title_ko": "혈액학적 악성종양에서 키메라 항원 수용체 T세포(CAR-T) 치료의 효능 및 안전성: 2년간의 살아있는 체계적 검토 업데이트."
+   "title_ko": "혈액학적 악성종양에 대한 키메라 항원 수용체 T세포(CAR-T) 치료의 효능 및 안전성: 2년간의 살아있는 체계적 검토 업데이트."
   },
   {
    "pmid": "43134723",
@@ -724,7 +847,7 @@
    "types": [
     "Journal Article"
    ],
-   "title_ko": "치은 및 턱밑샘 조직의 내독소혈증으로 인한 구강 조직 손상: 보티옥세틴에 의한 조절."
+   "title_ko": "치은 및 악하선 조직의 내독소혈증으로 인한 구강 조직 손상: 보티옥세틴에 의한 조절."
   },
   {
    "pmid": "43130143",
@@ -866,7 +989,7 @@
     "Case Reports",
     "Journal Article"
    ],
-   "title_ko": "췌장 선암종을 모방한 급속히 확대되는 림프종: 동시 위출구 및 담도 폐쇄의 내시경 진단 및 최소 침습적 관리."
+   "title_ko": "췌장 선암종을 모방한 급속하게 확대되는 림프종: 동시 위출구 및 담도 폐쇄의 내시경 진단 및 최소 침습적 관리."
   },
   {
    "pmid": "43128227",
@@ -1198,166 +1321,6 @@
     "English Abstract"
    ],
    "title_ko": "[원발성 골수 질환으로 나타나는 T 세포/조직구가 풍부한 거대 B 세포 림프종]."
-  },
-  {
-   "pmid": "43127268",
-   "title": "[Feasibility and safety of supportive care following chemotherapy for lymphoma through a regional collaborative critical path: a retrospective study].",
-   "journal": "[Rinsho ketsueki] The Japanese journal of clinical hematology",
-   "date": "2026",
-   "authors": [
-    "Takahashi T",
-    "Ito S",
-    "Okada Y",
-    "Ugata N",
-    "Shimasaki H",
-    "Hayashi K",
-    "Atsuta M",
-    "Ikeda K",
-    "Takahashi S",
-    "Hiroyama Y",
-    "Okada T",
-    "Inoue M",
-    "Suzuki R"
-   ],
-   "doi": "10.11406/rinketsu.67.1557",
-   "types": [
-    "English Abstract",
-    "Journal Article"
-   ],
-   "title_ko": "[지역 협력 중요 경로를 통한 림프종 화학요법 후 지지 요법의 타당성 및 안전성: 후향적 연구]."
-  },
-  {
-   "pmid": "43127211",
-   "title": "Relationship between thymidine kinase 1 expression and the tissue bovine leukemia virus proviral load in bovine lymphoma.",
-   "journal": "The Journal of veterinary medical science",
-   "date": "2026 Dec 1",
-   "authors": [
-    "Kamitani K",
-    "Otsuka M",
-    "Okamoto M",
-    "Hirata H",
-    "Suzuki K"
-   ],
-   "doi": "10.1292/jvms.26-0425",
-   "types": [
-    "Journal Article"
-   ],
-   "title_ko": "소 림프종에서 티미딘 키나제 1 발현과 조직 소 백혈병 바이러스 프로바이러스 부하 사이의 관계."
-  },
-  {
-   "pmid": "43127163",
-   "title": "Value of ML-Based Radiomics for Preoperative Differentiation of NPC and Lymphoma on 18F-FDG PET/CT.",
-   "journal": "The Laryngoscope",
-   "date": "2026 Dec 2",
-   "authors": [
-    "Zhang J",
-    "Peng Y",
-    "Guo F",
-    "Wen T",
-    "Li J",
-    "Wang J",
-    "Wang Z",
-    "Si C",
-    "Liang Y"
-   ],
-   "doi": "10.1002/lary.70940",
-   "types": [
-    "Journal Article"
-   ],
-   "title_ko": "18F-FDG PET/CT에서 NPC 및 림프종의 수술 전 감별을 위한 ML 기반 방사선학의 가치."
-  },
-  {
-   "pmid": "43127153",
-   "title": "Mycosis fungoides with large-cell transformation metastatic to the central nervous system.",
-   "journal": "Journal of hematopathology",
-   "date": "2026 Dec 2",
-   "authors": [
-    "Neisani MA",
-    "Duplessis W",
-    "Yuan J",
-    "Jiang L",
-    "Dryden IJ",
-    "Li K"
-   ],
-   "doi": "10.1007/s12308-026-00754-x",
-   "types": [
-    "Journal Article",
-    "Case Reports"
-   ],
-   "title_ko": "중추신경계로 전이되는 대세포 변형을 갖는 균상 식육종."
-  },
-  {
-   "pmid": "43126118",
-   "title": "Dysregulated innate and adaptive immune function associated with zandelisib toxicity in subjects with relapsed/refractory follicular lymphoma.",
-   "journal": "British journal of haematology",
-   "date": "2026 Dec 2",
-   "authors": [
-    "Sasi BK",
-    "Murzin E",
-    "Martindale SP",
-    "Tyekucheva S",
-    "Ren Y",
-    "Zhou Y",
-    "Shupe SJ",
-    "Fernandes SM",
-    "Sun X",
-    "Yadav S",
-    "Machado JH",
-    "Wiley SE",
-    "Ghalie RG",
-    "Phillips TJ",
-    "Zelenetz AD",
-    "Lederer JA",
-    "Brown JR"
-   ],
-   "doi": "10.1111/bjh.71013",
-   "types": [
-    "Journal Article"
-   ],
-   "title_ko": "재발성/불응성 여포성 림프종 환자의 잔델리십 독성과 관련된 조절 장애가 있는 선천성 및 적응성 면역 기능."
-  },
-  {
-   "pmid": "43124842",
-   "title": "Novel CXCR4-Targeted Radioligands with Improved Tumor Uptake and Therapeutic Efficacy.",
-   "journal": "Molecular pharmaceutics",
-   "date": "2026 Nov 11",
-   "authors": [
-    "Astiazarán-Rascón IR",
-    "Kuo HT",
-    "Li L",
-    "Zeisler J",
-    "Ng P",
-    "Merkens H",
-    "Lau J",
-    "Lin KS",
-    "Bénard F"
-   ],
-   "doi": "10.1021/acs.molpharmaceut.6c00931",
-   "types": [
-    "Journal Article"
-   ],
-   "title_ko": "향상된 종양 흡수 및 치료 효능을 갖춘 새로운 CXCR4 표적 방사성 리간드."
-  },
-  {
-   "pmid": "43124721",
-   "title": "Selective XPO1/CRM1 Inhibitor Verdinexor (KPT-335): The First and Only Oral Treatment Fully Approved by the U.S. FDA for Canine Lymphoma.",
-   "journal": "Journal of medicinal chemistry",
-   "date": "2026 Nov 17",
-   "authors": [
-    "Ma Z",
-    "Song Z",
-    "Zhang J",
-    "Liu K",
-    "Han X",
-    "Vaca Roque JL",
-    "Vega AL",
-    "Zhou W"
-   ],
-   "doi": "10.1021/acs.jmedchem.6c03499",
-   "types": [
-    "Journal Article"
-   ],
-   "title_ko": "선택적 XPO1/CRM1 억제제 Verdinexor(KPT-335): 개 림프종에 대해 미국 FDA가 완전히 승인한 최초이자 유일한 경구 치료제입니다."
   }
  ]
 }
