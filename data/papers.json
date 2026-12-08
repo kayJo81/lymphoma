@@ -1,6 +1,409 @@
 {
- "updated": "2026-12-07T02:36:59+00:00",
+ "updated": "2026-12-08T07:11:23+00:00",
  "items": [
+  {
+   "pmid": "43149061",
+   "title": "Ocular adnexal mucosa-associated lymphoid tissue lymphoma masquerading as a conjunctival pyogenic granuloma.",
+   "journal": "BMJ case reports",
+   "date": "2026 Dec 7",
+   "authors": [
+    "Teigen J",
+    "Bueling Z",
+    "Bergstrom LK"
+   ],
+   "doi": "10.1136/bcr-2026-276471",
+   "types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "43149009",
+   "title": "Rapidly Progressive Bronchiolitis Obliterans Syndrome Following Rituximab-Containing Therapy for Follicular Lymphoma: Clinical, Radiologic, and Pathologic Features.",
+   "journal": "Korean journal of radiology",
+   "date": "2026 Dec",
+   "authors": [
+    "Shin SH",
+    "Oh S",
+    "Lee B",
+    "Jeon K",
+    "Lee J",
+    "Jeon YJ",
+    "Kim SJ",
+    "Kim WS",
+    "Yoon SE",
+    "Lee HY"
+   ],
+   "doi": "10.3348/kjr.2026.1097",
+   "types": [
+    "Journal Article",
+    "Case Reports"
+   ]
+  },
+  {
+   "pmid": "43148715",
+   "title": "Pre-existing Cognitive Impairment is Associated with Reduced Long-term Survival Following Chimeric Antigen Receptor T-cell Therapy for Non-Hodgkin's Lymphoma.",
+   "journal": "Transplantation and cellular therapy",
+   "date": "2026 Dec 7",
+   "authors": [
+    "Koh MJ",
+    "Kim SJ",
+    "Bromberg M",
+    "Shouval R",
+    "Hogan M",
+    "Parascondola A",
+    "Saldia A",
+    "Pavkovic E",
+    "Fernstedt S",
+    "Geva M",
+    "Gomez-Llobell M",
+    "Escribano-Serrat S",
+    "Einarsdottir S",
+    "Palomba ML",
+    "Dahi PB",
+    "Scordo M",
+    "Shah GL",
+    "Boardman A",
+    "Falchi L",
+    "Lue J",
+    "Salles GA",
+    "Sauter CS",
+    "Santomasso B",
+    "Park JH",
+    "Perales MA",
+    "Shahrokni A",
+    "Gonen M",
+    "Hamlin PA",
+    "Giralt SA",
+    "Lin RJ"
+   ],
+   "doi": "10.1016/j.jtct.2026.11.056",
+   "types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "43148221",
+   "title": "Peripheral blood CD34+ threshold for attaining the minimum collection target at first leukapheresis in patients with lymphomas and plasma cell disorders.",
+   "journal": "Transfusion and apheresis science : official journal of the World Apheresis Association : official journal of the European Society for Haemapheresis",
+   "date": "2026 Dec 4",
+   "authors": [
+    "de Souza BA",
+    "Reichert CO",
+    "Mendonça MC",
+    "Arrais-Rodrigues C",
+    "de Almeida-Neto C"
+   ],
+   "doi": "10.1016/j.transci.2026.104587",
+   "types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "43148069",
+   "title": "Fibrin-associated large B-cell lymphoma arising within an adrenal pseudocyst.",
+   "journal": "Medicina",
+   "date": "2026",
+   "authors": [
+    "González Mintrone T",
+    "Lozano MC",
+    "Silveyra D",
+    "Cordini G",
+    "Paes De Lima A",
+    "Carrozza D",
+    "Cabral Lorenzo MC",
+    "Contardo D"
+   ],
+   "doi": "",
+   "types": [
+    "Case Reports",
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "43147985",
+   "title": "Factors predicting response to CAR T cells in relapsed or refractory large B cell lymphoma.",
+   "journal": "Blood",
+   "date": "2026 Dec 4",
+   "authors": [
+    "Russler-Germain DA",
+    "Green MR",
+    "Hamilton MP"
+   ],
+   "doi": "10.1182/blood.2026034722",
+   "types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "43147983",
+   "title": "Response- and risk-adapted acalabrutinib plus rituximab in older patients with untreated mantle cell lymphoma (ALTAMIRA).",
+   "journal": "Blood",
+   "date": "2026 Dec 4",
+   "authors": [
+    "Jerkeman M",
+    "Wader KF",
+    "Glimelius I",
+    "Pasanen A",
+    "Kim W",
+    "Rask Kragh Jørgensen R",
+    "Hansen LK",
+    "Riise J",
+    "Hutchings M",
+    "Hansen MH",
+    "Elhussein HH",
+    "Niemann CU",
+    "El-Galaly TC",
+    "Ehinger M",
+    "Beiske K",
+    "Amini RM",
+    "Møller MB",
+    "Karjalainen-Lindsberg ML",
+    "Christensen JH"
+   ],
+   "doi": "10.1182/blood.2026036114",
+   "types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "43147935",
+   "title": "Pleural effusions in CLL/SLL: a clinical cohort study evaluating prognostic implications and treatment outcomes.",
+   "journal": "Leukemia & lymphoma",
+   "date": "2026 Dec 7",
+   "authors": [
+    "Lau K",
+    "Lu K",
+    "Reddy N",
+    "Kipps TJ",
+    "Choi M"
+   ],
+   "doi": "10.1080/10428194.2026.2762721",
+   "types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "43147318",
+   "title": "Case based review: oral minor salivary gland MALT lymphoma in primary Sjögren's syndrome: a case-based review with an illustrative palatal case.",
+   "journal": "Rheumatology international",
+   "date": "2026 Dec 7",
+   "authors": [
+    "Hamada Y",
+    "Suzuki T",
+    "Hatanaka K",
+    "Sasaki M",
+    "Aoki T"
+   ],
+   "doi": "10.1007/s00296-026-06360-5",
+   "types": [
+    "Journal Article",
+    "Case Reports",
+    "Review"
+   ]
+  },
+  {
+   "pmid": "43147284",
+   "title": "Do PET radiomics add value beyond quantitative metrics for early mortality prediction in primary CNS lymphoma? A multicenter externally validated study.",
+   "journal": "European journal of nuclear medicine and molecular imaging",
+   "date": "2026 Dec 7",
+   "authors": [
+    "Rozenblum L",
+    "Marin T",
+    "Houillier C",
+    "Hoang-Xuan K",
+    "Horowitz T",
+    "Bertucci A",
+    "Guedj E",
+    "Kas A",
+    "Fakhri GE"
+   ],
+   "doi": "10.1007/s00259-026-08342-y",
+   "types": [
+    "Journal Article",
+    "Multicenter Study",
+    "Validation Study"
+   ]
+  },
+  {
+   "pmid": "43147052",
+   "title": "Impact of JAK inhibitors on cancer immune surveillance by macrophages in patients with Rheumatoid Arthritis.",
+   "journal": "Arthritis & rheumatology (Hoboken, N.J.)",
+   "date": "2026 Dec 7",
+   "authors": [
+    "Paoletti A",
+    "Ly B",
+    "Srichuthesgaran P",
+    "Lopez RS",
+    "Taieb L",
+    "Moriot C",
+    "Nocturne G",
+    "Bitoun S",
+    "Mariette X"
+   ],
+   "doi": "10.1002/art.70415",
+   "types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "43146790",
+   "title": "Setting new standards in consolidation therapy for Primary CNS Lymphoma: The largest phase 3 trial in a rare disease.",
+   "journal": "Neuro-oncology",
+   "date": "2026 Dec 7",
+   "authors": [
+    "Dietrich J",
+    "Batchelor TT"
+   ],
+   "doi": "10.1093/neuonc/noag301",
+   "types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "43146691",
+   "title": "Mantle cell lymphoma and in situ follicular neoplasia in the same node: An uncommon finding.",
+   "journal": "Indian journal of pathology & microbiology",
+   "date": "2026 Dec 4",
+   "authors": [
+    "Cin S",
+    "Demiröz AS",
+    "Aki SH"
+   ],
+   "doi": "10.4103/ijpm.ijpm_981_25",
+   "types": [
+    "Journal Article",
+    "Case Reports"
+   ]
+  },
+  {
+   "pmid": "43146680",
+   "title": "Anaplastic lymphoma kinase gene alterations in adult renal cell carcinoma: A fluorescence in situ hybridization-based study from a tertiary care oncology center.",
+   "journal": "Indian journal of pathology & microbiology",
+   "date": "2026 Dec 4",
+   "authors": [
+    "Varshney K",
+    "Menon S",
+    "Shetty O",
+    "Desai SB"
+   ],
+   "doi": "10.4103/ijpm.ijpm_1097_25",
+   "types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "43145741",
+   "title": "Clinical characteristics, treatment patterns, and outcomes of B-cell non-Hodgkin lymphoma in Mexico: a real-world cohort study from a tertiary social security center.",
+   "journal": "Leukemia & lymphoma",
+   "date": "2026 Dec 6",
+   "authors": [
+    "Solis-Poblano JC",
+    "Silva-Ruacho R",
+    "Ortíz-López DV",
+    "Hernández-López JN",
+    "Zagoya-Martínez P",
+    "Pérez-Lozano U",
+    "García-Stivalet LA",
+    "López-Marthen JL",
+    "Munguía-Realpozo P",
+    "Mendoza-Pinto C",
+    "Montiel-Jarquín ÁJ"
+   ],
+   "doi": "10.1080/10428194.2026.2771628",
+   "types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "43145676",
+   "title": "Mycosis Fungoides With Large Cell Transformation Miscategorized as Primary Cutaneous Anaplastic Large Cell Lymphoma Before Correlation With Complete Skin Exam: A Report of 3 Cases.",
+   "journal": "Journal of cutaneous pathology",
+   "date": "2026 Dec 6",
+   "authors": [
+    "Gullickson MD",
+    "Agrawal S",
+    "Collie AM",
+    "Johnson EF"
+   ],
+   "doi": "10.1111/cup.70267",
+   "types": [
+    "Case Reports",
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "43145501",
+   "title": "PHGDH-Associated Serine Metabolism and R-CHOP Resistance in Diffuse Large B-Cell Lymphoma.",
+   "journal": "Cancer medicine",
+   "date": "2026 Dec",
+   "authors": [
+    "Liu Y",
+    "Zhang L",
+    "Hou S",
+    "Lu Y",
+    "Pan L"
+   ],
+   "doi": "10.1002/cam4.72548",
+   "types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "43145487",
+   "title": "Targeting G6PD with cinobufagin induces metabolic crisis and apoptosis in DLBCL.",
+   "journal": "Biology direct",
+   "date": "2026 Sep 15",
+   "authors": [
+    "He S",
+    "Xie X",
+    "Zhai L",
+    "Liu Y",
+    "Tang Y",
+    "Fu H",
+    "Li J",
+    "Xu G",
+    "Xiao Q",
+    "Wang T",
+    "Zhang X",
+    "Liu Y"
+   ],
+   "doi": "10.1186/s13062-026-00984-0",
+   "types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "43145015",
+   "title": "Epstein-Barr Virus-Positive Diffuse Large B-Cell Lymphoma of the Nasopharynx Presenting With Neck Pain: A Case Report.",
+   "journal": "Cancer reports (Hoboken, N.J.)",
+   "date": "2026 Dec",
+   "authors": [
+    "Liang J",
+    "Fan H"
+   ],
+   "doi": "10.1002/cnr2.70739",
+   "types": [
+    "Case Reports",
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "43144855",
+   "title": "[Analysis of the epidemiological characteristics and treatment of wounds in pediatric patients with hematologic malignancies].",
+   "journal": "Zhonghua shao shang yu chuang mian xiu fu za zhi",
+   "date": "2026 Nov 20",
+   "authors": [
+    "Zhu H",
+    "Liu ZY",
+    "Guo CL",
+    "Chen K"
+   ],
+   "doi": "10.3760/cma.j.cn501225-20250623-00278",
+   "types": [
+    "English Abstract",
+    "Journal Article"
+   ]
+  },
   {
    "pmid": "43144589",
    "title": "Richter Transformation in a 72-Year-Old Male with Complex Karyotype, TP53 Deletion, and Concurrent MYC Gain: A Fatal Case of Spontaneous Tumor Lysis Syndrome.",
@@ -274,7 +677,8 @@
    ],
    "doi": "10.1007/s13730-026-01204-4",
    "types": [
-    "Journal Article"
+    "Journal Article",
+    "Case Reports"
    ]
   },
   {
@@ -619,7 +1023,8 @@
    ],
    "doi": "10.1186/s13256-026-06767-5",
    "types": [
-    "Journal Article"
+    "Journal Article",
+    "Case Reports"
    ]
   },
   {
@@ -637,6 +1042,7 @@
    ],
    "doi": "10.1007/s13730-026-01211-5",
    "types": [
+    "Case Reports",
     "Journal Article"
    ]
   },
@@ -775,405 +1181,6 @@
     "China National Children’s Medical Center-Shanghai Long-Term Follow-Up (NCMCs-LTFU) Study Group"
    ],
    "doi": "10.1007/s12519-026-01118-2",
-   "types": [
-    "Journal Article"
-   ]
-  },
-  {
-   "pmid": "43137883",
-   "title": "Leukemic non-nodal mantle cell lymphoma incidentally discovered during assisted reproduction treatment.",
-   "journal": "Journal of hematopathology",
-   "date": "2026 Dec 4",
-   "authors": [
-    "Magnoli F",
-    "Maffioli M",
-    "Cominetti D",
-    "Meroni E",
-    "Coscia M",
-    "La Rosa S"
-   ],
-   "doi": "10.1007/s12308-026-00755-w",
-   "types": [
-    "Journal Article"
-   ]
-  },
-  {
-   "pmid": "43136746",
-   "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-   "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-   "date": "2026 Dec",
-   "authors": [
-    "Zhu X",
-    "Abuduwaili Z",
-    "Jin J",
-    "Xu Y"
-   ],
-   "doi": "10.1002/alz71965_001422",
-   "types": [
-    "Journal Article"
-   ]
-  },
-  {
-   "pmid": "43135929",
-   "title": "Symmetrical bilateral axillary lymph node metastasis from BRAF V600E- and TERT promoter-mutated papillary thyroid carcinoma in a 51-year-old man: a case report.",
-   "journal": "Gland surgery",
-   "date": "2026 Nov 17",
-   "authors": [
-    "Yue J",
-    "Sun R",
-    "Liu D",
-    "Zhang H"
-   ],
-   "doi": "10.21037/gs-2026-0453",
-   "types": [
-    "Case Reports",
-    "Journal Article"
-   ]
-  },
-  {
-   "pmid": "43135883",
-   "title": "Follicular Mucinosis of the Eyebrow as a Cutaneous Clue to Classic Hodgkin Lymphoma: A Case Report.",
-   "journal": "Cureus",
-   "date": "2026 Nov 3",
-   "authors": [
-    "Sierra Franco A",
-    "Hernández Torres MLM",
-    "Hernández Arana MDS",
-    "Sol BS"
-   ],
-   "doi": "10.7759/cureus.119069",
-   "types": [
-    "Case Reports",
-    "Journal Article"
-   ]
-  },
-  {
-   "pmid": "43135876",
-   "title": "Mechanisms of kinase inhibitor resistance in subtypes of cutaneous T-cell lymphomas.",
-   "journal": "Frontiers in hematology",
-   "date": "2026 May 12",
-   "authors": [
-    "Yescas JA",
-    "Bunick CG",
-    "Grada A",
-    "Guitart J",
-    "Torres-Cabala CA",
-    "Le Poole IC",
-    "Zhou XA"
-   ],
-   "doi": "10.3389/frhem.2026.1812908",
-   "types": [
-    "Journal Article"
-   ]
-  },
-  {
-   "pmid": "43135593",
-   "title": "Epiglottic Autoamputation Following Direct Laryngoscopy-Guided Biopsy of Diffuse Large B-Cell Lymphoma: A Case Report.",
-   "journal": "Case reports in otolaryngology",
-   "date": "2026 Dec 3",
-   "authors": [
-    "Brenner TJ",
-    "Langford JH",
-    "Thomas SJ",
-    "Isaacson DJ"
-   ],
-   "doi": "10.1155/crot/1565233",
-   "types": [
-    "Journal Article"
-   ]
-  },
-  {
-   "pmid": "43135540",
-   "title": "Marked Regression of a Pediatric Bladder Neck Inflammatory Pseudotumor following Treatment of Chronic Constipation: A Case Report.",
-   "journal": "Surgical case reports",
-   "date": "2026 Dec 2",
-   "authors": [
-    "Sasaki T",
-    "Sakai H",
-    "Nemoto Y",
-    "Kawami A",
-    "Tamekai M",
-    "Suzuki R",
-    "Takada H",
-    "Takemura N",
-    "Matsuoka R",
-    "Masumoto K"
-   ],
-   "doi": "10.70352/scrj.cr.26-0615",
-   "types": [
-    "Case Reports",
-    "Journal Article"
-   ]
-  },
-  {
-   "pmid": "43135261",
-   "title": "Diffuse Large B-cell Lymphoma Involving the Scalp, Cranial Vault, and Intracranial Compartment: A Case Report.",
-   "journal": "Cureus",
-   "date": "2026 Nov 2",
-   "authors": [
-    "Torres-Manricker LM",
-    "Valle-Calderon MT",
-    "Guerrero-Visoso JA"
-   ],
-   "doi": "10.7759/cureus.119024",
-   "types": [
-    "Case Reports",
-    "Journal Article"
-   ]
-  },
-  {
-   "pmid": "43134809",
-   "title": "Case Report: Visceral leishmaniasis-associated hemophagocytic lymphohistiocytosis: three diagnostic pathways and a preventable diagnostic odyssey.",
-   "journal": "Frontiers in immunology",
-   "date": "2026 Nov 16",
-   "authors": [
-    "Dai Y",
-    "Xiao Y",
-    "Xie R",
-    "Zhong X",
-    "Wu Y",
-    "Niu T",
-    "Zhao A"
-   ],
-   "doi": "10.3389/fimmu.2026.2008773",
-   "types": [
-    "Case Reports",
-    "Journal Article"
-   ]
-  },
-  {
-   "pmid": "43134735",
-   "title": "Low pectoralis muscle index is associated with inferior survival in standard-risk newly diagnosed multiple myeloma.",
-   "journal": "Therapeutic advances in hematology",
-   "date": "2026 Oct 11",
-   "authors": [
-    "Go SI",
-    "Yoon SH",
-    "Park S",
-    "Choi BH",
-    "Kang MH",
-    "Jeong EJ",
-    "Moon BS",
-    "Lee GW"
-   ],
-   "doi": "10.1177/20406207261495857",
-   "types": [
-    "Journal Article"
-   ]
-  },
-  {
-   "pmid": "43134729",
-   "title": "Efficacy and safety of chimeric antigen receptor T-cell (CAR-T) therapy in hematologic malignancies: A two-year living systematic review update.",
-   "journal": "Therapeutic advances in hematology",
-   "date": "2026 Nov 13",
-   "authors": [
-    "Saiz LC",
-    "Leache L",
-    "Gutiérrez-Valencia M",
-    "Erviti J",
-    "Rojas Reyes MX"
-   ],
-   "doi": "10.1177/20406207261481200",
-   "types": [
-    "Journal Article",
-    "Review"
-   ]
-  },
-  {
-   "pmid": "43134723",
-   "title": "Biomarkers in hematological malignancies: A narrative review of diagnostic, prognostic, and predictive applications.",
-   "journal": "Therapeutic advances in hematology",
-   "date": "2026 Oct 26",
-   "authors": [
-    "Chorya H",
-    "Maity M",
-    "Sachdeva P",
-    "Chenna VB",
-    "Mareedu T",
-    "Chandra P",
-    "Fayaz F",
-    "Younas S",
-    "Mohammed S",
-    "Bhasin PG",
-    "Aminpoor H"
-   ],
-   "doi": "10.1177/20406207261497107",
-   "types": [
-    "Journal Article",
-    "Review"
-   ]
-  },
-  {
-   "pmid": "43134642",
-   "title": "Transient mRNA-LNP Delivery of the Tardigrade Protein Dsup Protects Airway Epithelium from Bleomycin-Induced Injury.",
-   "journal": "bioRxiv : the preprint server for biology",
-   "date": "2026 Nov 27",
-   "authors": [
-    "Sutton IC",
-    "Cuhat P",
-    "Watson A",
-    "Wohlford-Lenane C",
-    "Elizalde EJ",
-    "Fines C",
-    "Kirtane AR",
-    "Cooney AL",
-    "Szachowicz PJ",
-    "Byrne JD"
-   ],
-   "doi": "10.64898/2026.11.25.769277",
-   "types": [
-    "Journal Article",
-    "Preprint"
-   ]
-  },
-  {
-   "pmid": "43134638",
-   "title": "Case Report: Rare coexistence of primary Sjögren's syndrome and IgA-type lymphoplasmacytic lymphoma successfully treated with rituximab and orelabrutinib.",
-   "journal": "Frontiers in immunology",
-   "date": "2026 Nov 19",
-   "authors": [
-    "Xiao P",
-    "Zhang L",
-    "Gao Z"
-   ],
-   "doi": "10.3389/fimmu.2026.2015223",
-   "types": [
-    "Case Reports",
-    "Journal Article"
-   ]
-  },
-  {
-   "pmid": "43134373",
-   "title": "Multistate Modeling Across the Disease Course in Advanced Stage Classic Hodgkin Lymphoma (cHL): A Report from the HoLISTIC Consortium.",
-   "journal": "Research square",
-   "date": "2026 Nov 24",
-   "authors": [
-    "Rodday AM",
-    "Parsons S",
-    "Cui Z",
-    "Counsell N",
-    "Rossetti S",
-    "Upshaw J",
-    "Kirkwood A",
-    "Cerhan J",
-    "Friedberg J",
-    "Gallamini A",
-    "Hodgson D",
-    "Johnson P",
-    "Radford J",
-    "Stephens D",
-    "Maurer M",
-    "Evens A"
-   ],
-   "doi": "10.21203/rs.3.rs-11640039/v1",
-   "types": [
-    "Journal Article",
-    "Preprint"
-   ]
-  },
-  {
-   "pmid": "43133734",
-   "title": "Glycine Chloramine Induces Spatially Patterned DNA Hypomethylation During Replication in Colorectal Cancer Cells.",
-   "journal": "Environmental and molecular mutagenesis",
-   "date": "2027 Jan",
-   "authors": [
-    "Damiano OM",
-    "Helem SJ",
-    "Hampton MB",
-    "Stevens AJ",
-    "Seddon AR"
-   ],
-   "doi": "10.1002/em.70095",
-   "types": [
-    "Journal Article"
-   ]
-  },
-  {
-   "pmid": "43133290",
-   "title": "Chemotherapy remains effective in ALK-TKI therapy: a retrospective analysis in ALK-positive advanced NSCLC.",
-   "journal": "BMC cancer",
-   "date": "2026 Aug 11",
-   "authors": [
-    "Li H",
-    "Ye L",
-    "Wang W",
-    "Cheng J",
-    "Hong W",
-    "Ji Y",
-    "Xu X"
-   ],
-   "doi": "10.1186/s12885-026-16673-0",
-   "types": [
-    "Journal Article"
-   ]
-  },
-  {
-   "pmid": "43132890",
-   "title": "Targeting C4d to overcome resistance to antibody-based immunotherapy: an in vitro study.",
-   "journal": "Cancer immunology, immunotherapy : CII",
-   "date": "2026 Sep 13",
-   "authors": [
-    "Budka D",
-    "Stasiłojć G",
-    "Stasiłojć M",
-    "Kusowska A",
-    "Bieńkowski M",
-    "Bobrowicz M",
-    "Blom AM",
-    "Winiarska M",
-    "Okrój M"
-   ],
-   "doi": "10.1007/s00262-026-04567-w",
-   "types": [
-    "Journal Article"
-   ]
-  },
-  {
-   "pmid": "43132647",
-   "title": "Protective effects of escin against ethanol-induced gastric mucosal injury in rats via regulation of TNF-α/NF-κB signaling pathway.",
-   "journal": "Journal of integrative medicine",
-   "date": "2026 Nov 16",
-   "authors": [
-    "Shen Y",
-    "Zhao XY",
-    "Zhou ZY",
-    "Han JL",
-    "Zhang HZ",
-    "Yin J",
-    "Si SP",
-    "Ding LJ",
-    "Ji L",
-    "Zhang YN",
-    "Lyu ZF",
-    "Tian WY",
-    "Lyu JL",
-    "Zhu HH",
-    "Chen FJ",
-    "Zhan Q",
-    "An FM"
-   ],
-   "doi": "10.1016/j.joim.2026.11.003",
-   "types": [
-    "Journal Article"
-   ]
-  },
-  {
-   "pmid": "43132102",
-   "title": "Regulation of programmed cell death 1 ligand 1 (PD-L1) and programmed cell death 1 ligand 2 (PD-L2) in conventional dendritic cells.",
-   "journal": "Journal of immunology (Baltimore, Md. : 1950)",
-   "date": "2026 Nov 30",
-   "authors": [
-    "Blum AB",
-    "Macri C",
-    "Babaei D",
-    "Harvie M",
-    "Puppi M",
-    "Bridges CS",
-    "Daniel Lacorazza H",
-    "Villadangos JA",
-    "Mintern JD"
-   ],
-   "doi": "10.1093/jimmun/vkag318",
    "types": [
     "Journal Article"
    ]

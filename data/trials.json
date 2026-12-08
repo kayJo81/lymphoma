@@ -1,47 +1,746 @@
 {
- "updated": "2026-12-07T02:40:19+00:00",
+ "updated": "2026-12-08T07:14:44+00:00",
  "items": [
   {
-   "nct": "NCT07342478",
-   "title": "ROCKET-CLL Global Phase 3 Study: Rocbrutinib vs Pirtobrutinib in cBTKi-Pretreated R/R CLL/SLL",
-   "phase": "Phase 3",
+   "nct": "NCT06393738",
+   "title": "A Study of ARV-393 in Relapsed/Refractory Non-Hodgkin Lymphoma.",
+   "phase": "Phase 1",
    "status": "모집 중",
-   "sponsor": "Newave Pharmaceutical Inc",
+   "sponsor": "Arvinas Inc.",
    "conditions": [
-    "CLL / SLL",
-    "CLL (Chronic Lymphocytic Leukemia)",
-    "CLL, Refractory",
-    "CLL, Relapsed"
+    "Relapsed/Refractory (R/R) Mature B Cell Non Hodgkin Lymphoma (NHL)",
+    "Relapsed/Refractory (R/R) Angioimmunoblastic T-cell Lymphoma (AITL)"
    ],
    "interventions": [
-    "Rocbrutinib",
-    "Pirtobrutinib"
+    "ARV-393",
+    "Glofitamab"
    ],
    "korea": false,
    "sites": [],
-   "start": "2026-04-23",
+   "start": "2024-09-05",
+   "updated": "2026-12-07"
+  },
+  {
+   "nct": "NCT04728893",
+   "title": "Efficacy and Safety of Nemtabrutinib (MK-1026) in Participants With Hematologic Malignancies (MK-1026-003)",
+   "phase": "Phase 2",
+   "status": "모집 중",
+   "sponsor": "Merck Sharp & Dohme LLC",
+   "conditions": [
+    "Hematologic Malignancies",
+    "Waldenstroms Macroglobulinaemia",
+    "Non-Hodgkins Lymphoma",
+    "Chronic Lymphocytic Leukaemia"
+   ],
+   "interventions": [
+    "Nemtabrutinib"
+   ],
+   "korea": true,
+   "sites": [
+    {
+     "name": "Severance Hospital Yonsei University Health System ( Site 2201)",
+     "city": "Seoul"
+    },
+    {
+     "name": "Samsung Medical Center ( Site 2200)",
+     "city": "Seoul"
+    }
+   ],
+   "start": "2021-04-05",
+   "updated": "2026-12-07"
+  },
+  {
+   "nct": "NCT07784101",
+   "title": "A Study to Compare the Efficacy of ICP-248 in Combination With Orelabrutinib Versus Pirtobrutinib in Participants With Relapsed or Refractory Mantle Cell Lymphoma (r/r MCL)",
+   "phase": "Phase 3",
+   "status": "모집 중",
+   "sponsor": "Beijing InnoCare Pharma Tech Co., Ltd.",
+   "conditions": [
+    "Relapsed or Refractory Mantle Cell Lymphoma (MCL)"
+   ],
+   "interventions": [
+    "ICP-248",
+    "Pirtobrutinib",
+    "Orelabrutinib"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2026-11-30",
+   "updated": "2026-12-07"
+  },
+  {
+   "nct": "NCT04002947",
+   "title": "Acalabrutinib With DA-EPOCH-R or R-CHOP for People With Untreated Diffuse Large B-cell Lymphoma",
+   "phase": "Phase 2",
+   "status": "모집 중",
+   "sponsor": "National Cancer Institute (NCI)",
+   "conditions": [
+    "Non-Hodgkin's Lymphoma",
+    "Diffuse Large B-Cell Lymphoma",
+    "DLBCL",
+    "NHL"
+   ],
+   "interventions": [
+    "DA-EPOCH",
+    "Rituximab",
+    "CHOP",
+    "Acalabrutinib"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2019-08-05",
+   "updated": "2026-12-07"
+  },
+  {
+   "nct": "NCT07977437",
+   "title": "Lattice Adaptive Radiotherapy Protocol (LARP) for Symptomatic, Bulky Tumors",
+   "phase": "Phase 2",
+   "status": "모집 중",
+   "sponsor": "University of California, Irvine",
+   "conditions": [
+    "Anus Neoplasm",
+    "Bulky Tumors",
+    "Breast Neoplasm",
+    "Cervix Neoplasm"
+   ],
+   "interventions": [
+    "Lattice Adaptive Radiotherapy"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2026-11-20",
+   "updated": "2026-12-07"
+  },
+  {
+   "nct": "NCT06136559",
+   "title": "A Study of Nemtabrutinib (MK-1026) Versus Comparator (Investigator's Choice of Ibrutinib or Acalabrutinib) in First Line (1L) Chronic Lymphocytic Leukemia (CLL)/ Small Lymphocytic Lymphoma (SLL) (MK-1026-011/BELLWAVE-011)",
+   "phase": "Phase 3",
+   "status": "모집 중",
+   "sponsor": "Merck Sharp & Dohme LLC",
+   "conditions": [
+    "Chronic Lymphocytic Leukemia",
+    "Small Lymphocytic Lymphoma"
+   ],
+   "interventions": [
+    "Nemtabrutinib",
+    "Ibrutinib",
+    "Acalabrutinib"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2023-12-13",
+   "updated": "2026-12-07"
+  },
+  {
+   "nct": "NCT06806033",
+   "title": "Evaluate Optimization of CRS Profile for Glofit Monotherapy and Glofit+GemOx in R/R Aggressive B-NHL",
+   "phase": "Phase 2",
+   "status": "모집 중",
+   "sponsor": "Hoffmann-La Roche",
+   "conditions": [
+    "Relapsed or Refractory Aggressive B-Cell Non-Hodgkins Lymphoma"
+   ],
+   "interventions": [
+    "Obinutuzumab",
+    "Glofitamab",
+    "Gemcitabine",
+    "Oxaliplatin"
+   ],
+   "korea": true,
+   "sites": [
+    {
+     "name": "Seoul National University Bundang Hospital",
+     "city": "Seongnam-si"
+    },
+    {
+     "name": "Seoul National University Hospital",
+     "city": "Seoul"
+    },
+    {
+     "name": "Asan Medical Center",
+     "city": "Seoul"
+    }
+   ],
+   "start": "2025-03-05",
+   "updated": "2026-12-07"
+  },
+  {
+   "nct": "NCT03223610",
+   "title": "Venetoclax, Ibrutinib, Prednisone, Obinutuzumab, and Revlimid (ViPOR) in Relapsed/Refractory B-cell Lymphoma",
+   "phase": "Phase 1/Phase 2",
+   "status": "모집 중",
+   "sponsor": "National Cancer Institute (NCI)",
+   "conditions": [
+    "Lymphoma",
+    "Non-Hodgkin Lymphoma",
+    "Diffuse Large B-Cell Lymphoma",
+    "Burkitt Lymphoma"
+   ],
+   "interventions": [
+    "Venetoclax",
+    "Ibrutinib",
+    "Prednisone",
+    "Obinutuzumab",
+    "Revlimid (lenalidomide)"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2018-02-09",
+   "updated": "2026-12-07"
+  },
+  {
+   "nct": "NCT07572136",
+   "title": "Anti-CRLF2-R/TSLPR Chimeric Antigen Receptor T Cells (TSLPR-CART) in Participants With Recurrent or Refractory CRLF2-R/TSLPR-Overexpressing B-Cell Acute Lymphoblastic Leukemia (B-ALL)",
+   "phase": "Phase 1",
+   "status": "모집 중",
+   "sponsor": "National Cancer Institute (NCI)",
+   "conditions": [
+    "B-All",
+    "Acute Lymphoblastic Leukemia"
+   ],
+   "interventions": [
+    "TSLPR-CART",
+    "Cyclophosphamide",
+    "Fludarabine"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2026-12-10",
+   "updated": "2026-12-07"
+  },
+  {
+   "nct": "NCT01371630",
+   "title": "Inotuzumab Ozogamicin and Combination Chemotherapy in Treating Patients With Acute Lymphoblastic Leukemia",
+   "phase": "Phase 1/Phase 2",
+   "status": "모집 중",
+   "sponsor": "M.D. Anderson Cancer Center",
+   "conditions": [
+    "B Acute Lymphoblastic Leukemia With t(9;22)(q34.1;q11.2); BCR-ABL1",
+    "B Acute Lymphoblastic Leukemia, Philadelphia Chromosome Negative",
+    "Burkitt-Like Lymphoma With 11q Aberration",
+    "High Grade B-Cell Lymphoma With MYC and BCL2 and/or BCL6 Rearrangements"
+   ],
+   "interventions": [
+    "Blinatumomab",
+    "Cyclophosphamide",
+    "Cytarabine",
+    "Dexamethasone",
+    "Inotuzumab Ozogamicin",
+    "Laboratory Biomarker Analysis",
+    "Mercaptopurine",
+    "Methotrexate",
+    "Prednisone",
+    "Rituximab",
+    "Vincristine"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2011-08-26",
+   "updated": "2026-12-07"
+  },
+  {
+   "nct": "NCT06390956",
+   "title": "Pirtobrutinib in Combination With Rituximab in Adults With Untreated Marginal Zone Lymphoma (PIONEER-MZL)",
+   "phase": "Phase 2",
+   "status": "모집 중",
+   "sponsor": "University of Utah",
+   "conditions": [
+    "Marginal Zone Lymphoma"
+   ],
+   "interventions": [
+    "Pirtobrutinib",
+    "Rituximab"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2025-02-04",
+   "updated": "2026-12-07"
+  },
+  {
+   "nct": "NCT06357754",
+   "title": "Transgene And Applicable Insertional Mutagenesis in Qualifying Events After Bristol-Myers Squibb Gene-Modified Cell Therapy",
+   "phase": "",
+   "status": "모집 중",
+   "sponsor": "Bristol-Myers Squibb",
+   "conditions": [
+    "Non-Hodgkin Lymphoma",
+    "Chronic Lymphocytic Leukaemia",
+    "Multiple Myeloma",
+    "Systemic Lupus Erythematosus"
+   ],
+   "interventions": [
+    "Idecabtagene vicleucel",
+    "Lisocabtagene maraleucel",
+    "Zolacabtagene autoleucel",
+    "Tunlucabtagene autoleucel",
+    "BMS-986515",
+    "Arlocabtagene autoleucel"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2023-10-06",
+   "updated": "2026-12-07"
+  },
+  {
+   "nct": "NCT04871607",
+   "title": "Yttrium-90 Labeled Anti-CD25 Monoclonal Antibody Combined With BEAM Chemotherapy Conditioning for the Treatment of Primary Refractory or Relapsed Hodgkin Lymphoma",
+   "phase": "Phase 2",
+   "status": "모집 중",
+   "sponsor": "City of Hope Medical Center",
+   "conditions": [
+    "Recurrent Hodgkin Lymphoma",
+    "Refractory Hodgkin Lymphoma"
+   ],
+   "interventions": [
+    "Basiliximab",
+    "Carmustine",
+    "Cytarabine",
+    "Etoposide",
+    "Genetically Engineered Hematopoietic Stem Progenitor Cells",
+    "Recombinant Granulocyte Colony-Stimulating Factor",
+    "Yttrium Y 90 Basiliximab"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2021-11-02",
+   "updated": "2026-12-07"
+  },
+  {
+   "nct": "NCT07513129",
+   "title": "Venetoclax, Dexamethasone, Bortezomib, and Daratumumab For The Treatment Of Adolescent And Young Adults With Relapsed Or Refractory T-Cell Acute Lymphoblastic Leukemia And T-cell Acute Lymphoblastic Lymphoma",
+   "phase": "Phase 1",
+   "status": "모집 중",
+   "sponsor": "M.D. Anderson Cancer Center",
+   "conditions": [
+    "T-cell Acute Lymphoblastic Leukemia",
+    "Lymphoma"
+   ],
+   "interventions": [
+    "Venetoclax",
+    "Dexamethasone",
+    "Bortezomib",
+    "Daratumumab"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2026-06-05",
+   "updated": "2026-12-07"
+  },
+  {
+   "nct": "NCT07691606",
+   "title": "A Study of ARC-02 in B-cell NHL",
+   "phase": "Phase 1",
+   "status": "모집 중",
+   "sponsor": "Taiho Oncology, Inc.",
+   "conditions": [
+    "B-cell Non Hodgkin Lymphoma"
+   ],
+   "interventions": [
+    "ARC-02",
+    "Rituximab"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2026-06-22",
+   "updated": "2026-12-07"
+  },
+  {
+   "nct": "NCT05621291",
+   "title": "A Multicenter Study to Evaluate Next-Generation Sequencing (NGS) Testing and Monitoring of B-Cell Recovery to Guide Management Following Chimeric Antigen Receptor T-cell (CART) Induced Remission in Children and Young Adults With B Lineage Acute Lymph...",
+   "phase": "",
+   "status": "모집 중",
+   "sponsor": "National Cancer Institute (NCI)",
+   "conditions": [
+    "B-All",
+    "Acute Lymphoblastic Leukemia"
+   ],
+   "interventions": [
+    "NGS testing"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2026-12-10",
+   "updated": "2026-12-07"
+  },
+  {
+   "nct": "NCT05886036",
+   "title": "Comparing the Effectiveness of the Immunotherapy Agents Rituximab or Mosunetuzumab in Patients With Nodular Lymphocyte-Predominant Hodgkin Lymphoma, NORM Trial",
+   "phase": "Phase 2",
+   "status": "모집 중",
+   "sponsor": "National Cancer Institute (NCI)",
+   "conditions": [
+    "Nodular Lymphocyte Predominant B-Cell Lymphoma",
+    "Recurrent Nodular Lymphocyte Predominant B-Cell Lymphoma",
+    "Refractory Nodular Lymphocyte Predominant B-Cell Lymphoma"
+   ],
+   "interventions": [
+    "Biopsy Procedure",
+    "Biospecimen Collection",
+    "Bone Marrow Biopsy",
+    "Computed Tomography",
+    "Fludeoxyglucose F-18",
+    "Mosunetuzumab",
+    "Positron Emission Tomography",
+    "Rituximab",
+    "Rituximab and Hyaluronidase Human"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2024-01-23",
+   "updated": "2026-12-07"
+  },
+  {
+   "nct": "NCT07387926",
+   "title": "Safety and Efficacy of Asciminib in Pediatrics and Young Adults With Relapse/Refractory (r/r) Philadelphia Positive (Ph+) or ABL-class Ph-like Acute Lymphoblastic Leukemia (ALL)",
+   "phase": "Phase 1/Phase 2",
+   "status": "모집 중",
+   "sponsor": "Novartis Pharmaceuticals",
+   "conditions": [
+    "Acute Lymphoblastic Leukemia",
+    "Leukemia, Lymphoblastic, Acute, Philadelphia-Positive",
+    "Philadelphia Chromosome Positive Acute Lymphoblastic Leukemia"
+   ],
+   "interventions": [
+    "Asciminib Adult formulation",
+    "Asciminib Pediatric formulation",
+    "Dexamethasone",
+    "Vincristine",
+    "Blinatumomab",
+    "Methotrexate (intrathecal)",
+    "Cytarabine (intrathecal)",
+    "Hydrocortisone (intrathecal)",
+    "Prednisolone (intrathecal)"
+   ],
+   "korea": true,
+   "sites": [
+    {
+     "name": "Novartis Investigative Site",
+     "city": "Seoul"
+    }
+   ],
+   "start": "2026-07-05",
+   "updated": "2026-12-07"
+  },
+  {
+   "nct": "NCT07422610",
+   "title": "Pharmacokinetics and Safety Study of Pelabresib in Patients With Advanced Malignancies and Hepatic Impairment",
+   "phase": "Phase 1",
+   "status": "모집 중",
+   "sponsor": "Novartis Pharmaceuticals",
+   "conditions": [
+    "Advanced Malignancies and Hepatic Impairment"
+   ],
+   "interventions": [
+    "pelabresib"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2026-04-24",
+   "updated": "2026-12-07"
+  },
+  {
+   "nct": "NCT07123454",
+   "title": "A Phase I/II Study of AZD4512 Monotherapy or in Combination With Anticancer Agents in Participants With Relapsed/Refractory B-cell Non-Hodgkin Lymphoma",
+   "phase": "Phase 1/Phase 2",
+   "status": "모집 중",
+   "sponsor": "AstraZeneca",
+   "conditions": [
+    "B-cell Non-Hodgkin Lymphoma"
+   ],
+   "interventions": [
+    "AZD4512",
+    "Surovatamig"
+   ],
+   "korea": true,
+   "sites": [
+    {
+     "name": "Research Site",
+     "city": "Seoul"
+    }
+   ],
+   "start": "2025-09-24",
+   "updated": "2026-12-07"
+  },
+  {
+   "nct": "NCT07406230",
+   "title": "Methotrexate Early Toxicity Monitoring",
+   "phase": "",
+   "status": "모집 중",
+   "sponsor": "Assistance Publique Hopitaux De Marseille",
+   "conditions": [
+    "Primary Central Nervous System Lymphoma"
+   ],
+   "interventions": [
+    "methotrexate plasmatic dosing"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2026-12",
+   "updated": "2026-12-07"
+  },
+  {
+   "nct": "NCT02682667",
+   "title": "Biospecimen Procurement for Center for Immuno-Oncology Immunotherapy Protocols",
+   "phase": "",
+   "status": "모집 중",
+   "sponsor": "National Cancer Institute (NCI)",
+   "conditions": [
+    "Multiple Myeloma",
+    "Lymphoma, Non-Hodgkin",
+    "Leukemia-Lymphoma, Adult T-Cell",
+    "Hodgkin Disease"
+   ],
+   "interventions": [],
+   "korea": false,
+   "sites": [],
+   "start": "2016-04-11",
+   "updated": "2026-12-07"
+  },
+  {
+   "nct": "NCT06610344",
+   "title": "BHB & CAR-T for Lymphomas",
+   "phase": "",
+   "status": "모집 중",
+   "sponsor": "Abramson Cancer Center at Penn Medicine",
+   "conditions": [
+    "Large B-cell Lymphoma"
+   ],
+   "interventions": [
+    "R-1,3-Butanediol"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2025-01-07",
+   "updated": "2026-12-07"
+  },
+  {
+   "nct": "NCT04104776",
+   "title": "A Study of Tulmimetostat DZR123 (CPI-0209) in Patients With Advanced Solid Tumors and Lymphomas",
+   "phase": "Phase 1/Phase 2",
+   "status": "모집 중",
+   "sponsor": "Novartis Pharmaceuticals",
+   "conditions": [
+    "Advanced Solid Tumor",
+    "Diffuse Large B Cell Lymphoma",
+    "Lymphoma, T-Cell",
+    "Mesothelioma, Malignant"
+   ],
+   "interventions": [
+    "Tulmimetostat",
+    "Enzalutamide"
+   ],
+   "korea": true,
+   "sites": [
+    {
+     "name": "Keimyung University - Dongsan Medical Center",
+     "city": "Daegu"
+    },
+    {
+     "name": "National Cancer Center",
+     "city": "Goyang-si"
+    },
+    {
+     "name": "Gachon University Gil Medical Center",
+     "city": "Incheon"
+    },
+    {
+     "name": "Seoul National University Hospital",
+     "city": "Seoul"
+    },
+    {
+     "name": "Severance Hospital, Yonsei University Health System",
+     "city": "Seoul"
+    },
+    {
+     "name": "Asan Medical Center",
+     "city": "Seoul"
+    },
+    {
+     "name": "Gangnam Severance Hospital",
+     "city": "Seoul"
+    },
+    {
+     "name": "The Catholic University of Korea, Seoul St. Mary's Hospital",
+     "city": "Seoul"
+    }
+   ],
+   "start": "2019-09-16",
+   "updated": "2026-12-07"
+  },
+  {
+   "nct": "NCT00900198",
+   "title": "Collection of Tissue Samples for Cancer Research",
+   "phase": "",
+   "status": "모집 중",
+   "sponsor": "National Cancer Institute (NCI)",
+   "conditions": [
+    "Neoplasms",
+    "Lymphomas",
+    "Multiple Myeloma",
+    "Myelodysplastic Syndrome"
+   ],
+   "interventions": [
+    "Biopsy"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2006-07-06",
+   "updated": "2026-12-07"
+  },
+  {
+   "nct": "NCT07069699",
+   "title": "Testing the Safety of Anti-Cancer Drug, CX-5461 (Pidnarulex), in Treating Lymphoma With Specific Changes in the MYC Gene",
+   "phase": "Phase 1/Phase 2",
+   "status": "모집 중",
+   "sponsor": "National Cancer Institute (NCI)",
+   "conditions": [
+    "Burkitt Lymphoma",
+    "Double-Expressor Lymphoma",
+    "High Grade B-Cell Lymphoma With MYC and BCL2 and/or BCL6 Rearrangements"
+   ],
+   "interventions": [
+    "Biopsy Procedure",
+    "Biospecimen Collection",
+    "Computed Tomography",
+    "Lumbar Puncture",
+    "Pidnarulex",
+    "Positron Emission Tomography"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2027-01-11",
    "updated": "2026-12-04"
   },
   {
-   "nct": "NCT05358379",
-   "title": "A Study to Investigate THT140, in Subjects With Advanced Solid Tumors and Lymphoma",
-   "phase": "Phase 1/Phase 2",
+   "nct": "NCT07974577",
+   "title": "PET-Adapted Nivolumab-Based Therapy in Newly Diagnosed Mediastinal Gray Zone Lymphoma",
+   "phase": "Phase 2",
    "status": "모집 중",
-   "sponsor": "Tethra Biosciences Inc.",
+   "sponsor": "National Research Center for Hematology, Russia",
    "conditions": [
-    "Solid Tumor, Adult Lymphoma"
+    "Mediastinal Gray Zone Lymphoma"
    ],
    "interventions": [
-    "THT140"
+    "Nivo-R-DA-EPOCH-DAC"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2026-09-01",
+   "updated": "2026-12-04"
+  },
+  {
+   "nct": "NCT05091424",
+   "title": "A Study Evaluating the Safety, Efficacy, and Pharmacokinetics of Mosunetuzumab and a Combined Regimen of Mosunetuzumab and Venetoclax in Participants With Relapsed or Refractory Chronic Lymphocytic Leukemia",
+   "phase": "Phase 1",
+   "status": "모집 중",
+   "sponsor": "Hoffmann-La Roche",
+   "conditions": [
+    "Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma"
+   ],
+   "interventions": [
+    "Mosunetuzumab",
+    "Tocilizumab",
+    "Venetoclax",
+    "Rituximab"
    ],
    "korea": true,
    "sites": [
     {
      "name": "Seoul National University Hospital",
      "city": "Seoul"
+    },
+    {
+     "name": "Seoul St Mary's Hospital",
+     "city": "Seoul"
+    },
+    {
+     "name": "Yeouido St. Mary's Hospital",
+     "city": "Seoul"
     }
    ],
-   "start": "2022-04-14",
+   "start": "2022-03-07",
+   "updated": "2026-12-04"
+  },
+  {
+   "nct": "NCT07101328",
+   "title": "A Study of LY4152199 in Participants With Previously Treated B-cell Malignancies (BAF_FRontier-1 )",
+   "phase": "Phase 1",
+   "status": "모집 중",
+   "sponsor": "Eli Lilly and Company",
+   "conditions": [
+    "Lymphoma, Non-Hodgkin",
+    "B-cell Lymphoma",
+    "Lymphoma, Large B-Cell, Diffuse",
+    "Lymphoma, Follicular"
+   ],
+   "interventions": [
+    "LY4152199 - IV"
+   ],
+   "korea": true,
+   "sites": [
+    {
+     "name": "Seoul National University Hospital",
+     "city": "Seoul"
+    },
+    {
+     "name": "Asan Medical Center",
+     "city": "Seoul"
+    }
+   ],
+   "start": "2026-05-28",
+   "updated": "2026-12-04"
+  },
+  {
+   "nct": "NCT07974590",
+   "title": "PET-Adapted Nivolumab-Based Therapy for Newly Diagnosed Primary Mediastinal Large B-Cell Lymphoma",
+   "phase": "Phase 2",
+   "status": "모집 중",
+   "sponsor": "National Research Center for Hematology, Russia",
+   "conditions": [
+    "Primary Mediastinal Large B-Cell Lymphoma"
+   ],
+   "interventions": [
+    "Nivo-R-DA-EPOCH"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2026-09-01",
+   "updated": "2026-12-04"
+  },
+  {
+   "nct": "NCT07912684",
+   "title": "The Value of a Tailored-based, Exercise Program for Improving Quality of Life of Patients With Hematologic Malignancies: a Pilot Randomized Trial",
+   "phase": "",
+   "status": "모집 중",
+   "sponsor": "Gruppo Italiano Malattie EMatologiche dell'Adulto",
+   "conditions": [
+    "Acute Myeloid Leukemia",
+    "Multiple Myeloma",
+    "Lymphoma"
+   ],
+   "interventions": [
+    "Structured Exercise Program (SEP)"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2026-11-03",
+   "updated": "2026-12-04"
+  },
+  {
+   "nct": "NCT05977673",
+   "title": "Efficacy and Safety of Frontline Tislelizumab in Patients With de Novo Hodgkin Lymphoma Unsuitable for Standard Frontline Chemotherapy",
+   "phase": "Phase 2",
+   "status": "모집 중",
+   "sponsor": "Fondazione Italiana Linfomi - ETS",
+   "conditions": [
+    "Hodgkin Lymphoma"
+   ],
+   "interventions": [
+    "Tislelizumab"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2024-05-23",
    "updated": "2026-12-04"
   },
   {
@@ -82,60 +781,53 @@
    "updated": "2026-12-04"
   },
   {
-   "nct": "NCT05091424",
-   "title": "A Study Evaluating the Safety, Efficacy, and Pharmacokinetics of Mosunetuzumab and a Combined Regimen of Mosunetuzumab and Venetoclax in Participants With Relapsed or Refractory Chronic Lymphocytic Leukemia",
-   "phase": "Phase 1",
+   "nct": "NCT05355051",
+   "title": "A Phase II Study of the Combination of Azacitidine and Pembrolizumab for Patients Relapsed/Refractory Hodgkin's Lymphoma",
+   "phase": "Phase 2",
+   "status": "모집 중",
+   "sponsor": "M.D. Anderson Cancer Center",
+   "conditions": [
+    "Hodgkin's Lymphoma"
+   ],
+   "interventions": [
+    "Azacytidine",
+    "Pembrolizumab"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2022-10-05",
+   "updated": "2026-12-04"
+  },
+  {
+   "nct": "NCT05533775",
+   "title": "A Study to Evaluate Glofitamab Monotherapy and Glofitamab + Chemoimmunotherapy in Pediatric and Young Adult Participants With Relapsed/Refractory Mature B-Cell Non-Hodgkin Lymphoma",
+   "phase": "Phase 1/Phase 2",
    "status": "모집 중",
    "sponsor": "Hoffmann-La Roche",
    "conditions": [
-    "Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma"
+    "Mature B-Cell Non-Hodgkin Lymphoma"
    ],
    "interventions": [
-    "Mosunetuzumab",
-    "Tocilizumab",
-    "Venetoclax",
-    "Rituximab"
+    "Obinutuzumab",
+    "Glofitamab",
+    "Rituximab",
+    "Ifosfamide",
+    "Carboplatin",
+    "Etoposide",
+    "Tocilizumab"
    ],
    "korea": true,
    "sites": [
     {
-     "name": "Seoul National University Hospital",
+     "name": "Seoul National University Hospital- Pediatric Site",
      "city": "Seoul"
     },
     {
-     "name": "Seoul St Mary's Hospital",
-     "city": "Seoul"
-    },
-    {
-     "name": "Yeouido St. Mary's Hospital",
+     "name": "Asan Medical Center",
      "city": "Seoul"
     }
    ],
-   "start": "2022-03-07",
-   "updated": "2026-12-04"
-  },
-  {
-   "nct": "NCT07069699",
-   "title": "Testing the Safety of Anti-Cancer Drug, CX-5461 (Pidnarulex), in Treating Lymphoma With Specific Changes in the MYC Gene",
-   "phase": "Phase 1/Phase 2",
-   "status": "모집 중",
-   "sponsor": "National Cancer Institute (NCI)",
-   "conditions": [
-    "Burkitt Lymphoma",
-    "Double-Expressor Lymphoma",
-    "High Grade B-Cell Lymphoma With MYC and BCL2 and/or BCL6 Rearrangements"
-   ],
-   "interventions": [
-    "Biopsy Procedure",
-    "Biospecimen Collection",
-    "Computed Tomography",
-    "Lumbar Puncture",
-    "Pidnarulex",
-    "Positron Emission Tomography"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2027-01-11",
+   "start": "2022-11-16",
    "updated": "2026-12-04"
   },
   {
@@ -156,21 +848,66 @@
    "updated": "2026-12-04"
   },
   {
-   "nct": "NCT06034561",
-   "title": "Bortezomib-based Regimen for Refractory or Relapsed Acute Lymphoblastic Leukemia",
-   "phase": "Phase 2",
+   "nct": "NCT07226843",
+   "title": "A Study of LY4584180 in Adult Participants With Previously Treated Blood Cancers",
+   "phase": "Phase 1",
    "status": "모집 중",
-   "sponsor": "Instituto do Cancer do Estado de São Paulo",
+   "sponsor": "Eli Lilly and Company",
    "conditions": [
-    "Acute Lymphoblastic Leukemia, in Relapse",
-    "Acute Lymphoblastic Leukemia With Failed Remission"
+    "Lymphoma, Non-Hodgkin's",
+    "Lymphoma, Diffuse Large B-Cell",
+    "Follicular Lymphoma"
    ],
    "interventions": [
-    "Bortezomib"
+    "LY4584180",
+    "Rituximab"
    ],
    "korea": false,
    "sites": [],
-   "start": "2024-04-01",
+   "start": "2026-04-17",
+   "updated": "2026-12-04"
+  },
+  {
+   "nct": "NCT04216524",
+   "title": "Venetoclax, SL-401, and Chemotherapy for the Treatment of Blastic Plasmacytoid Dendritic Cell Neoplasm",
+   "phase": "Phase 2",
+   "status": "모집 중",
+   "sponsor": "M.D. Anderson Cancer Center",
+   "conditions": [
+    "Blastic Plasmacytoid Dendritic Cell Neoplasm"
+   ],
+   "interventions": [
+    "Cyclophosphamide",
+    "Cytarabine",
+    "Dexamethasone",
+    "Doxorubicin",
+    "Mercaptopurine",
+    "Methotrexate",
+    "Methylprednisolone",
+    "Prednisone",
+    "Rituximab",
+    "Tagraxofusp-erzs",
+    "Venetoclax",
+    "Vincristine"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2020-05-29",
+   "updated": "2026-12-04"
+  },
+  {
+   "nct": "NCT06781359",
+   "title": "Study on Plasmablastic Lymphoma Patients",
+   "phase": "",
+   "status": "모집 중",
+   "sponsor": "Fondazione Italiana Linfomi - ETS",
+   "conditions": [
+    "Plasmablastic Lymphoma"
+   ],
+   "interventions": [],
+   "korea": false,
+   "sites": [],
+   "start": "2025-02-14",
    "updated": "2026-12-04"
   },
   {
@@ -189,6 +926,24 @@
    "korea": false,
    "sites": [],
    "start": "2025-10-15",
+   "updated": "2026-12-04"
+  },
+  {
+   "nct": "NCT06563505",
+   "title": "A Phase 2 Trial of Mosunetuzumab and Zanubrutinib for Patients With Relapsed/Refractory Marginal Zone Lymphoma",
+   "phase": "Phase 2",
+   "status": "모집 중",
+   "sponsor": "M.D. Anderson Cancer Center",
+   "conditions": [
+    "Lymphoma"
+   ],
+   "interventions": [
+    "Mosunetuzumab",
+    "Zanubrutinib"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2024-12-11",
    "updated": "2026-12-04"
   },
   {
@@ -235,68 +990,20 @@
    "updated": "2026-12-04"
   },
   {
-   "nct": "NCT02650414",
-   "title": "CD22 Redirected Autologous T Cells for ALL",
-   "phase": "Phase 1",
+   "nct": "NCT07135466",
+   "title": "A Phase 1/2 Study of T-cell Expressing an Anti-CD22 Chimeric-Antigen Receptor (SHB-04-CD22) in Patients With CD22-expressing B-cell Malignancies",
+   "phase": "Phase 1/Phase 2",
    "status": "모집 중",
-   "sponsor": "University of Pennsylvania",
+   "sponsor": "Sheba Medical Center",
    "conditions": [
-    "B Cell Leukemias",
-    "B Cell Lymphomas"
+    "B Cell Malignancies"
    ],
    "interventions": [
-    "Cohort 1",
-    "Cohorts 2",
-    "Cohort 3",
-    "Cohort 3A"
+    "CD22 CAR-T cells"
    ],
    "korea": false,
    "sites": [],
-   "start": "2016-01-13",
-   "updated": "2026-12-04"
-  },
-  {
-   "nct": "NCT07101328",
-   "title": "A Study of LY4152199 in Participants With Previously Treated B-cell Malignancies (BAF_FRontier-1 )",
-   "phase": "Phase 1",
-   "status": "모집 중",
-   "sponsor": "Eli Lilly and Company",
-   "conditions": [
-    "Lymphoma, Non-Hodgkin",
-    "B-cell Lymphoma",
-    "Lymphoma, Large B-Cell, Diffuse",
-    "Lymphoma, Follicular"
-   ],
-   "interventions": [
-    "LY4152199 - IV"
-   ],
-   "korea": true,
-   "sites": [
-    {
-     "name": "Seoul National University Hospital",
-     "city": "Seoul"
-    },
-    {
-     "name": "Asan Medical Center",
-     "city": "Seoul"
-    }
-   ],
-   "start": "2026-05-28",
-   "updated": "2026-12-04"
-  },
-  {
-   "nct": "NCT06781359",
-   "title": "Study on Plasmablastic Lymphoma Patients",
-   "phase": "",
-   "status": "모집 중",
-   "sponsor": "Fondazione Italiana Linfomi - ETS",
-   "conditions": [
-    "Plasmablastic Lymphoma"
-   ],
-   "interventions": [],
-   "korea": false,
-   "sites": [],
-   "start": "2025-02-14",
+   "start": "2026-06-01",
    "updated": "2026-12-04"
   },
   {
@@ -320,39 +1027,41 @@
    "updated": "2026-12-04"
   },
   {
-   "nct": "NCT07001384",
-   "title": "A Study of Alectinib and Duvelisib in People With Anaplastic Lymphoma Kinase-Positive Anaplastic Large Cell Lymphoma (ALK+ALCL)",
-   "phase": "Phase 1",
+   "nct": "NCT06418204",
+   "title": "Assessing Benefits and Harms of Cannabis/Cannabinoid Use Among Cancer Patients Treated in Community Oncology Clinics",
+   "phase": "",
    "status": "모집 중",
-   "sponsor": "Memorial Sloan Kettering Cancer Center",
+   "sponsor": "Wake Forest University Health Sciences",
    "conditions": [
-    "Anaplastic Lymphoma Kinase",
-    "Anaplastic Large Cell Lymphoma"
+    "Breast Carcinoma",
+    "Colorectal Carcinoma",
+    "Lung Non-Small Cell Carcinoma",
+    "Melanoma"
    ],
    "interventions": [
-    "Alectinib",
-    "Duvelisib"
+    "Non-interventional Study"
    ],
    "korea": false,
    "sites": [],
-   "start": "2025-08-08",
+   "start": "2025-01-30",
    "updated": "2026-12-04"
   },
   {
-   "nct": "NCT07974590",
-   "title": "PET-Adapted Nivolumab-Based Therapy for Newly Diagnosed Primary Mediastinal Large B-Cell Lymphoma",
-   "phase": "Phase 2",
+   "nct": "NCT07974538",
+   "title": "PAK-CAR19 (Pakistan CD19 CAR-T Programme)",
+   "phase": "Phase 1/Phase 2",
    "status": "모집 중",
-   "sponsor": "National Research Center for Hematology, Russia",
+   "sponsor": "National Institute of Blood and Marrow Transplant (NIBMT), Pakistan",
    "conditions": [
-    "Primary Mediastinal Large B-Cell Lymphoma"
+    "DLBCL - Diffuse Large B Cell Lymphoma",
+    "Relapsed/Refractory Aggressive B-Cell Lymphoma"
    ],
    "interventions": [
-    "Nivo-R-DA-EPOCH"
+    "AF-CAR19: autologous CD3+ T cells transduced with a third-generation self-inactivating (SIN) lentiviral vector encoding an anti-CD19 single-chain variable fragment linked to a 4-1BB (CD137) co-stimula"
    ],
    "korea": false,
    "sites": [],
-   "start": "2026-09-01",
+   "start": "2026-10-01",
    "updated": "2026-12-04"
   },
   {
@@ -374,6 +1083,28 @@
    "updated": "2026-12-04"
   },
   {
+   "nct": "NCT05358379",
+   "title": "A Study to Investigate THT140, in Subjects With Advanced Solid Tumors and Lymphoma",
+   "phase": "Phase 1/Phase 2",
+   "status": "모집 중",
+   "sponsor": "Tethra Biosciences Inc.",
+   "conditions": [
+    "Solid Tumor, Adult Lymphoma"
+   ],
+   "interventions": [
+    "THT140"
+   ],
+   "korea": true,
+   "sites": [
+    {
+     "name": "Seoul National University Hospital",
+     "city": "Seoul"
+    }
+   ],
+   "start": "2022-04-14",
+   "updated": "2026-12-04"
+  },
+  {
    "nct": "NCT07975591",
    "title": "Clinical Epidemiology, Activity and Toxicity of L-asparaginase in the Treatment of Paediatric Acute Lymphoblastic Leukaemia in Vietnam",
    "phase": "",
@@ -388,48 +1119,6 @@
    "korea": false,
    "sites": [],
    "start": "2026-05-15",
-   "updated": "2026-12-04"
-  },
-  {
-   "nct": "NCT05947851",
-   "title": "A Study of Nemtabrutinib Plus Venetoclax vs Venetoclax + Rituximab (VR) in Second-line (2L) + Relapsed/Refractory (R/R) Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (CLL/SLL) (MK-1026-010/BELLWAVE-010).",
-   "phase": "Phase 3",
-   "status": "모집 중",
-   "sponsor": "Merck Sharp & Dohme LLC",
-   "conditions": [
-    "Leukemia, Lymphocytic, Chronic, B-Cell",
-    "Leukemia, Chronic Lymphocytic",
-    "Small-Cell Lymphoma",
-    "Lymphoma, Small Lymphocytic"
-   ],
-   "interventions": [
-    "Nemtabrutinib",
-    "Venetoclax",
-    "Rituximab"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2023-08-08",
-   "updated": "2026-12-04"
-  },
-  {
-   "nct": "NCT07226843",
-   "title": "A Study of LY4584180 in Adult Participants With Previously Treated Blood Cancers",
-   "phase": "Phase 1",
-   "status": "모집 중",
-   "sponsor": "Eli Lilly and Company",
-   "conditions": [
-    "Lymphoma, Non-Hodgkin's",
-    "Lymphoma, Diffuse Large B-Cell",
-    "Follicular Lymphoma"
-   ],
-   "interventions": [
-    "LY4584180",
-    "Rituximab"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2026-04-17",
    "updated": "2026-12-04"
   },
   {
@@ -457,6 +1146,86 @@
    "updated": "2026-12-04"
   },
   {
+   "nct": "NCT06034561",
+   "title": "Bortezomib-based Regimen for Refractory or Relapsed Acute Lymphoblastic Leukemia",
+   "phase": "Phase 2",
+   "status": "모집 중",
+   "sponsor": "Instituto do Cancer do Estado de São Paulo",
+   "conditions": [
+    "Acute Lymphoblastic Leukemia, in Relapse",
+    "Acute Lymphoblastic Leukemia With Failed Remission"
+   ],
+   "interventions": [
+    "Bortezomib"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2024-04-01",
+   "updated": "2026-12-04"
+  },
+  {
+   "nct": "NCT07342478",
+   "title": "ROCKET-CLL Global Phase 3 Study: Rocbrutinib vs Pirtobrutinib in cBTKi-Pretreated R/R CLL/SLL",
+   "phase": "Phase 3",
+   "status": "모집 중",
+   "sponsor": "Newave Pharmaceutical Inc",
+   "conditions": [
+    "CLL / SLL",
+    "CLL (Chronic Lymphocytic Leukemia)",
+    "CLL, Refractory",
+    "CLL, Relapsed"
+   ],
+   "interventions": [
+    "Rocbrutinib",
+    "Pirtobrutinib"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2026-04-23",
+   "updated": "2026-12-04"
+  },
+  {
+   "nct": "NCT07001384",
+   "title": "A Study of Alectinib and Duvelisib in People With Anaplastic Lymphoma Kinase-Positive Anaplastic Large Cell Lymphoma (ALK+ALCL)",
+   "phase": "Phase 1",
+   "status": "모집 중",
+   "sponsor": "Memorial Sloan Kettering Cancer Center",
+   "conditions": [
+    "Anaplastic Lymphoma Kinase",
+    "Anaplastic Large Cell Lymphoma"
+   ],
+   "interventions": [
+    "Alectinib",
+    "Duvelisib"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2025-08-08",
+   "updated": "2026-12-04"
+  },
+  {
+   "nct": "NCT05947851",
+   "title": "A Study of Nemtabrutinib Plus Venetoclax vs Venetoclax + Rituximab (VR) in Second-line (2L) + Relapsed/Refractory (R/R) Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (CLL/SLL) (MK-1026-010/BELLWAVE-010).",
+   "phase": "Phase 3",
+   "status": "모집 중",
+   "sponsor": "Merck Sharp & Dohme LLC",
+   "conditions": [
+    "Leukemia, Lymphocytic, Chronic, B-Cell",
+    "Leukemia, Chronic Lymphocytic",
+    "Small-Cell Lymphoma",
+    "Lymphoma, Small Lymphocytic"
+   ],
+   "interventions": [
+    "Nemtabrutinib",
+    "Venetoclax",
+    "Rituximab"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2023-08-08",
+   "updated": "2026-12-04"
+  },
+  {
    "nct": "NCT07218341",
    "title": "A Study of Pirtobrutinib (LY3527727) in Participants With Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma",
    "phase": "Phase 4",
@@ -473,24 +1242,6 @@
    "korea": false,
    "sites": [],
    "start": "2026-03-09",
-   "updated": "2026-12-04"
-  },
-  {
-   "nct": "NCT07974538",
-   "title": "PAK-CAR19 (Pakistan CD19 CAR-T Programme)",
-   "phase": "Phase 1/Phase 2",
-   "status": "모집 중",
-   "sponsor": "National Institute of Blood and Marrow Transplant (NIBMT), Pakistan",
-   "conditions": [
-    "DLBCL - Diffuse Large B Cell Lymphoma",
-    "Relapsed/Refractory Aggressive B-Cell Lymphoma"
-   ],
-   "interventions": [
-    "AF-CAR19: autologous CD3+ T cells transduced with a third-generation self-inactivating (SIN) lentiviral vector encoding an anti-CD19 single-chain variable fragment linked to a 4-1BB (CD137) co-stimula"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2026-10-01",
    "updated": "2026-12-04"
   },
   {
@@ -532,289 +1283,47 @@
    "updated": "2026-12-04"
   },
   {
-   "nct": "NCT05977673",
-   "title": "Efficacy and Safety of Frontline Tislelizumab in Patients With de Novo Hodgkin Lymphoma Unsuitable for Standard Frontline Chemotherapy",
-   "phase": "Phase 2",
-   "status": "모집 중",
-   "sponsor": "Fondazione Italiana Linfomi - ETS",
-   "conditions": [
-    "Hodgkin Lymphoma"
-   ],
-   "interventions": [
-    "Tislelizumab"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2024-05-23",
-   "updated": "2026-12-04"
-  },
-  {
-   "nct": "NCT04216524",
-   "title": "Venetoclax, SL-401, and Chemotherapy for the Treatment of Blastic Plasmacytoid Dendritic Cell Neoplasm",
-   "phase": "Phase 2",
-   "status": "모집 중",
-   "sponsor": "M.D. Anderson Cancer Center",
-   "conditions": [
-    "Blastic Plasmacytoid Dendritic Cell Neoplasm"
-   ],
-   "interventions": [
-    "Cyclophosphamide",
-    "Cytarabine",
-    "Dexamethasone",
-    "Doxorubicin",
-    "Mercaptopurine",
-    "Methotrexate",
-    "Methylprednisolone",
-    "Prednisone",
-    "Rituximab",
-    "Tagraxofusp-erzs",
-    "Venetoclax",
-    "Vincristine"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2020-05-29",
-   "updated": "2026-12-04"
-  },
-  {
-   "nct": "NCT07135466",
-   "title": "A Phase 1/2 Study of T-cell Expressing an Anti-CD22 Chimeric-Antigen Receptor (SHB-04-CD22) in Patients With CD22-expressing B-cell Malignancies",
-   "phase": "Phase 1/Phase 2",
-   "status": "모집 중",
-   "sponsor": "Sheba Medical Center",
-   "conditions": [
-    "B Cell Malignancies"
-   ],
-   "interventions": [
-    "CD22 CAR-T cells"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2026-06-01",
-   "updated": "2026-12-04"
-  },
-  {
-   "nct": "NCT05533775",
-   "title": "A Study to Evaluate Glofitamab Monotherapy and Glofitamab + Chemoimmunotherapy in Pediatric and Young Adult Participants With Relapsed/Refractory Mature B-Cell Non-Hodgkin Lymphoma",
-   "phase": "Phase 1/Phase 2",
-   "status": "모집 중",
-   "sponsor": "Hoffmann-La Roche",
-   "conditions": [
-    "Mature B-Cell Non-Hodgkin Lymphoma"
-   ],
-   "interventions": [
-    "Obinutuzumab",
-    "Glofitamab",
-    "Rituximab",
-    "Ifosfamide",
-    "Carboplatin",
-    "Etoposide",
-    "Tocilizumab"
-   ],
-   "korea": true,
-   "sites": [
-    {
-     "name": "Seoul National University Hospital- Pediatric Site",
-     "city": "Seoul"
-    },
-    {
-     "name": "Asan Medical Center",
-     "city": "Seoul"
-    }
-   ],
-   "start": "2022-11-16",
-   "updated": "2026-12-04"
-  },
-  {
-   "nct": "NCT06418204",
-   "title": "Assessing Benefits and Harms of Cannabis/Cannabinoid Use Among Cancer Patients Treated in Community Oncology Clinics",
-   "phase": "",
-   "status": "모집 중",
-   "sponsor": "Wake Forest University Health Sciences",
-   "conditions": [
-    "Breast Carcinoma",
-    "Colorectal Carcinoma",
-    "Lung Non-Small Cell Carcinoma",
-    "Melanoma"
-   ],
-   "interventions": [
-    "Non-interventional Study"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2025-01-30",
-   "updated": "2026-12-04"
-  },
-  {
-   "nct": "NCT05621291",
-   "title": "A Multicenter Study to Evaluate Next-Generation Sequencing (NGS) Testing and Monitoring of B-Cell Recovery to Guide Management Following Chimeric Antigen Receptor T-cell (CART) Induced Remission in Children and Young Adults With B Lineage Acute Lymph...",
-   "phase": "",
-   "status": "모집 중",
-   "sponsor": "National Cancer Institute (NCI)",
-   "conditions": [
-    "B-All",
-    "Acute Lymphoblastic Leukemia"
-   ],
-   "interventions": [
-    "NGS testing"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2026-12-09",
-   "updated": "2026-12-04"
-  },
-  {
-   "nct": "NCT07572136",
-   "title": "Anti-CRLF2-R/TSLPR Chimeric Antigen Receptor T Cells (TSLPR-CART) in Participants With Recurrent or Refractory CRLF2-R/TSLPR-Overexpressing B-Cell Acute Lymphoblastic Leukemia (B-ALL)",
+   "nct": "NCT02650414",
+   "title": "CD22 Redirected Autologous T Cells for ALL",
    "phase": "Phase 1",
    "status": "모집 중",
-   "sponsor": "National Cancer Institute (NCI)",
+   "sponsor": "University of Pennsylvania",
    "conditions": [
-    "B-All",
-    "Acute Lymphoblastic Leukemia"
+    "B Cell Leukemias",
+    "B Cell Lymphomas"
    ],
    "interventions": [
-    "TSLPR-CART",
-    "Cyclophosphamide",
-    "Fludarabine"
+    "Cohort 1",
+    "Cohorts 2",
+    "Cohort 3",
+    "Cohort 3A"
    ],
    "korea": false,
    "sites": [],
-   "start": "2026-12-09",
+   "start": "2016-01-13",
    "updated": "2026-12-04"
   },
   {
-   "nct": "NCT07912684",
-   "title": "The Value of a Tailored-based, Exercise Program for Improving Quality of Life of Patients With Hematologic Malignancies: a Pilot Randomized Trial",
-   "phase": "",
+   "nct": "NCT06326463",
+   "title": "CAR T-cell Therapy Directed to CD70 for Pediatric Patients With Hematological Malignancies",
+   "phase": "Phase 1",
    "status": "모집 중",
-   "sponsor": "Gruppo Italiano Malattie EMatologiche dell'Adulto",
+   "sponsor": "St. Jude Children's Research Hospital",
    "conditions": [
-    "Acute Myeloid Leukemia",
-    "Multiple Myeloma",
+    "Hematologic Malignancy",
+    "ALL, Childhood",
+    "AML, Childhood",
     "Lymphoma"
    ],
    "interventions": [
-    "Structured Exercise Program (SEP)"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2026-11-03",
-   "updated": "2026-12-04"
-  },
-  {
-   "nct": "NCT07974577",
-   "title": "PET-Adapted Nivolumab-Based Therapy in Newly Diagnosed Mediastinal Gray Zone Lymphoma",
-   "phase": "Phase 2",
-   "status": "모집 중",
-   "sponsor": "National Research Center for Hematology, Russia",
-   "conditions": [
-    "Mediastinal Gray Zone Lymphoma"
-   ],
-   "interventions": [
-    "Nivo-R-DA-EPOCH-DAC"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2026-09-01",
-   "updated": "2026-12-04"
-  },
-  {
-   "nct": "NCT05355051",
-   "title": "A Phase II Study of the Combination of Azacitidine and Pembrolizumab for Patients Relapsed/Refractory Hodgkin's Lymphoma",
-   "phase": "Phase 2",
-   "status": "모집 중",
-   "sponsor": "M.D. Anderson Cancer Center",
-   "conditions": [
-    "Hodgkin's Lymphoma"
-   ],
-   "interventions": [
-    "Azacytidine",
-    "Pembrolizumab"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2022-10-05",
-   "updated": "2026-12-04"
-  },
-  {
-   "nct": "NCT06563505",
-   "title": "A Phase 2 Trial of Mosunetuzumab and Zanubrutinib for Patients With Relapsed/Refractory Marginal Zone Lymphoma",
-   "phase": "Phase 2",
-   "status": "모집 중",
-   "sponsor": "M.D. Anderson Cancer Center",
-   "conditions": [
-    "Lymphoma"
-   ],
-   "interventions": [
-    "Mosunetuzumab",
-    "Zanubrutinib"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2024-12-11",
-   "updated": "2026-12-04"
-  },
-  {
-   "nct": "NCT05025774",
-   "title": "Fitness and Lung Function Among Survivors of Heart Transplant, Leukemia and Infant BPD Through Exercise",
-   "phase": "",
-   "status": "모집 중",
-   "sponsor": "Masonic Cancer Center, University of Minnesota",
-   "conditions": [
-    "Chronic Lung Disease",
-    "Chronic Obstructive Pulmonary Disease",
-    "Acute Lymphoblastic Leukemia",
-    "Heart Transplant"
-   ],
-   "interventions": [
-    "Physical activity"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2025-03-14",
-   "updated": "2026-12-03"
-  },
-  {
-   "nct": "NCT07648264",
-   "title": "Single-arm Study of IgPro20 in Adults With Secondary Immune Deficiencies Due to Hematologic Malignancies Treated With B-cell Targeting Chimeric Antigen Receptor T-cell and T-cell Redirecting Therapies",
-   "phase": "Phase 3",
-   "status": "모집 중",
-   "sponsor": "CSL Behring",
-   "conditions": [
-    "Secondary Immune Deficiency"
-   ],
-   "interventions": [
-    "IgPro20"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2026-09-15",
-   "updated": "2026-12-03"
-  },
-  {
-   "nct": "NCT06890884",
-   "title": "A Clinical Study of Zilovertamab Vedotin (MK-2140) Plus Rituximab Plus Cyclophosphamide, Doxorubicin, and Prednisone (R-CHP) Versus Polatuzumab Vedotin Plus R-CHP in People With Diffuse Large B-cell Lymphoma (DLBCL) (MK-2140-011/waveLINE-011)",
-   "phase": "Phase 2",
-   "status": "모집 중",
-   "sponsor": "Merck Sharp & Dohme LLC",
-   "conditions": [
-    "Lymphoma, Large B-Cell, Diffuse"
-   ],
-   "interventions": [
-    "Zilovertamab vedotin",
-    "Rituximab",
+    "Fludarabine",
     "Cyclophosphamide",
-    "Doxorubicin",
-    "Rituximab Biosimilar",
-    "Prednisone",
-    "Prednisolone",
-    "Polatuzumab vedotin",
-    "Rescue Medication"
+    "CD70-CAR T cell infusion (Autologous)",
+    "Mesna"
    ],
    "korea": false,
    "sites": [],
-   "start": "2025-04-11",
+   "start": "2024-10-16",
    "updated": "2026-12-03"
   },
   {
@@ -848,46 +1357,102 @@
    "updated": "2026-12-03"
   },
   {
-   "nct": "NCT06326463",
-   "title": "CAR T-cell Therapy Directed to CD70 for Pediatric Patients With Hematological Malignancies",
-   "phase": "Phase 1",
+   "nct": "NCT05025774",
+   "title": "Fitness and Lung Function Among Survivors of Heart Transplant, Leukemia and Infant BPD Through Exercise",
+   "phase": "",
    "status": "모집 중",
-   "sponsor": "St. Jude Children's Research Hospital",
+   "sponsor": "Masonic Cancer Center, University of Minnesota",
    "conditions": [
-    "Hematologic Malignancy",
-    "ALL, Childhood",
-    "AML, Childhood",
-    "Lymphoma"
+    "Chronic Lung Disease",
+    "Chronic Obstructive Pulmonary Disease",
+    "Acute Lymphoblastic Leukemia",
+    "Heart Transplant"
    ],
    "interventions": [
-    "Fludarabine",
-    "Cyclophosphamide",
-    "CD70-CAR T cell infusion (Autologous)",
-    "Mesna"
+    "Physical activity"
    ],
    "korea": false,
    "sites": [],
-   "start": "2024-10-16",
+   "start": "2025-03-14",
    "updated": "2026-12-03"
   },
   {
-   "nct": "NCT06213636",
-   "title": "Fourth-gen CAR T Cells Targeting CD19/CD22 for Highly Resistant B-cell Lymphoma/Leukemia (PMBCL/CNS-BCL).",
-   "phase": "Phase 1/Phase 2",
+   "nct": "NCT06890884",
+   "title": "A Clinical Study of Zilovertamab Vedotin (MK-2140) Plus Rituximab Plus Cyclophosphamide, Doxorubicin, and Prednisone (R-CHP) Versus Polatuzumab Vedotin Plus R-CHP in People With Diffuse Large B-cell Lymphoma (DLBCL) (MK-2140-011/waveLINE-011)",
+   "phase": "Phase 2",
    "status": "모집 중",
-   "sponsor": "Essen Biotech",
+   "sponsor": "Merck Sharp & Dohme LLC",
    "conditions": [
-    "Acute Lymphoblastic Leukemia, Adult B-Cell",
-    "Acute Lymphoblastic Leukemia, in Relapse",
-    "Non-Hodgkin Lymphoma, B-cell",
-    "Diffuse Large B Cell Lymphoma"
+    "Lymphoma, Large B-Cell, Diffuse"
    ],
    "interventions": [
-    "CD19/CD22-CAR T cells"
+    "Zilovertamab vedotin",
+    "Rituximab",
+    "Cyclophosphamide",
+    "Doxorubicin",
+    "Rituximab Biosimilar",
+    "Prednisone",
+    "Prednisolone",
+    "Polatuzumab vedotin",
+    "Rescue Medication"
    ],
    "korea": false,
    "sites": [],
-   "start": "2024-07-10",
+   "start": "2025-04-11",
+   "updated": "2026-12-03"
+  },
+  {
+   "nct": "NCT02990572",
+   "title": "Amish/Mennonite Research Contact Registry",
+   "phase": "",
+   "status": "모집 중",
+   "sponsor": "University of Pittsburgh",
+   "conditions": [
+    "All"
+   ],
+   "interventions": [],
+   "korea": false,
+   "sites": [],
+   "start": "2016-10",
+   "updated": "2026-12-03"
+  },
+  {
+   "nct": "NCT06441331",
+   "title": "Phase I Trial to Determine the Dose and Evaluate the PK and Safety of Lutetium Lu 177 Edotreotide Therapy in Pediatric Participants With SSTR-positive Tumors",
+   "phase": "Phase 1",
+   "status": "모집 중",
+   "sponsor": "ITM Solucin GmbH",
+   "conditions": [
+    "Somatostatin Receptor Positive",
+    "NETs",
+    "Lymphoma",
+    "Solid Tumor"
+   ],
+   "interventions": [
+    "Lutetium Lu 177-Edotreotide",
+    "Amino Acid Solution"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2025-09-26",
+   "updated": "2026-12-03"
+  },
+  {
+   "nct": "NCT06514794",
+   "title": "A Phase 2 Study of WU-CART-007, an Anti-CD7 Allogeneic CAR-T Cell Therapy in T-Cell Acute Lymphoblastic Leukemia and Lymphoblastic Lymphoma (T-RRex)",
+   "phase": "Phase 2",
+   "status": "모집 중",
+   "sponsor": "Allotera Therapeutics",
+   "conditions": [
+    "T-cell Acute Lymphoblastic Leukemia",
+    "Lymphoblastic Lymphoma"
+   ],
+   "interventions": [
+    "WU-CART-007"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2025-01-31",
    "updated": "2026-12-03"
   },
   {
@@ -915,18 +1480,90 @@
    "updated": "2026-12-03"
   },
   {
-   "nct": "NCT02990572",
-   "title": "Amish/Mennonite Research Contact Registry",
-   "phase": "",
+   "nct": "NCT06015880",
+   "title": "Testing the Combination of Anti-cancer Drugs Mosunetuzumab, Polatuzumab Vedotin, and Lenalidomide for the Treatment of Relapsed/Refractory Diffuse Large B-Cell Lymphoma",
+   "phase": "Phase 1",
    "status": "모집 중",
-   "sponsor": "University of Pittsburgh",
+   "sponsor": "National Cancer Institute (NCI)",
    "conditions": [
-    "All"
+    "Diffuse Large B-Cell Lymphoma, Not Otherwise Specified",
+    "High Grade B-Cell Lymphoma",
+    "Transformed Indolent B-Cell Non-Hodgkin Lymphoma to Diffuse Large B-Cell Lymphoma"
    ],
-   "interventions": [],
+   "interventions": [
+    "Biospecimen Collection",
+    "Computed Tomography",
+    "Lenalidomide",
+    "Mosunetuzumab",
+    "Polatuzumab Vedotin",
+    "Positron Emission Tomography"
+   ],
    "korea": false,
    "sites": [],
-   "start": "2016-10",
+   "start": "2024-05-20",
+   "updated": "2026-12-03"
+  },
+  {
+   "nct": "NCT05202782",
+   "title": "Phase II, Single-arm, Open-label, Multicenter Study Evaluating the Efficacy of Adjunctive [SS1.1]Zanubrutinib Based Therapy and CAR T-cell Therapy in Aggressive B-cell Non-Hodgkin's Lymphoma (Including Large-Cell and Mantle Cell Lymphoma)",
+   "phase": "Phase 2",
+   "status": "모집 중",
+   "sponsor": "Northwestern University",
+   "conditions": [
+    "Diffuse Large B-Cell Lymphoma Associated With Chronic Inflammation",
+    "EBV-Positive Diffuse Large B-Cell Lymphoma, Not Otherwise Specified",
+    "High Grade B-Cell Lymphoma, Not Otherwise Specified",
+    "Large B-Cell Lymphoma With IRF4 Rearrangement"
+   ],
+   "interventions": [
+    "Chimeric Antigen Receptor T-Cell Therapy",
+    "Quality-of-Life Assessment",
+    "Questionnaire Administration",
+    "Zanubrutinib"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2022-03-21",
+   "updated": "2026-12-03"
+  },
+  {
+   "nct": "NCT07390071",
+   "title": "Multimodal Telerehabilitation in Patients Undergoing CAR-T Cell Immunotherapy",
+   "phase": "",
+   "status": "모집 중",
+   "sponsor": "University of Utah",
+   "conditions": [
+    "Lymphoma",
+    "Myeloma",
+    "Cytokine Release Syndrome",
+    "Immune Effector Cell Associated Neurotoxicity Syndrome"
+   ],
+   "interventions": [
+    "Home Automated Telemanagement (HAT) Patient Unit"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2025-09-01",
+   "updated": "2026-12-03"
+  },
+  {
+   "nct": "NCT06213636",
+   "title": "Fourth-gen CAR T Cells Targeting CD19/CD22 for Highly Resistant B-cell Lymphoma/Leukemia (PMBCL/CNS-BCL).",
+   "phase": "Phase 1/Phase 2",
+   "status": "모집 중",
+   "sponsor": "Essen Biotech",
+   "conditions": [
+    "Acute Lymphoblastic Leukemia, Adult B-Cell",
+    "Acute Lymphoblastic Leukemia, in Relapse",
+    "Non-Hodgkin Lymphoma, B-cell",
+    "Diffuse Large B Cell Lymphoma"
+   ],
+   "interventions": [
+    "CD19/CD22-CAR T cells"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2024-07-10",
    "updated": "2026-12-03"
   },
   {
@@ -985,120 +1622,6 @@
    "updated": "2026-12-03"
   },
   {
-   "nct": "NCT05139017",
-   "title": "A Study of Zilovertamab Vedotin (MK-2140) in Combination With Standard of Care in Participants With Relapsed or Refractory Diffuse Large B-Cell Lymphoma (rrDLBCL) (MK-2140-003)",
-   "phase": "Phase 2/Phase 3",
-   "status": "모집 중",
-   "sponsor": "Merck Sharp & Dohme LLC",
-   "conditions": [
-    "DLBCL",
-    "Diffuse Large B-Cell Lymphoma"
-   ],
-   "interventions": [
-    "Zilovertamab vedotin",
-    "Rituximab",
-    "Gemcitabine",
-    "Oxaliplatin",
-    "Bendamustine",
-    "Granulocyte Colony-Stimulating Factor (G-CSF)"
-   ],
-   "korea": true,
-   "sites": [
-    {
-     "name": "Seoul National University Hospital-Oncology ( Site 0302)",
-     "city": "Seoul"
-    },
-    {
-     "name": "Samsung Medical Center ( Site 0300)",
-     "city": "Seoul"
-    }
-   ],
-   "start": "2022-01-14",
-   "updated": "2026-12-03"
-  },
-  {
-   "nct": "NCT06514794",
-   "title": "A Phase 2 Study of WU-CART-007, an Anti-CD7 Allogeneic CAR-T Cell Therapy in T-Cell Acute Lymphoblastic Leukemia and Lymphoblastic Lymphoma (T-RRex)",
-   "phase": "Phase 2",
-   "status": "모집 중",
-   "sponsor": "Allotera Therapeutics",
-   "conditions": [
-    "T-cell Acute Lymphoblastic Leukemia",
-    "Lymphoblastic Lymphoma"
-   ],
-   "interventions": [
-    "WU-CART-007"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2025-01-31",
-   "updated": "2026-12-03"
-  },
-  {
-   "nct": "NCT05202782",
-   "title": "Phase II, Single-arm, Open-label, Multicenter Study Evaluating the Efficacy of Adjunctive [SS1.1]Zanubrutinib Based Therapy and CAR T-cell Therapy in Aggressive B-cell Non-Hodgkin's Lymphoma (Including Large-Cell and Mantle Cell Lymphoma)",
-   "phase": "Phase 2",
-   "status": "모집 중",
-   "sponsor": "Northwestern University",
-   "conditions": [
-    "Diffuse Large B-Cell Lymphoma Associated With Chronic Inflammation",
-    "EBV-Positive Diffuse Large B-Cell Lymphoma, Not Otherwise Specified",
-    "High Grade B-Cell Lymphoma, Not Otherwise Specified",
-    "Large B-Cell Lymphoma With IRF4 Rearrangement"
-   ],
-   "interventions": [
-    "Chimeric Antigen Receptor T-Cell Therapy",
-    "Quality-of-Life Assessment",
-    "Questionnaire Administration",
-    "Zanubrutinib"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2022-03-21",
-   "updated": "2026-12-03"
-  },
-  {
-   "nct": "NCT07390071",
-   "title": "Multimodal Telerehabilitation in Patients Undergoing CAR-T Cell Immunotherapy",
-   "phase": "",
-   "status": "모집 중",
-   "sponsor": "University of Utah",
-   "conditions": [
-    "Lymphoma",
-    "Myeloma",
-    "Cytokine Release Syndrome",
-    "Immune Effector Cell Associated Neurotoxicity Syndrome"
-   ],
-   "interventions": [
-    "Home Automated Telemanagement (HAT) Patient Unit"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2025-09-01",
-   "updated": "2026-12-03"
-  },
-  {
-   "nct": "NCT06441331",
-   "title": "Phase I Trial to Determine the Dose and Evaluate the PK and Safety of Lutetium Lu 177 Edotreotide Therapy in Pediatric Participants With SSTR-positive Tumors",
-   "phase": "Phase 1",
-   "status": "모집 중",
-   "sponsor": "ITM Solucin GmbH",
-   "conditions": [
-    "Somatostatin Receptor Positive",
-    "NETs",
-    "Lymphoma",
-    "Solid Tumor"
-   ],
-   "interventions": [
-    "Lutetium Lu 177-Edotreotide",
-    "Amino Acid Solution"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2025-09-26",
-   "updated": "2026-12-03"
-  },
-  {
    "nct": "NCT06390319",
    "title": "Adding Dasatinib Or Venetoclax To Improve Responses In Children With Newly Diagnosed T-Cell Acute Lymphoblastic Leukemia (ALL) Or Lymphoma (T-LLY) Or Mixed Phenotype Acute Leukemia (MPAL)",
    "phase": "Phase 2",
@@ -1131,28 +1654,76 @@
    "updated": "2026-12-03"
   },
   {
-   "nct": "NCT06015880",
-   "title": "Testing the Combination of Anti-cancer Drugs Mosunetuzumab, Polatuzumab Vedotin, and Lenalidomide for the Treatment of Relapsed/Refractory Diffuse Large B-Cell Lymphoma",
-   "phase": "Phase 1",
+   "nct": "NCT07648264",
+   "title": "Single-arm Study of IgPro20 in Adults With Secondary Immune Deficiencies Due to Hematologic Malignancies Treated With B-cell Targeting Chimeric Antigen Receptor T-cell and T-cell Redirecting Therapies",
+   "phase": "Phase 3",
    "status": "모집 중",
-   "sponsor": "National Cancer Institute (NCI)",
+   "sponsor": "CSL Behring",
    "conditions": [
-    "Diffuse Large B-Cell Lymphoma, Not Otherwise Specified",
-    "High Grade B-Cell Lymphoma",
-    "Transformed Indolent B-Cell Non-Hodgkin Lymphoma to Diffuse Large B-Cell Lymphoma"
+    "Secondary Immune Deficiency"
    ],
    "interventions": [
-    "Biospecimen Collection",
-    "Computed Tomography",
-    "Lenalidomide",
-    "Mosunetuzumab",
-    "Polatuzumab Vedotin",
-    "Positron Emission Tomography"
+    "IgPro20"
    ],
    "korea": false,
    "sites": [],
-   "start": "2024-05-20",
+   "start": "2026-09-15",
    "updated": "2026-12-03"
+  },
+  {
+   "nct": "NCT05139017",
+   "title": "A Study of Zilovertamab Vedotin (MK-2140) in Combination With Standard of Care in Participants With Relapsed or Refractory Diffuse Large B-Cell Lymphoma (rrDLBCL) (MK-2140-003)",
+   "phase": "Phase 2/Phase 3",
+   "status": "모집 중",
+   "sponsor": "Merck Sharp & Dohme LLC",
+   "conditions": [
+    "DLBCL",
+    "Diffuse Large B-Cell Lymphoma"
+   ],
+   "interventions": [
+    "Zilovertamab vedotin",
+    "Rituximab",
+    "Gemcitabine",
+    "Oxaliplatin",
+    "Bendamustine",
+    "Granulocyte Colony-Stimulating Factor (G-CSF)"
+   ],
+   "korea": true,
+   "sites": [
+    {
+     "name": "Seoul National University Hospital-Oncology ( Site 0302)",
+     "city": "Seoul"
+    },
+    {
+     "name": "Samsung Medical Center ( Site 0300)",
+     "city": "Seoul"
+    }
+   ],
+   "start": "2022-01-14",
+   "updated": "2026-12-03"
+  },
+  {
+   "nct": "NCT06466122",
+   "title": "Pirtobrutinib (LOXO-305) and Venetoclax for the Treatment of Patients With CLL or SLL Resistant to Covalent BTKi",
+   "phase": "Phase 2",
+   "status": "모집 중",
+   "sponsor": "Kerry Rogers",
+   "conditions": [
+    "Chronic Lymphocytic Leukemia",
+    "Small Lymphocytic Lymphoma"
+   ],
+   "interventions": [
+    "Biospecimen Collection",
+    "Bone Marrow Aspiration",
+    "Bone Marrow Biopsy",
+    "Computed Tomography",
+    "Pirtobrutinib",
+    "Venetoclax"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2024-11-07",
+   "updated": "2026-12-02"
   },
   {
    "nct": "NCT04139304",
@@ -1179,141 +1750,6 @@
    "korea": false,
    "sites": [],
    "start": "2021-05-24",
-   "updated": "2026-12-02"
-  },
-  {
-   "nct": "NCT05496998",
-   "title": "Transcatheter Mitral Valve Replacement in Patients With Severe Symptomatic Mitral Regurgitation - APOLLO-EU Trial",
-   "phase": "",
-   "status": "모집 중",
-   "sponsor": "Medtronic Cardiovascular",
-   "conditions": [
-    "Mitral Regurgitation"
-   ],
-   "interventions": [
-    "Medtronic Intrepid™ TMVR TF System"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2023-02-07",
-   "updated": "2026-12-02"
-  },
-  {
-   "nct": "NCT05635266",
-   "title": "Tissue Repository Providing Annotated Biospecimens for Approved Investigator-directed Biomedical Research Initiatives",
-   "phase": "",
-   "status": "모집 중",
-   "sponsor": "Sanguine Biosciences",
-   "conditions": [
-    "Age-Related Macular Degeneration",
-    "Allergies",
-    "Alpha-Gal Syndrome",
-    "Alzheimer Disease"
-   ],
-   "interventions": [
-    "Specimen sample"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2021-10-26",
-   "updated": "2026-12-02"
-  },
-  {
-   "nct": "NCT04855695",
-   "title": "Avo In R/R And Previously Untreated MCL",
-   "phase": "Phase 1/Phase 2",
-   "status": "모집 중",
-   "sponsor": "Austin I Kim",
-   "conditions": [
-    "Mantle Cell Lymphoma",
-    "Refractory Lymphoma"
-   ],
-   "interventions": [
-    "Acalabrutinib",
-    "Venetoclax",
-    "Obinutuzumab"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2021-07-02",
-   "updated": "2026-12-02"
-  },
-  {
-   "nct": "NCT07969494",
-   "title": "REWIRING DIAGNOSTIC PATHS THROUGH MULTI-OMICS AND BIOINFORMATIC ANALYSIS",
-   "phase": "",
-   "status": "모집 중",
-   "sponsor": "IRCCS Azienda Ospedaliero-Universitaria di Bologna",
-   "conditions": [
-    "Pediatric Kidney Disease",
-    "Thyroid Tumor",
-    "Gynecological Sarcoma",
-    "Acute Lymphoblastic Leukemia"
-   ],
-   "interventions": [
-    "Enrolled patients will be managed according to standard clinical practice based on their clinical condition."
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2026-11-06",
-   "updated": "2026-12-02"
-  },
-  {
-   "nct": "NCT05951777",
-   "title": "Autologous Adipose-Derived Mesenchymal Stem Cells for Chronic Traumatic Brain Injury",
-   "phase": "Phase 2",
-   "status": "모집 중",
-   "sponsor": "Hope Biosciences LLC",
-   "conditions": [
-    "Traumatic Brain Injury"
-   ],
-   "interventions": [
-    "Autologous HB-adMSCs",
-    "Normal Saline"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2024-04-16",
-   "updated": "2026-12-02"
-  },
-  {
-   "nct": "NCT06420076",
-   "title": "Sequential CAR-T Cells Therapy for CD5/CD7 Positive T-cell Acute Lymphoblastic Leukemia and Lymphoblastic Lymphoma Using CD5/CD7-Specific CAR-T Cells",
-   "phase": "Phase 1/Phase 2",
-   "status": "모집 중",
-   "sponsor": "Essen Biotech",
-   "conditions": [
-    "T Cell Lymphoma",
-    "T Cell Leukemia",
-    "T-cell Acute Lymphoblastic Leukemia",
-    "T-Cell Lymphoma of CNS"
-   ],
-   "interventions": [
-    "CD5/CD7 CAR-T"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2024-07-10",
-   "updated": "2026-12-02"
-  },
-  {
-   "nct": "NCT07066982",
-   "title": "Sequential Infusion of CD146-Targeted and HER2-Targeted CAR T Cells in Patients With Advanced Sarcomas",
-   "phase": "Phase 1/Phase 2",
-   "status": "모집 중",
-   "sponsor": "Essen Biotech",
-   "conditions": [
-    "Sarcoma",
-    "Sarcoma, Kaposi",
-    "Sarcoma, Ewing",
-    "Sarcoma,Soft Tissue"
-   ],
-   "interventions": [
-    "CD146/HER2 CAR-T cells"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2025-05-29",
    "updated": "2026-12-02"
   },
   {
@@ -1345,29 +1781,6 @@
    "updated": "2026-12-02"
   },
   {
-   "nct": "NCT06466122",
-   "title": "Pirtobrutinib (LOXO-305) and Venetoclax for the Treatment of Patients With CLL or SLL Resistant to Covalent BTKi",
-   "phase": "Phase 2",
-   "status": "모집 중",
-   "sponsor": "Kerry Rogers",
-   "conditions": [
-    "Chronic Lymphocytic Leukemia",
-    "Small Lymphocytic Lymphoma"
-   ],
-   "interventions": [
-    "Biospecimen Collection",
-    "Bone Marrow Aspiration",
-    "Bone Marrow Biopsy",
-    "Computed Tomography",
-    "Pirtobrutinib",
-    "Venetoclax"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2024-11-07",
-   "updated": "2026-12-02"
-  },
-  {
    "nct": "NCT03852407",
    "title": "Allogeneic Hematopoietic Cell Transplantation From HLA-matched Donor After Flu-Mel-PTCy Versus Flu-Mel-ATG Reduced-intensity Conditioning",
    "phase": "Phase 2",
@@ -1388,53 +1801,6 @@
    "korea": false,
    "sites": [],
    "start": "2019-02-04",
-   "updated": "2026-12-02"
-  },
-  {
-   "nct": "NCT05334069",
-   "title": "Collecting Blood Samples From Patients With and Without Cancer to Evaluate Tests for Early Cancer Detection",
-   "phase": "",
-   "status": "모집 중",
-   "sponsor": "Alliance for Clinical Trials in Oncology",
-   "conditions": [
-    "Acute Lymphoblastic Leukemia",
-    "Acute Myeloid Leukemia",
-    "Ann Arbor Stage I Lymphoma",
-    "Ann Arbor Stage II Lymphoma"
-   ],
-   "interventions": [
-    "Questionnaire Administration",
-    "Biospecimen Collection"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2022-08-18",
-   "updated": "2026-12-02"
-  },
-  {
-   "nct": "NCT07215910",
-   "title": "Testing Addition of an Anti-cancer Drug, Vorasidenib to Temozolomide, After Radiation for Advanced Brain Cancer",
-   "phase": "Phase 3",
-   "status": "모집 중",
-   "sponsor": "Alliance for Clinical Trials in Oncology",
-   "conditions": [
-    "Astrocytoma, IDH-Mutant, Grade 3"
-   ],
-   "interventions": [
-    "Intensity-Modulated Radiation Therapy",
-    "Volume Modulated Arc Therapy",
-    "Pencil Beam Scanning",
-    "Intensity-Modulated Proton Therapy",
-    "Temozolomide",
-    "Vorasidenib",
-    "Placebo Administration",
-    "Biospecimen Collection",
-    "Magnetic Resonance Imaging",
-    "Questionnaire Administration"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2026-06-24",
    "updated": "2026-12-02"
   },
   {
@@ -1482,6 +1848,32 @@
    "updated": "2026-12-02"
   },
   {
+   "nct": "NCT07215910",
+   "title": "Testing Addition of an Anti-cancer Drug, Vorasidenib to Temozolomide, After Radiation for Advanced Brain Cancer",
+   "phase": "Phase 3",
+   "status": "모집 중",
+   "sponsor": "Alliance for Clinical Trials in Oncology",
+   "conditions": [
+    "Astrocytoma, IDH-Mutant, Grade 3"
+   ],
+   "interventions": [
+    "Intensity-Modulated Radiation Therapy",
+    "Volume Modulated Arc Therapy",
+    "Pencil Beam Scanning",
+    "Intensity-Modulated Proton Therapy",
+    "Temozolomide",
+    "Vorasidenib",
+    "Placebo Administration",
+    "Biospecimen Collection",
+    "Magnetic Resonance Imaging",
+    "Questionnaire Administration"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2026-06-24",
+   "updated": "2026-12-02"
+  },
+  {
    "nct": "NCT06712810",
    "title": "Q702 for the Treatment of Patients With Hematologic Malignancies",
    "phase": "Phase 1",
@@ -1509,20 +1901,63 @@
    "updated": "2026-12-02"
   },
   {
-   "nct": "NCT05023018",
-   "title": "NEO100 and High-Grade Meningioma",
+   "nct": "NCT05336812",
+   "title": "Acalabrutinib in Combination With Venetoclax or Obinutuzumab for the Treatment of Treatment-naive Chronic Lymphocytic Leukemia",
    "phase": "Phase 2",
    "status": "모집 중",
-   "sponsor": "Neonc Technologies, Inc.",
+   "sponsor": "Ohio State University Comprehensive Cancer Center",
    "conditions": [
-    "Residual, Progressive or Recurrent Grade II or III Meningioma"
+    "Chronic Lymphocytic Leukemia",
+    "Small Lymphocytic Lymphoma"
    ],
    "interventions": [
-    "NEO100"
+    "Acalabrutinib",
+    "Obinutuzumab",
+    "Venetoclax"
    ],
    "korea": false,
    "sites": [],
-   "start": "2022-07-01",
+   "start": "2022-09-13",
+   "updated": "2026-12-02"
+  },
+  {
+   "nct": "NCT07969494",
+   "title": "REWIRING DIAGNOSTIC PATHS THROUGH MULTI-OMICS AND BIOINFORMATIC ANALYSIS",
+   "phase": "",
+   "status": "모집 중",
+   "sponsor": "IRCCS Azienda Ospedaliero-Universitaria di Bologna",
+   "conditions": [
+    "Pediatric Kidney Disease",
+    "Thyroid Tumor",
+    "Gynecological Sarcoma",
+    "Acute Lymphoblastic Leukemia"
+   ],
+   "interventions": [
+    "Enrolled patients will be managed according to standard clinical practice based on their clinical condition."
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2026-11-06",
+   "updated": "2026-12-02"
+  },
+  {
+   "nct": "NCT07066982",
+   "title": "Sequential Infusion of CD146-Targeted and HER2-Targeted CAR T Cells in Patients With Advanced Sarcomas",
+   "phase": "Phase 1/Phase 2",
+   "status": "모집 중",
+   "sponsor": "Essen Biotech",
+   "conditions": [
+    "Sarcoma",
+    "Sarcoma, Kaposi",
+    "Sarcoma, Ewing",
+    "Sarcoma,Soft Tissue"
+   ],
+   "interventions": [
+    "CD146/HER2 CAR-T cells"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2025-05-29",
    "updated": "2026-12-02"
   },
   {
@@ -1554,24 +1989,315 @@
    "updated": "2026-12-02"
   },
   {
-   "nct": "NCT05336812",
-   "title": "Acalabrutinib in Combination With Venetoclax or Obinutuzumab for the Treatment of Treatment-naive Chronic Lymphocytic Leukemia",
-   "phase": "Phase 2",
+   "nct": "NCT04855695",
+   "title": "Avo In R/R And Previously Untreated MCL",
+   "phase": "Phase 1/Phase 2",
    "status": "모집 중",
-   "sponsor": "Ohio State University Comprehensive Cancer Center",
+   "sponsor": "Austin I Kim",
    "conditions": [
-    "Chronic Lymphocytic Leukemia",
-    "Small Lymphocytic Lymphoma"
+    "Mantle Cell Lymphoma",
+    "Refractory Lymphoma"
    ],
    "interventions": [
     "Acalabrutinib",
-    "Obinutuzumab",
-    "Venetoclax"
+    "Venetoclax",
+    "Obinutuzumab"
    ],
    "korea": false,
    "sites": [],
-   "start": "2022-09-13",
+   "start": "2021-07-02",
    "updated": "2026-12-02"
+  },
+  {
+   "nct": "NCT05951777",
+   "title": "Autologous Adipose-Derived Mesenchymal Stem Cells for Chronic Traumatic Brain Injury",
+   "phase": "Phase 2",
+   "status": "모집 중",
+   "sponsor": "Hope Biosciences LLC",
+   "conditions": [
+    "Traumatic Brain Injury"
+   ],
+   "interventions": [
+    "Autologous HB-adMSCs",
+    "Normal Saline"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2024-04-16",
+   "updated": "2026-12-02"
+  },
+  {
+   "nct": "NCT05635266",
+   "title": "Tissue Repository Providing Annotated Biospecimens for Approved Investigator-directed Biomedical Research Initiatives",
+   "phase": "",
+   "status": "모집 중",
+   "sponsor": "Sanguine Biosciences",
+   "conditions": [
+    "Age-Related Macular Degeneration",
+    "Allergies",
+    "Alpha-Gal Syndrome",
+    "Alzheimer Disease"
+   ],
+   "interventions": [
+    "Specimen sample"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2021-10-26",
+   "updated": "2026-12-02"
+  },
+  {
+   "nct": "NCT05496998",
+   "title": "Transcatheter Mitral Valve Replacement in Patients With Severe Symptomatic Mitral Regurgitation - APOLLO-EU Trial",
+   "phase": "",
+   "status": "모집 중",
+   "sponsor": "Medtronic Cardiovascular",
+   "conditions": [
+    "Mitral Regurgitation"
+   ],
+   "interventions": [
+    "Medtronic Intrepid™ TMVR TF System"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2023-02-07",
+   "updated": "2026-12-02"
+  },
+  {
+   "nct": "NCT06420076",
+   "title": "Sequential CAR-T Cells Therapy for CD5/CD7 Positive T-cell Acute Lymphoblastic Leukemia and Lymphoblastic Lymphoma Using CD5/CD7-Specific CAR-T Cells",
+   "phase": "Phase 1/Phase 2",
+   "status": "모집 중",
+   "sponsor": "Essen Biotech",
+   "conditions": [
+    "T Cell Lymphoma",
+    "T Cell Leukemia",
+    "T-cell Acute Lymphoblastic Leukemia",
+    "T-Cell Lymphoma of CNS"
+   ],
+   "interventions": [
+    "CD5/CD7 CAR-T"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2024-07-10",
+   "updated": "2026-12-02"
+  },
+  {
+   "nct": "NCT05023018",
+   "title": "NEO100 and High-Grade Meningioma",
+   "phase": "Phase 2",
+   "status": "모집 중",
+   "sponsor": "Neonc Technologies, Inc.",
+   "conditions": [
+    "Residual, Progressive or Recurrent Grade II or III Meningioma"
+   ],
+   "interventions": [
+    "NEO100"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2022-07-01",
+   "updated": "2026-12-02"
+  },
+  {
+   "nct": "NCT05334069",
+   "title": "Collecting Blood Samples From Patients With and Without Cancer to Evaluate Tests for Early Cancer Detection",
+   "phase": "",
+   "status": "모집 중",
+   "sponsor": "Alliance for Clinical Trials in Oncology",
+   "conditions": [
+    "Acute Lymphoblastic Leukemia",
+    "Acute Myeloid Leukemia",
+    "Ann Arbor Stage I Lymphoma",
+    "Ann Arbor Stage II Lymphoma"
+   ],
+   "interventions": [
+    "Questionnaire Administration",
+    "Biospecimen Collection"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2022-08-18",
+   "updated": "2026-12-02"
+  },
+  {
+   "nct": "NCT05702853",
+   "title": "Metabolically Fit CD19 CAR T-cell Therapy With CD34 Selection in Patients With CD19+ Relapsed/Refractory NHL, CLL/SLL",
+   "phase": "Phase 1/Phase 2",
+   "status": "모집 중",
+   "sponsor": "Medical University of South Carolina",
+   "conditions": [
+    "B-cell Non Hodgkin Lymphoma",
+    "Chronic Lymphocytic Leukemia"
+   ],
+   "interventions": [
+    "Cyclophosphamide injection",
+    "Fludarabine Injection",
+    "CD19-CD34t metabolically programmed CAR transduced T-cells"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2023-11-06",
+   "updated": "2026-12-01"
+  },
+  {
+   "nct": "NCT05675410",
+   "title": "A Study to Compare Standard Therapy to Treat Hodgkin Lymphoma to the Use of Two Drugs, Brentuximab Vedotin and Nivolumab",
+   "phase": "Phase 3",
+   "status": "모집 중",
+   "sponsor": "National Cancer Institute (NCI)",
+   "conditions": [
+    "Lugano Classification Limited Stage Hodgkin Lymphoma AJCC v8"
+   ],
+   "interventions": [
+    "Biospecimen Collection",
+    "Bleomycin Sulfate",
+    "Brentuximab Vedotin",
+    "Computed Tomography",
+    "Cyclophosphamide",
+    "Dacarbazine",
+    "Doxorubicin Hydrochloride",
+    "Etoposide",
+    "Etoposide Phosphate",
+    "Fludeoxyglucose F-18",
+    "Involved-site Radiation Therapy",
+    "Magnetic Resonance Imaging",
+    "Nivolumab",
+    "Positron Emission Tomography",
+    "Prednisolone",
+    "Prednisone",
+    "Procarbazine Hydrochloride",
+    "Questionnaire Administration",
+    "Vinblastine Sulfate",
+    "Vincristine Sulfate"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2023-05-11",
+   "updated": "2026-12-01"
+  },
+  {
+   "nct": "NCT07519772",
+   "title": "A Clinical Study of MK-1045 in People With Non-Hodgkin Lymphoma (MK-1045-008)",
+   "phase": "Phase 1/Phase 2",
+   "status": "모집 중",
+   "sponsor": "Merck Sharp & Dohme LLC",
+   "conditions": [
+    "Lymphoma, Non-Hodgkin",
+    "Lymphoma, Follicular",
+    "Lymphoma, Large B-Cell, Diffuse"
+   ],
+   "interventions": [
+    "MK-1045"
+   ],
+   "korea": true,
+   "sites": [
+    {
+     "name": "Seoul National University Hospital ( Site 0800)",
+     "city": "Seoul"
+    },
+    {
+     "name": "The Catholic University of Korea, Yeouido St. Mary's Hospital ( Site 0801)",
+     "city": "Seoul"
+    }
+   ],
+   "start": "2026-05-03",
+   "updated": "2026-12-01"
+  },
+  {
+   "nct": "NCT07709000",
+   "title": "A Clinical Trial of MK-1045 in People With B-cell Cancer (MK-1045-006)",
+   "phase": "Phase 2",
+   "status": "모집 중",
+   "sponsor": "Merck Sharp & Dohme LLC",
+   "conditions": [
+    "Chronic Lymphocytic Leukaemia",
+    "Small Lymphocytic Lymphoma",
+    "Hematologic Malignancies"
+   ],
+   "interventions": [
+    "MK-1045",
+    "Acetaminophen (or similar antipyretic)",
+    "Diphenhydramine (or similar antihistamine)",
+    "Dexamethasone",
+    "Tocilizumab",
+    "Tocilizumab biosimilar",
+    "Siltuximab"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2026-10-14",
+   "updated": "2026-12-01"
+  },
+  {
+   "nct": "NCT07662928",
+   "title": "Epcoritamab in Combination With Dose Adjusted EPOCH-R for High-risk Burkitt Lymphoma (BL), The BEDROCK Study",
+   "phase": "Phase 2",
+   "status": "모집 중",
+   "sponsor": "Memorial Sloan Kettering Cancer Center",
+   "conditions": [
+    "Adult Burkitt Lymphoma"
+   ],
+   "interventions": [
+    "Biospecimen Collection",
+    "Bone Marrow Aspiration",
+    "Bone Marrow Biopsy",
+    "Computed Tomography",
+    "Cyclophosphamide",
+    "Doxorubicin",
+    "Echocardiography Test",
+    "Epcoritamab",
+    "Etoposide",
+    "Magnetic Resonance Imaging",
+    "Multigated Acquisition Scan",
+    "Positron Emission Tomography",
+    "Prednisone",
+    "Rituximab",
+    "Vincristine"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2026-09-16",
+   "updated": "2026-12-01"
+  },
+  {
+   "nct": "NCT06785324",
+   "title": "Study of Nutrition and Exercise in Adults Hospitalized for Treatment of Acute Lymphoblastic Leukemia (ALL)",
+   "phase": "",
+   "status": "모집 중",
+   "sponsor": "University of Chicago",
+   "conditions": [
+    "Philadelphia Chromosome Negative",
+    "B Cell Acute Lymphoblastic Leukemia (B-ALL)",
+    "B-ALL"
+   ],
+   "interventions": [
+    "Nutrition Intervention",
+    "Exercise intervention"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2025-05-12",
+   "updated": "2026-12-01"
+  },
+  {
+   "nct": "NCT06101381",
+   "title": "CD19-directed CAR-T Cell Therapy for R/R Acute Leukemia and Lymphoma",
+   "phase": "Phase 1/Phase 2",
+   "status": "모집 중",
+   "sponsor": "University of Sao Paulo",
+   "conditions": [
+    "Leukemia, Acute Lymphoblastic",
+    "Lymphoma, Non-Hodgkin"
+   ],
+   "interventions": [
+    "CART-19"
+   ],
+   "korea": false,
+   "sites": [],
+   "start": "2024-03-21",
+   "updated": "2026-12-01"
   },
   {
    "nct": "NCT06846671",
@@ -1626,256 +2352,6 @@
    "updated": "2026-12-01"
   },
   {
-   "nct": "NCT07328503",
-   "title": "CD22 CAR T-cells to Extend Remission Following Commercial CD19 CAR T-cells in Children, Adolescents, and Adults With Relapsed/Refractory B-cell Acute Lymphoblastic Leukemia",
-   "phase": "Phase 2",
-   "status": "모집 중",
-   "sponsor": "National Cancer Institute (NCI)",
-   "conditions": [
-    "Acute Lymphoblastic Leukemia",
-    "B-All"
-   ],
-   "interventions": [
-    "CD22 CAR-transduced T cells",
-    "Cyclophosphamide",
-    "Fludarabine"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2026-06-16",
-   "updated": "2026-12-01"
-  },
-  {
-   "nct": "NCT04570423",
-   "title": "A Study to Evaluate the Safety and Pharmacokinetics of Eflapegrastim in Pediatric Participants With Solid Tumors or Lymphomas and Treated With Myelosuppressive Chemotherapy",
-   "phase": "Phase 2",
-   "status": "모집 중",
-   "sponsor": "Spectrum Pharmaceuticals, Inc",
-   "conditions": [
-    "Solid Tumors",
-    "Lymphoma"
-   ],
-   "interventions": [
-    "Eflapegrastim",
-    "Chemotherapy"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2021-05-20",
-   "updated": "2026-12-01"
-  },
-  {
-   "nct": "NCT07662928",
-   "title": "Epcoritamab in Combination With Dose Adjusted EPOCH-R for High-risk Burkitt Lymphoma (BL), The BEDROCK Study",
-   "phase": "Phase 2",
-   "status": "모집 중",
-   "sponsor": "Memorial Sloan Kettering Cancer Center",
-   "conditions": [
-    "Adult Burkitt Lymphoma"
-   ],
-   "interventions": [
-    "Biospecimen Collection",
-    "Bone Marrow Aspiration",
-    "Bone Marrow Biopsy",
-    "Computed Tomography",
-    "Cyclophosphamide",
-    "Doxorubicin",
-    "Echocardiography Test",
-    "Epcoritamab",
-    "Etoposide",
-    "Magnetic Resonance Imaging",
-    "Multigated Acquisition Scan",
-    "Positron Emission Tomography",
-    "Prednisone",
-    "Rituximab",
-    "Vincristine"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2026-09-16",
-   "updated": "2026-12-01"
-  },
-  {
-   "nct": "NCT03571321",
-   "title": "Ruxolitinib and Chemotherapy in Adolescents and Young Adults With Ph-like Acute Lymphoblastic Leukemia",
-   "phase": "Phase 1",
-   "status": "모집 중",
-   "sponsor": "University of Chicago",
-   "conditions": [
-    "Acute Lymphoblastic Leukemia",
-    "ALL, Childhood",
-    "ALL"
-   ],
-   "interventions": [
-    "Ruxolitinib",
-    "Cyclophosphamide",
-    "Cytarabine",
-    "Mercaptopurine",
-    "Vincristine",
-    "Pegaspargase",
-    "Rituximab",
-    "Methotrexate (Intrathecal Administration)",
-    "Methotrexate (Intravenous Administration)",
-    "Dexamethasone",
-    "Doxorubicin",
-    "Thioguanine",
-    "Methotrexate Oral Product"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2019-05-28",
-   "updated": "2026-12-01"
-  },
-  {
-   "nct": "NCT07709000",
-   "title": "A Clinical Trial of MK-1045 in People With B-cell Cancer (MK-1045-006)",
-   "phase": "Phase 2",
-   "status": "모집 중",
-   "sponsor": "Merck Sharp & Dohme LLC",
-   "conditions": [
-    "Chronic Lymphocytic Leukaemia",
-    "Small Lymphocytic Lymphoma",
-    "Hematologic Malignancies"
-   ],
-   "interventions": [
-    "MK-1045",
-    "Acetaminophen (or similar antipyretic)",
-    "Diphenhydramine (or similar antihistamine)",
-    "Dexamethasone",
-    "Tocilizumab",
-    "Tocilizumab biosimilar",
-    "Siltuximab"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2026-10-14",
-   "updated": "2026-12-01"
-  },
-  {
-   "nct": "NCT07519772",
-   "title": "A Clinical Study of MK-1045 in People With Non-Hodgkin Lymphoma (MK-1045-008)",
-   "phase": "Phase 1/Phase 2",
-   "status": "모집 중",
-   "sponsor": "Merck Sharp & Dohme LLC",
-   "conditions": [
-    "Lymphoma, Non-Hodgkin",
-    "Lymphoma, Follicular",
-    "Lymphoma, Large B-Cell, Diffuse"
-   ],
-   "interventions": [
-    "MK-1045"
-   ],
-   "korea": true,
-   "sites": [
-    {
-     "name": "Seoul National University Hospital ( Site 0800)",
-     "city": "Seoul"
-    },
-    {
-     "name": "The Catholic University of Korea, Yeouido St. Mary's Hospital ( Site 0801)",
-     "city": "Seoul"
-    }
-   ],
-   "start": "2026-05-03",
-   "updated": "2026-12-01"
-  },
-  {
-   "nct": "NCT06101381",
-   "title": "CD19-directed CAR-T Cell Therapy for R/R Acute Leukemia and Lymphoma",
-   "phase": "Phase 1/Phase 2",
-   "status": "모집 중",
-   "sponsor": "University of Sao Paulo",
-   "conditions": [
-    "Leukemia, Acute Lymphoblastic",
-    "Lymphoma, Non-Hodgkin"
-   ],
-   "interventions": [
-    "CART-19"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2024-03-21",
-   "updated": "2026-12-01"
-  },
-  {
-   "nct": "NCT05077527",
-   "title": "Immune Cell Therapy (CAR-T) for the Treatment of Patients With HIV and B-Cell Non-Hodgkin Lymphoma",
-   "phase": "Phase 1",
-   "status": "모집 중",
-   "sponsor": "Memorial Sloan Kettering Cancer Center",
-   "conditions": [
-    "AIDS-Related Diffuse Large B-cell Lymphoma",
-    "AIDS-Related Non-Hodgkin Lymphoma",
-    "HIV Infection",
-    "Recurrent Diffuse Large B-Cell Lymphoma"
-   ],
-   "interventions": [
-    "Axicabtagene Ciloleucel",
-    "Cyclophosphamide",
-    "Fludarabine"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2025-02-13",
-   "updated": "2026-12-01"
-  },
-  {
-   "nct": "NCT05675410",
-   "title": "A Study to Compare Standard Therapy to Treat Hodgkin Lymphoma to the Use of Two Drugs, Brentuximab Vedotin and Nivolumab",
-   "phase": "Phase 3",
-   "status": "모집 중",
-   "sponsor": "National Cancer Institute (NCI)",
-   "conditions": [
-    "Lugano Classification Limited Stage Hodgkin Lymphoma AJCC v8"
-   ],
-   "interventions": [
-    "Biospecimen Collection",
-    "Bleomycin Sulfate",
-    "Brentuximab Vedotin",
-    "Computed Tomography",
-    "Cyclophosphamide",
-    "Dacarbazine",
-    "Doxorubicin Hydrochloride",
-    "Etoposide",
-    "Etoposide Phosphate",
-    "Fludeoxyglucose F-18",
-    "Involved-site Radiation Therapy",
-    "Magnetic Resonance Imaging",
-    "Nivolumab",
-    "Positron Emission Tomography",
-    "Prednisolone",
-    "Prednisone",
-    "Procarbazine Hydrochloride",
-    "Questionnaire Administration",
-    "Vinblastine Sulfate",
-    "Vincristine Sulfate"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2023-05-11",
-   "updated": "2026-12-01"
-  },
-  {
-   "nct": "NCT05702853",
-   "title": "Metabolically Fit CD19 CAR T-cell Therapy With CD34 Selection in Patients With CD19+ Relapsed/Refractory NHL, CLL/SLL",
-   "phase": "Phase 1/Phase 2",
-   "status": "모집 중",
-   "sponsor": "Medical University of South Carolina",
-   "conditions": [
-    "B-cell Non Hodgkin Lymphoma",
-    "Chronic Lymphocytic Leukemia"
-   ],
-   "interventions": [
-    "Cyclophosphamide injection",
-    "Fludarabine Injection",
-    "CD19-CD34t metabolically programmed CAR transduced T-cells"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2023-11-06",
-   "updated": "2026-12-01"
-  },
-  {
    "nct": "NCT07061951",
    "title": "Testing the Effectiveness of the Anti-cancer Drug, Mirdametinib, in Treating Relapsed, Refractory Chronic Lymphocytic Leukemia",
    "phase": "Phase 2",
@@ -1898,507 +2374,6 @@
    "sites": [],
    "start": "2026-05-27",
    "updated": "2026-12-01"
-  },
-  {
-   "nct": "NCT06785324",
-   "title": "Study of Nutrition and Exercise in Adults Hospitalized for Treatment of Acute Lymphoblastic Leukemia (ALL)",
-   "phase": "",
-   "status": "모집 중",
-   "sponsor": "University of Chicago",
-   "conditions": [
-    "Philadelphia Chromosome Negative",
-    "B Cell Acute Lymphoblastic Leukemia (B-ALL)",
-    "B-ALL"
-   ],
-   "interventions": [
-    "Nutrition Intervention",
-    "Exercise intervention"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2025-05-12",
-   "updated": "2026-12-01"
-  },
-  {
-   "nct": "NCT07192471",
-   "title": "A First-in-Human Study of KK2223 in Participants With Relapsed or Refractory T Cell Non-Hodgkin Lymphoma",
-   "phase": "Phase 1",
-   "status": "모집 중",
-   "sponsor": "Kyowa Kirin, Inc.",
-   "conditions": [
-    "T-cell NHL (PTCL or CTCL)"
-   ],
-   "interventions": [
-    "KK2223"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2026-09-02",
-   "updated": "2026-11-30"
-  },
-  {
-   "nct": "NCT07917754",
-   "title": "A Clinical Trial of MK-1045 With Zilovertamab Vedotin in Participants With Diffuse Large B-cell Lymphoma (MK-1045-010)",
-   "phase": "Phase 2/Phase 3",
-   "status": "모집 중",
-   "sponsor": "Merck Sharp & Dohme LLC",
-   "conditions": [
-    "Lymphoma, Large B-Cell, Diffuse",
-    "Diffuse Large B-Cell Lymphoma"
-   ],
-   "interventions": [
-    "MK-1045",
-    "Zilovertamab vedotin",
-    "Rituximab",
-    "Rituximab biosimilar",
-    "Polatuzumab vedotin",
-    "Bendamustine",
-    "Lenalidomide",
-    "Tafasitamab",
-    "Rescue Medication - Biological",
-    "Rescue Medications - Drug",
-    "Granulocyte-colony stimulating factor (G-CSF)"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2026-12-13",
-   "updated": "2026-11-30"
-  },
-  {
-   "nct": "NCT06943872",
-   "title": "A Study to Investigate Progression-Free Survival With Sonrotoclax Plus Obinutuzumab Or Sonrotoclax Plus Rituximab Compared With Venetoclax Plus Rituximab Treatment In Patients With Relapsed and/or Refractory Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (CELESTIAL-RRCLL)",
-   "phase": "Phase 3",
-   "status": "모집 중",
-   "sponsor": "BeOne Medicines",
-   "conditions": [
-    "Chronic Lymphocytic Leukemia",
-    "Small Lymphocytic Lymphoma"
-   ],
-   "interventions": [
-    "Sonrotoclax",
-    "Obinutuzumab",
-    "Rituximab",
-    "Venetoclax"
-   ],
-   "korea": true,
-   "sites": [
-    {
-     "name": "Pusan National University Hospital",
-     "city": "Seogu"
-    },
-    {
-     "name": "National Cancer Center (Korea)",
-     "city": "IlsandongGu GoyangSi"
-    },
-    {
-     "name": "Seoul National University Bundang Hospital",
-     "city": "Seongnam-si"
-    },
-    {
-     "name": "Samsung Medical Center",
-     "city": "GangnamGu"
-    },
-    {
-     "name": "The Catholic University of Korea, Seoul St Marys Hospital",
-     "city": "SeochoGu"
-    },
-    {
-     "name": "Severance Hospital Yonsei University Health System",
-     "city": "SeodaemunGu"
-    },
-    {
-     "name": "Seoul National University Hospital",
-     "city": "Seoul"
-    }
-   ],
-   "start": "2025-06-11",
-   "updated": "2026-11-30"
-  },
-  {
-   "nct": "NCT07883135",
-   "title": "Bispecific Antibody-Based Holding/Bridging Therapy Before CAR-T in Aggressive B-Cell Lymphomas",
-   "phase": "Phase 2",
-   "status": "모집 중",
-   "sponsor": "National Research Center for Hematology, Russia",
-   "conditions": [
-    "Aggressive B-cell Non-Hodgkin Lymphoma (aNHL)",
-    "Relapsed or Refractory B-cell Lymphoma"
-   ],
-   "interventions": [
-    "Glofitamab",
-    "Epcoritamab",
-    "Polatuzumab Vedotin",
-    "Gemcitabine & oxaliplatin",
-    "Obinutuzumab"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2026-09-01",
-   "updated": "2026-11-30"
-  },
-  {
-   "nct": "NCT06528301",
-   "title": "A Phase 1 Study of UB-VV111 With and Without Rapamycin in Relapsed/Refractory CD19+ B-cell Malignancies",
-   "phase": "Phase 1",
-   "status": "모집 중",
-   "sponsor": "Umoja Biopharma",
-   "conditions": [
-    "Lymphoma, B-Cell",
-    "Lymphoma, Non-Hodgkin (NHL)",
-    "Lymphoma, Large B-Cell, Diffuse (DLBCL)",
-    "Chronic Lymphocytic Leukemia (CLL)"
-   ],
-   "interventions": [
-    "UB-VV111",
-    "rapamycin"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2025-03-10",
-   "updated": "2026-11-30"
-  },
-  {
-   "nct": "NCT06292741",
-   "title": "Autonomic Involvement in Patient With Cognitive Decline",
-   "phase": "",
-   "status": "모집 중",
-   "sponsor": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS",
-   "conditions": [
-    "Dementia, Mild",
-    "Dementia of Alzheimer Type"
-   ],
-   "interventions": [
-    "Sudoscan"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2023-01-11",
-   "updated": "2026-11-30"
-  },
-  {
-   "nct": "NCT06785818",
-   "title": "Long-term Follow up Local Registry Study of Kymriah in South Korea",
-   "phase": "",
-   "status": "모집 중",
-   "sponsor": "Novartis Pharmaceuticals",
-   "conditions": [
-    "B-Cell Acute Lymphoblastic Leukemia, Diffuse Large B-Cell Lymphoma, Follicular Lymphoma"
-   ],
-   "interventions": [
-    "Tisagenlecleucel"
-   ],
-   "korea": true,
-   "sites": [
-    {
-     "name": "Novartis Investigative Site",
-     "city": "Wŏnju"
-    },
-    {
-     "name": "Novartis Investigative Site",
-     "city": "Ansan"
-    },
-    {
-     "name": "Novartis Investigative Site",
-     "city": "Bundang Gu"
-    },
-    {
-     "name": "Novartis Investigative Site",
-     "city": "Seongnam-si"
-    },
-    {
-     "name": "Novartis Investigative Site",
-     "city": "Gyeonggi-do"
-    },
-    {
-     "name": "Novartis Investigative Site",
-     "city": "Seoul"
-    },
-    {
-     "name": "Novartis Investigative Site",
-     "city": "Busan"
-    },
-    {
-     "name": "Novartis Investigative Site",
-     "city": "Incheon"
-    },
-    {
-     "name": "Novartis Investigative Site",
-     "city": "Jeollanam"
-    },
-    {
-     "name": "Novartis Investigative Site",
-     "city": "Taegu"
-    },
-    {
-     "name": "Novartis Investigative Site",
-     "city": "Ulsan"
-    }
-   ],
-   "start": "2025-03-12",
-   "updated": "2026-11-30"
-  },
-  {
-   "nct": "NCT07735533",
-   "title": "A Phase 1/2 Study of UB-VV400 With Rapamycin in Relapsed/Refractory B-cell Malignancies",
-   "phase": "Phase 1/Phase 2",
-   "status": "모집 중",
-   "sponsor": "Umoja Biopharma",
-   "conditions": [
-    "Lymphoma, B Cell",
-    "Lymphoma Non-Hodgkin",
-    "High Grade B Cell Lymphoma",
-    "Richter Transformation Lymphoma"
-   ],
-   "interventions": [
-    "UB-VV400",
-    "Rapamycin (sirolimus)"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2026-11",
-   "updated": "2026-11-30"
-  },
-  {
-   "nct": "NCT02682667",
-   "title": "Biospecimen Procurement for Center for Immuno-Oncology Immunotherapy Protocols",
-   "phase": "",
-   "status": "모집 중",
-   "sponsor": "National Cancer Institute (NCI)",
-   "conditions": [
-    "Multiple Myeloma",
-    "Lymphoma, Non-Hodgkin",
-    "Leukemia-Lymphoma, Adult T-Cell",
-    "Hodgkin Disease"
-   ],
-   "interventions": [],
-   "korea": false,
-   "sites": [],
-   "start": "2016-04-11",
-   "updated": "2026-11-30"
-  },
-  {
-   "nct": "NCT00900198",
-   "title": "Collection of Tissue Samples for Cancer Research",
-   "phase": "",
-   "status": "모집 중",
-   "sponsor": "National Cancer Institute (NCI)",
-   "conditions": [
-    "Neoplasms",
-    "Lymphomas",
-    "Multiple Myeloma",
-    "Myelodysplastic Syndrome"
-   ],
-   "interventions": [
-    "Biopsy"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2006-07-06",
-   "updated": "2026-11-30"
-  },
-  {
-   "nct": "NCT06856226",
-   "title": "Natural History Study to Determine Drug Metabolism Phenotype and Appropriate Germline Source DNA in Patients Undergoing Allogeneic Hematopoietic Stem Cell Transplant",
-   "phase": "",
-   "status": "모집 중",
-   "sponsor": "National Cancer Institute (NCI)",
-   "conditions": [
-    "Leukemia",
-    "Lymphoma",
-    "Hematologic Malignancy"
-   ],
-   "interventions": [
-    "Arm 1"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2026-03-04",
-   "updated": "2026-11-30"
-  },
-  {
-   "nct": "NCT00923507",
-   "title": "Natural History Study of Monoclonal B Cell Lymphocytosis (MBL), Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (CLL/SLL), Lymphoplasmacytic Lymphoma (LPL)/Waldenstrom Macroglobulinemia (WM), and Splenic Marginal Zone Lymphoma (SMZL)",
-   "phase": "",
-   "status": "모집 중",
-   "sponsor": "National Heart, Lung, and Blood Institute (NHLBI)",
-   "conditions": [
-    "Waldenstrom Macroglobulinemia",
-    "Lymphoplasmacytic Lymphoma",
-    "Monoclonal B-Cell Lymphocytosis",
-    "Small Lymphocytic Lymphoma"
-   ],
-   "interventions": [],
-   "korea": false,
-   "sites": [],
-   "start": "2008-05-29",
-   "updated": "2026-11-30"
-  },
-  {
-   "nct": "NCT06317662",
-   "title": "Testing the Addition of the Anti-cancer Drug Venetoclax and/or the Anti-cancer Immunotherapy Blinatumomab to the Usual Chemotherapy Treatment for Infants With Newly Diagnosed KMT2A-rearranged or KMT2A-non-rearranged Leukemia",
-   "phase": "Phase 2",
-   "status": "모집 중",
-   "sponsor": "National Cancer Institute (NCI)",
-   "conditions": [
-    "Acute Leukemia of Ambiguous Lineage",
-    "B Acute Lymphoblastic Leukemia"
-   ],
-   "interventions": [
-    "Asparaginase Erwinia chrysanthemi",
-    "Biospecimen Collection",
-    "Blinatumomab",
-    "Bone Marrow Aspiration",
-    "Calaspargase Pegol",
-    "Computed Tomography",
-    "Cyclophosphamide",
-    "Cytarabine",
-    "Daunorubicin",
-    "Dexamethasone",
-    "Doxorubicin",
-    "Echocardiography Test",
-    "FDG-Positron Emission Tomography",
-    "Leucovorin",
-    "Levoleucovorin",
-    "Lumbar Puncture",
-    "Magnetic Resonance Imaging",
-    "Mercaptopurine",
-    "Methotrexate",
-    "Methylprednisolone",
-    "Multigated Acquisition Scan",
-    "Prednisolone",
-    "Prednisone",
-    "Therapeutic Hydrocortisone",
-    "Thioguanine",
-    "Venetoclax",
-    "Vincristine"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2025-06-05",
-   "updated": "2026-11-27"
-  },
-  {
-   "nct": "NCT05142189",
-   "title": "Clinical Trial Evaluating the Safety, Tolerability and Preliminary Efficacy of BNT116 Alone and in Combinations in Patients With Advanced Non-small Cell Lung Cancer",
-   "phase": "Phase 1",
-   "status": "모집 중",
-   "sponsor": "BioNTech SE",
-   "conditions": [
-    "Non-Small Cell Lung Cancer"
-   ],
-   "interventions": [
-    "BNT116",
-    "Cemiplimab",
-    "Docetaxel",
-    "Carboplatin",
-    "Paclitaxel",
-    "BNT316",
-    "anti-B7-H3 antibody conjugated to topoisomerase I inhibitor",
-    "anti-HER3 antibody conjugated to topoisomerase I inhibitor",
-    "Pumitamig",
-    "Osimertinib",
-    "ALK-inhibitor or RET-inhibitor"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2022-06-17",
-   "updated": "2026-11-27"
-  },
-  {
-   "nct": "NCT07008027",
-   "title": "Real World Asparaginase Therapy Toxicity",
-   "phase": "",
-   "status": "모집 중",
-   "sponsor": "St. Jude Children's Research Hospital",
-   "conditions": [
-    "Drug Toxicity"
-   ],
-   "interventions": [],
-   "korea": false,
-   "sites": [],
-   "start": "2026-11-24",
-   "updated": "2026-11-27"
-  },
-  {
-   "nct": "NCT05974202",
-   "title": "rTMS and Cognitive-behavioral Therapy for Cocaine Use Disorder",
-   "phase": "",
-   "status": "모집 중",
-   "sponsor": "New York State Psychiatric Institute",
-   "conditions": [
-    "Cocaine Use",
-    "Cocaine Dependence",
-    "Cocaine Use Disorder",
-    "Cocaine Use Disorder, Moderate"
-   ],
-   "interventions": [
-    "Active H7-coil repetitive transcranial magnetic stimulation (rTMS)",
-    "Sham H7-coil repetitive transcranial magnetic stimulation (rTMS)"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2026-08-14",
-   "updated": "2026-11-27"
-  },
-  {
-   "nct": "NCT07630545",
-   "title": "A Phase I Study in Healthy Volunteers and Parkinson's Disease (PD) Patients.",
-   "phase": "Phase 1",
-   "status": "모집 중",
-   "sponsor": "Mission Therapeutics",
-   "conditions": [
-    "Parkinson's Disease (PD)",
-    "Mild to Moderate Parkinson's Disease",
-    "Early Stage Parkinson's Disease"
-   ],
-   "interventions": [
-    "MTX325",
-    "Placebo"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2023-11-30",
-   "updated": "2026-11-27"
-  },
-  {
-   "nct": "NCT05294731",
-   "title": "Treatment of Chinese Participants With B-Cell Malignancies With BGB-16673, a Bruton Tyrosine Kinase-Targeted Protein-Degrader",
-   "phase": "Phase 1/Phase 2",
-   "status": "모집 중",
-   "sponsor": "BeOne Medicines",
-   "conditions": [
-    "B-cell Malignancy",
-    "Non-Hodgkin Lymphoma",
-    "Mantle Cell Lymphoma",
-    "Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma"
-   ],
-   "interventions": [
-    "Tacabrutideg"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2022-05-06",
-   "updated": "2026-11-27"
-  },
-  {
-   "nct": "NCT07961694",
-   "title": "Artificial Intelligence Automated Telephone Consultations for Week 1 Post Surgery Cataract Surgery Patients",
-   "phase": "",
-   "status": "모집 중",
-   "sponsor": "Ufonia",
-   "conditions": [
-    "Cataract Surgery",
-    "Cataract After Surgery",
-    "Cataract Patients",
-    "Cataract and Intraocular Lens (IOL) Surgery"
-   ],
-   "interventions": [
-    "Dora Artificial Intelligence Clinical Assistant"
-   ],
-   "korea": false,
-   "sites": [],
-   "start": "2025-12-12",
-   "updated": "2026-11-27"
   }
  ]
 }
