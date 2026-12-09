@@ -1,6 +1,454 @@
 {
- "updated": "2026-12-08T07:11:23+00:00",
+ "updated": "2026-12-09T05:46:13+00:00",
  "items": [
+  {
+   "pmid": "43153285",
+   "title": "Gut microbiome dysbiosis and multi-omics approaches to gastrointestinal malignancy risk in Celiac disease: emerging applications of artificial intelligence.",
+   "journal": "Personalized medicine",
+   "date": "2026 Dec 8",
+   "authors": [
+    "Shibi Anilkumar A",
+    "Ajay N",
+    "Veerabathiran R"
+   ],
+   "doi": "10.1080/17410541.2026.2775314",
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "pmid": "43153086",
+   "title": "A novel RHOA mutation: Y34S in composite lymphoma with nodal T-follicular helper cell lymphoma and follicular lymphoma.",
+   "journal": "International journal of hematology",
+   "date": "2026 Dec 8",
+   "authors": [
+    "Suzuki S",
+    "Nakamura D",
+    "Higashi M",
+    "Hamada R",
+    "Tanimoto A",
+    "Furukawa T",
+    "Nishigaki M",
+    "Kitazono I",
+    "Tasaki T",
+    "Kirishima M",
+    "Akahane T",
+    "Ikeda T",
+    "Yamada K",
+    "Miyoshi H",
+    "Morizono S",
+    "Higashi Y",
+    "Isowaki T",
+    "Taichi N",
+    "Ueno T",
+    "Nakabeppu S",
+    "Shodai A",
+    "Arima N",
+    "Kamata Y",
+    "Yoshimitsu M",
+    "Ishitsuka K"
+   ],
+   "doi": "10.1007/s12185-026-04313-z",
+   "types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "43152557",
+   "title": "Patient characteristics and outcomes in relapsed/refractory DLBCL treated with second-line therapy: a real-world study by transplant status.",
+   "journal": "Future oncology (London, England)",
+   "date": "2026 Dec 8",
+   "authors": [
+    "Sineshaw HM",
+    "Latimer HS",
+    "Reddy NM",
+    "Zackon I",
+    "Wentworth C",
+    "Ndukum J",
+    "Andorsky DJ"
+   ],
+   "doi": "10.1080/14796694.2026.2760101",
+   "types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "43151781",
+   "title": "Epigenetic and post-translational regulation of BCL6 in pathogenic Tfh cell responses in autoimmune disease.",
+   "journal": "Frontiers in immunology",
+   "date": "2026 Nov 23",
+   "authors": [
+    "Chen Y",
+    "Chen Y",
+    "He R",
+    "Xu P",
+    "Xia X",
+    "Tian J",
+    "Wang S"
+   ],
+   "doi": "10.3389/fimmu.2026.2004566",
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "pmid": "43151758",
+   "title": "Efficacy and safety of venetoclax plus dexamethasone in newly diagnosed light-chain amyloidosis with translocation (11;14): A prospective, multicenter, Phase 2 study.",
+   "journal": "HemaSphere",
+   "date": "2026 Dec 7",
+   "authors": [
+    "Guan A",
+    "Wu Y",
+    "Sun CY",
+    "Zhong LY",
+    "Luo J",
+    "Milani P",
+    "Fu WJ",
+    "Xu Y",
+    "Xiong XY",
+    "Xu CY",
+    "Yang Y",
+    "Peng HL",
+    "He DH",
+    "Xue H",
+    "Zhang L",
+    "Palladini G",
+    "Shen KN",
+    "Li J"
+   ],
+   "doi": "10.1002/hem3.70536",
+   "types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "43151749",
+   "title": "Concurrent Primary Central Nervous System Lymphoma and Cerebral Toxoplasmosis in a Patient With AIDS.",
+   "journal": "Case reports in hematology",
+   "date": "2026 Dec 7",
+   "authors": [
+    "Chen CC",
+    "Guthrie L",
+    "Shah A",
+    "Shah M",
+    "Finkel D",
+    "Upadhyay R"
+   ],
+   "doi": "10.1155/crh/1237488",
+   "types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "43151714",
+   "title": "Non-epithelial stromal cells in Sjögren's disease: mechanisms and future challenges.",
+   "journal": "Frontiers in immunology",
+   "date": "2026 Nov 23",
+   "authors": [
+    "Dong Y",
+    "Wang T",
+    "Wu H"
+   ],
+   "doi": "10.3389/fimmu.2026.1956919",
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "pmid": "43151591",
+   "title": "Low-grade B-cell lymphoma with eosinophilia and elevated IgG4 mimicking IgG4-related retroperitoneal fibrosis: A case report.",
+   "journal": "Oncology letters",
+   "date": "2026 Nov 25",
+   "authors": [
+    "Oba Y",
+    "Kageyama K",
+    "Toda S",
+    "Uruga H",
+    "Nishimura MF",
+    "Koyama T",
+    "Tanimizu H",
+    "Yoshimoto M",
+    "Mizuno H",
+    "Yamanouchi M",
+    "Suwabe T",
+    "Sato Y",
+    "Ubara Y",
+    "Sawa N"
+   ],
+   "doi": "10.3892/ol.2026.15966",
+   "types": [
+    "Case Reports",
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "43151583",
+   "title": "Endoscopic submucosal dissection for solitary, H. pylori-negative gastric MALT lymphoma: a case report and mini-review of reported cases.",
+   "journal": "Frontiers in medicine",
+   "date": "2026 Nov 23",
+   "authors": [
+    "Hu Y",
+    "Lu J",
+    "Zhang L",
+    "Yi J"
+   ],
+   "doi": "10.3389/fmed.2026.1949623",
+   "types": [
+    "Case Reports",
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "43151488",
+   "title": "Maternal High-Fat Diet Enhances Radiation-Induced Apoptosis and is Associated With Increased Hematopoietic Radiosensitivity in Male Offspring.",
+   "journal": "Dose-response : a publication of International Hormesis Society",
+   "date": "2026 Nov 13",
+   "authors": [
+    "Liu C",
+    "Sunaoshi M",
+    "Chandra Karmakar P",
+    "Al-Arafat T",
+    "Maruyama K",
+    "Hirakawa H",
+    "Nakajima NI",
+    "Hirayama R",
+    "Katsube T",
+    "Wang B"
+   ],
+   "doi": "10.1177/15593258261508329",
+   "types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "43151418",
+   "title": "Preoperative endoscopic mapping for synchronous gastric adenocarcinoma and multifocal MALT lymphoma: a case report.",
+   "journal": "Frontiers in medicine",
+   "date": "2026 Nov 20",
+   "authors": [
+    "Dong QQ",
+    "Li Q",
+    "Wang MH",
+    "Fan FF",
+    "Li LM",
+    "Li WB",
+    "Liu XF"
+   ],
+   "doi": "10.3389/fmed.2026.1941301",
+   "types": [
+    "Case Reports",
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "43151371",
+   "title": "Next-generation all-in-one CRISPR/Cas9 TRAC (KI) CD30CAR-T cells: potent antitumor activity and safety considerations for additional genetic modifications.",
+   "journal": "Frontiers in immunology",
+   "date": "2026 Nov 23",
+   "authors": [
+    "Kleid JM",
+    "Damrat M",
+    "Darguzyte M",
+    "Rhiel M",
+    "Stumpf NE",
+    "Kleitke T",
+    "Ammann S",
+    "Cornu TI",
+    "Khan F",
+    "Wollmann T",
+    "Borchmann S",
+    "Scheid C",
+    "Moraes C",
+    "Riet T",
+    "Awerkiew S",
+    "Ullrich L",
+    "Gathof B",
+    "Klawonn F",
+    "Eiz-Vesper B",
+    "Nitulescu AM",
+    "Wagner DL",
+    "Hübel K",
+    "Ullrich R",
+    "Bornhäuser M",
+    "Cathomen T",
+    "Stripecke R"
+   ],
+   "doi": "10.3389/fimmu.2026.1939676",
+   "types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "43150754",
+   "title": "Bilateral Breast Involvement as the Presenting Manifestation of T-Lymphoblastic Lymphoma: A Case Report.",
+   "journal": "Cancer reports (Hoboken, N.J.)",
+   "date": "2026 Dec",
+   "authors": [
+    "Yeh MH",
+    "Chao WR",
+    "Ng SH",
+    "Fan FS"
+   ],
+   "doi": "10.1002/cnr2.70798",
+   "types": [
+    "Case Reports",
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "43150424",
+   "title": "MALT1 triggers ubiquitination of SORBS1 to reduce autophagy and promote bortezomib resistance in multiple myeloma.",
+   "journal": "British journal of haematology",
+   "date": "2026 Dec 7",
+   "authors": [
+    "Wang S",
+    "Yu J",
+    "Guo K",
+    "Wang X",
+    "Zhou F",
+    "Zhang X",
+    "Huang Y",
+    "Jiang L",
+    "Qu Y"
+   ],
+   "doi": "10.1111/bjh.70931",
+   "types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "43150347",
+   "title": "Oral mucositis following autologous hematopoietic cell transplantation for lymphoma: incidence, severity, anatomical localization, associated factors, and patient impact in a retrospective cohort study.",
+   "journal": "BMC oral health",
+   "date": "2026 Dec 8",
+   "authors": [
+    "Enander K",
+    "Hansson L",
+    "Eriksson A",
+    "Hasséus B",
+    "Johansson JE",
+    "Öhman J"
+   ],
+   "doi": "10.1186/s12903-026-10596-9",
+   "types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "43150091",
+   "title": "Adjuvant ALK inhibition after complete resection of ALK-Positive NSCLC: interpreting ALINA and ELEVATE within the evolving perioperative landscape.",
+   "journal": "Journal of translational medicine",
+   "date": "2026 Nov 4",
+   "authors": [
+    "Jiang Y",
+    "Gao F",
+    "Cui S",
+    "Sun B",
+    "Kong F"
+   ],
+   "doi": "10.1186/s12967-026-09131-9",
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "pmid": "43150090",
+   "title": "Clinicopathological profile of ALK and ROS1-positive lung tumors: a single-centre retrospective study from Nepal.",
+   "journal": "BMC cancer",
+   "date": "2026 Sep 17",
+   "authors": [
+    "Shahi A",
+    "Poudel B",
+    "Adhikari S",
+    "Lama M",
+    "Mukherjee AK"
+   ],
+   "doi": "10.1186/s12885-026-17002-1",
+   "types": [
+    "Journal Article",
+    "Observational Study"
+   ]
+  },
+  {
+   "pmid": "43149975",
+   "title": "Asymptomatic Erythematous-Brownish Plaques Revealing an Unexpected Diagnosis.",
+   "journal": "International journal of dermatology",
+   "date": "2026 Dec 7",
+   "authors": [
+    "Calleja Algarra A",
+    "Porres López E",
+    "Puerta Peña M",
+    "Rodríguez Peralto JL",
+    "Ortiz Romero PL",
+    "Arroyo Andrés J"
+   ],
+   "doi": "10.1111/ijd.70805",
+   "types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "43149818",
+   "title": "Tuberculous peritonitis mimicking peritoneal lymphoma on [(18)F]FDG PET/CT.",
+   "journal": "European journal of nuclear medicine and molecular imaging",
+   "date": "2026 Dec 8",
+   "authors": [
+    "Dong P",
+    "Yang L",
+    "Li L"
+   ],
+   "doi": "10.1007/s00259-026-08341-z",
+   "types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "pmid": "43149607",
+   "title": "Phase 1/2 studies of birelentinib (DZD8586), a novel LYN/BTK dual inhibitor, for relapsed or refractory chronic lymphocytic leukemia/small lymphocytic lymphoma.",
+   "journal": "Signal transduction and targeted therapy",
+   "date": "2026 Dec 8",
+   "authors": [
+    "Cheah CY",
+    "Yang W",
+    "Zhou K",
+    "Zhu H",
+    "Wang T",
+    "Guo X",
+    "Mi J",
+    "Gao S",
+    "Ding K",
+    "Xiang Y",
+    "Cai H",
+    "Cui G",
+    "Zhuang Y",
+    "Jing H",
+    "Su L",
+    "Huang R",
+    "Qiu L",
+    "Geyer MB",
+    "Hui W",
+    "Chong G",
+    "Zheng M",
+    "Wang Y",
+    "Li Y",
+    "Tam CS",
+    "Sun X",
+    "Fang K",
+    "Liu Z",
+    "Bai Y",
+    "Li J"
+   ],
+   "doi": "10.1038/s41392-026-03012-9",
+   "types": [
+    "Journal Article",
+    "Clinical Trial, Phase I",
+    "Clinical Trial, Phase II"
+   ]
+  },
   {
    "pmid": "43149061",
    "title": "Ocular adnexal mucosa-associated lymphoid tissue lymphoma masquerading as a conjunctival pyogenic granuloma.",
@@ -778,409 +1226,6 @@
     "Tolu SS"
    ],
    "doi": "10.1016/j.bneo.2026.100328",
-   "types": [
-    "Journal Article"
-   ]
-  },
-  {
-   "pmid": "43141075",
-   "title": "Temporal changes in second primary malignancies in patients with diffuse large B-cell lymphoma across two diagnostic eras: a population-based retrospective cohort study.",
-   "journal": "Translational cancer research",
-   "date": "2026 Oct 27",
-   "authors": [
-    "Gong Y",
-    "Niu M",
-    "Lu W"
-   ],
-   "doi": "10.21037/tcr-2026-1937",
-   "types": [
-    "Journal Article"
-   ]
-  },
-  {
-   "pmid": "43141050",
-   "title": "Radiotherapy and overall survival in patients aged 20-60 years with advanced-stage diffuse large B-cell lymphoma: a retrospective SEER cohort study.",
-   "journal": "Translational cancer research",
-   "date": "2026 Oct 29",
-   "authors": [
-    "Niu M",
-    "Lu W",
-    "Liang X",
-    "Wang L"
-   ],
-   "doi": "10.21037/tcr-2026-1948",
-   "types": [
-    "Journal Article"
-   ]
-  },
-  {
-   "pmid": "43140966",
-   "title": "Living with Chronic Cancer and Reflections on Treatment: Perspectives from Patients with Follicular Lymphoma.",
-   "journal": "Journal of patient experience",
-   "date": "2026 Nov 16",
-   "authors": [
-    "Jørgensen JB",
-    "Nielsen LK",
-    "Hamaker O",
-    "Gade IL",
-    "Durani U",
-    "El-Galaly TC",
-    "Mejdahl CT"
-   ],
-   "doi": "10.1177/23743735261501618",
-   "types": [
-    "Journal Article"
-   ]
-  },
-  {
-   "pmid": "43140907",
-   "title": "Prospective analyses of the utility of liquid biopsy in patients with fever of unknown origin suspected of lymphoma.",
-   "journal": "Blood neoplasia",
-   "date": "2026 Oct 3",
-   "authors": [
-    "Okamoto A",
-    "Sanada M",
-    "Yasuda T",
-    "Kato S",
-    "Satou A",
-    "Ishihara T",
-    "Matsue K",
-    "Hosoi H",
-    "Yoshida M",
-    "Murakami S",
-    "Kondo E",
-    "Masaki Y",
-    "Suzuki Y",
-    "Miyazaki K",
-    "Kajiguchi T",
-    "Hiraga J",
-    "Kurahashi S",
-    "Inagaki Y",
-    "Ozeki K",
-    "Saito S",
-    "Terao T",
-    "Iba S",
-    "Hattori K",
-    "Yamamoto H",
-    "Goto N",
-    "Iriyama C",
-    "Okamoto M",
-    "Tomita A"
-   ],
-   "doi": "10.1016/j.bneo.2026.100321",
-   "types": [
-    "Journal Article"
-   ]
-  },
-  {
-   "pmid": "43140859",
-   "title": "Prognostic impact of baseline PILE in newly diagnosed diffuse large B-cell lymphoma.",
-   "journal": "Translational cancer research",
-   "date": "2026 Oct 29",
-   "authors": [
-    "Wang Y",
-    "Yang Y",
-    "Meng F",
-    "Wang X",
-    "Sun X",
-    "Zeng D"
-   ],
-   "doi": "10.21037/tcr-2026-2421",
-   "types": [
-    "Journal Article"
-   ]
-  },
-  {
-   "pmid": "43140829",
-   "title": "Standardizing treatment in adolescent Hodgkin lymphoma: commentary on the S1826 adolescent subset analysis of nivolumab-AVD vs. brentuximab vedotin-AVD in advanced-stage classical Hodgkin lymphoma.",
-   "journal": "Translational cancer research",
-   "date": "2026 Nov 11",
-   "authors": [
-    "Pullarkat P",
-    "Cashen A"
-   ],
-   "doi": "10.21037/tcr-2026-2606",
-   "types": [
-    "Journal Article",
-    "Comment"
-   ]
-  },
-  {
-   "pmid": "43140805",
-   "title": "Advances in CD20×CD3 bispecific antibodies for relapsed or refractory diffuse large B-cell lymphoma-a narrative review.",
-   "journal": "Translational cancer research",
-   "date": "2026 Nov 16",
-   "authors": [
-    "Cheng M",
-    "Ju Q",
-    "Feng S",
-    "Wu Y",
-    "Gao L",
-    "She M"
-   ],
-   "doi": "10.21037/tcr-2026-2108",
-   "types": [
-    "Journal Article",
-    "Review"
-   ]
-  },
-  {
-   "pmid": "43140531",
-   "title": "Predicting new-onset major depressive disorder in diffuse large B-cell lymphoma via machine learning: insights into neuro-immune interactions using SHAP.",
-   "journal": "Frontiers in psychiatry",
-   "date": "2026 Nov 20",
-   "authors": [
-    "Yan K",
-    "Chen L",
-    "Liao X",
-    "Han Y",
-    "Zhou K",
-    "Song Y",
-    "Tang L",
-    "Li Y"
-   ],
-   "doi": "10.3389/fpsyt.2026.1868471",
-   "types": [
-    "Journal Article"
-   ]
-  },
-  {
-   "pmid": "43140490",
-   "title": "Prognostic value of EASIX, m-EASIX, and systemic inflammatory markers in pediatric classical Hodgkin lymphoma: a single-center cohort study.",
-   "journal": "Frontiers in oncology",
-   "date": "2026 Nov 20",
-   "authors": [
-    "Kurtipek FB",
-    "Gültekin ES",
-    "Çakmakçı S",
-    "Yazal Erdem A",
-    "Özyörük D",
-    "Sarı N"
-   ],
-   "doi": "10.3389/fonc.2026.2001401",
-   "types": [
-    "Journal Article"
-   ]
-  },
-  {
-   "pmid": "43140449",
-   "title": "Outcomes after immune checkpoint inhibitors and radiotherapy without immediate transplantation in relapsed or refractory classical Hodgkin lymphoma: a retrospective cohort study.",
-   "journal": "Clinical and translational radiation oncology",
-   "date": "2026 Nov 21",
-   "authors": [
-    "Liu Y",
-    "Wang J",
-    "Wu Y",
-    "Liu X",
-    "Song YW",
-    "Zhang WW",
-    "Tang Y",
-    "Jing H",
-    "Lu NN",
-    "Chen B",
-    "Fang H",
-    "Jin J",
-    "Liu YP",
-    "Wang SL",
-    "Qi SN",
-    "Li YX"
-   ],
-   "doi": "10.1016/j.ctro.2026.101364",
-   "types": [
-    "Journal Article"
-   ]
-  },
-  {
-   "pmid": "43140356",
-   "title": "Radiation-Associated Angiosarcoma of the Breast: Contemporary Outcomes and Retrospective Assessment of Radiotherapy Omission Criteria for Primary Breast Cancer.",
-   "journal": "Cancer reports (Hoboken, N.J.)",
-   "date": "2026 Dec",
-   "authors": [
-    "Liefeld H",
-    "Paulateer M",
-    "Wright GP",
-    "Thompson JL"
-   ],
-   "doi": "10.1002/cnr2.70796",
-   "types": [
-    "Journal Article"
-   ]
-  },
-  {
-   "pmid": "43140188",
-   "title": "Rapidly enlarging solitary thyroid Langerhans cell histiocytosis in an adult: a case report.",
-   "journal": "Journal of medical case reports",
-   "date": "2026 Nov 2",
-   "authors": [
-    "Yokoyama Y",
-    "Masuoka H",
-    "Kawano S",
-    "Kihara M",
-    "Hirokawa M",
-    "Hyodo T",
-    "Miyauchi A",
-    "Akamizu T"
-   ],
-   "doi": "10.1186/s13256-026-06767-5",
-   "types": [
-    "Journal Article",
-    "Case Reports"
-   ]
-  },
-  {
-   "pmid": "43139996",
-   "title": "Delayed progressive kidney disease associated with chimeric antigen receptor T-cell therapy in a patient with diffuse large B-cell lymphoma.",
-   "journal": "CEN case reports",
-   "date": "2026 Dec 5",
-   "authors": [
-    "Yamazaki M",
-    "Tate M",
-    "Kropp A",
-    "Mori N",
-    "Kurahashi S",
-    "Watanabe T"
-   ],
-   "doi": "10.1007/s13730-026-01211-5",
-   "types": [
-    "Case Reports",
-    "Journal Article"
-   ]
-  },
-  {
-   "pmid": "43139971",
-   "title": "Adverse event-driven therapeutic drug monitoring of lorlatinib: exposure and clinical outcomes following dose reduction.",
-   "journal": "Cancer chemotherapy and pharmacology",
-   "date": "2026 Dec 5",
-   "authors": [
-    "Guan G",
-    "Ma X",
-    "Wen Y",
-    "Zhao J"
-   ],
-   "doi": "10.1007/s00280-026-04984-9",
-   "types": [
-    "Journal Article"
-   ]
-  },
-  {
-   "pmid": "43139803",
-   "title": "Redirecting immunity to redefine therapy: the bispecific antibody era in multiple myeloma and non-Hodgkin lymphoma.",
-   "journal": "Blood cancer journal",
-   "date": "2026 Dec 4",
-   "authors": [
-    "Zanwar S",
-    "Rajkumar SV",
-    "Kumar S"
-   ],
-   "doi": "10.1038/s41408-026-01687-5",
-   "types": [
-    "Editorial"
-   ]
-  },
-  {
-   "pmid": "43139091",
-   "title": "Intradermal needle embedding combined with Wuzi herbal hot compress for gastrointestinal reactions induced by CHOP chemotherapy in diffuse large B-cell lymphoma: a randomized controlled clinical study.",
-   "journal": "Fungal genetics and biology : FG & B",
-   "date": "2026 Dec 4",
-   "authors": [
-    "Xiao W",
-    "Lyu G",
-    "Wen X"
-   ],
-   "doi": "10.1016/j.fgb.2026.104132",
-   "types": [
-    "Journal Article"
-   ]
-  },
-  {
-   "pmid": "43138669",
-   "title": "Genomic surveillance of Helicobacter pylori in Germany, 2021-2025: Stable resistance levels and declining prevalence of cag pathogenicity island.",
-   "journal": "International journal of medical microbiology : IJMM",
-   "date": "2026 Dec 4",
-   "authors": [
-    "Ailloud F",
-    "Spiessberger B",
-    "Schulz C",
-    "Suerbaum S"
-   ],
-   "doi": "10.1016/j.ijmm.2026.151754",
-   "types": [
-    "Journal Article"
-   ]
-  },
-  {
-   "pmid": "43138542",
-   "title": "Durable responses with fixed-duration mosunetuzumab plus polatuzumab vedotin in large B cell lymphoma: 3-year follow-up.",
-   "journal": "Blood advances",
-   "date": "2026 Dec 4",
-   "authors": [
-    "Kamdar M",
-    "Chavez JC",
-    "Olzewski AJ",
-    "Assouline SE",
-    "Lossos IS",
-    "Diefenbach C",
-    "Modi D",
-    "Sabry W",
-    "Naik SG",
-    "Mehta AN",
-    "Makadia S",
-    "Pham S",
-    "Penuel E",
-    "Wu H",
-    "Ead W",
-    "To I",
-    "Batlevi CL MD, PhD",
-    "Wei MC",
-    "Budde LE"
-   ],
-   "doi": "10.1182/bloodadvances.2026020734",
-   "types": [
-    "Journal Article"
-   ]
-  },
-  {
-   "pmid": "43138082",
-   "title": "Rethinking Pleural Fluid Adenosine Deaminase: Diagnostic Performance of an Automated Kinetic Assay in Low-Incidence Tuberculosis.",
-   "journal": "Revista medica de Chile",
-   "date": "2026 Oct 28",
-   "authors": [
-    "Rozas F",
-    "Lagos M",
-    "Ramos D",
-    "Antivilo C",
-    "Searle A",
-    "Oyonarte M"
-   ],
-   "doi": "10.4067/s0034-98872026000901307",
-   "types": [
-    "Journal Article"
-   ]
-  },
-  {
-   "pmid": "43137909",
-   "title": "Clinical characteristics, germline predisposition, and outcomes of subsequent malignant neoplasms in childhood cancer survivors: a multicenter retrospective cohort study.",
-   "journal": "World journal of pediatrics : WJP",
-   "date": "2026 Dec 4",
-   "authors": [
-    "Han YL",
-    "Li H",
-    "Wang LZ",
-    "Mai HR",
-    "Li HJ",
-    "Liu CZ",
-    "Tang YJ",
-    "Chen C",
-    "Huang ZX",
-    "Liu JQ",
-    "Qin LJ",
-    "Wang YL",
-    "Pui CH",
-    "Hudson MM",
-    "Cai JY",
-    "China National Children’s Medical Center-Shanghai Long-Term Follow-Up (NCMCs-LTFU) Study Group"
-   ],
-   "doi": "10.1007/s12519-026-01118-2",
    "types": [
     "Journal Article"
    ]
