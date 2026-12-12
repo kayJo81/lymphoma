@@ -5,6 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Topic Reader · 주제별 영어 독해</title>
   <meta name="description" content="역사·철학·문학·생명공학·물리학·기계공학·의학·자연과학 주제별 영어 지문을 읽고 어휘와 문제로 점검하는 독해 사이트">
+  <meta name="theme-color" content="#2f5d50">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="영어독해">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -22,5 +28,6 @@
   <footer class="wrap foot">모든 지문은 학습용으로 새로 작성되었습니다. 진행 상황과 단어장은 이 브라우저에만 저장됩니다.</footer>
   <script src="data.js"></script>
   <script src="app.js"></script>
+  <script>if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script>
 </body>
 </html>
