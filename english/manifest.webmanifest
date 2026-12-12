@@ -1,0 +1,15 @@
+{
+  "name": "Topic Reader · 주제별 영어 독해",
+  "short_name": "영어독해",
+  "description": "주제별 영어 독해 사이트",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#faf8f4",
+  "theme_color": "#2f5d50",
+  "lang": "ko",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
