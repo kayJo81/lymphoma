@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Topic Reader · 주제별 영어 독해</title>
+  <meta name="description" content="역사·철학·문학·생명공학·물리학·기계공학·의학·자연과학 주제별 영어 지문을 읽고 어휘와 문제로 점검하는 독해 사이트">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">Aa</span>Topic Reader</a>
+      <nav class="nav" aria-label="주요 메뉴">
+        <a href="#home" data-route="home">주제</a>
+        <a href="#all" data-route="all">전체 지문</a>
+        <a href="#words" data-route="words">내 단어장 <span id="wc" class="badge" hidden></span></a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="app"></main>
+  <footer class="wrap foot">모든 지문은 학습용으로 새로 작성되었습니다. 진행 상황과 단어장은 이 브라우저에만 저장됩니다.</footer>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

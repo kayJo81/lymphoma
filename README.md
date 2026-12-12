@@ -57,3 +57,10 @@ python3 -m http.server 8000     # http://localhost:8000
 - 획순 데이터: `japanese/strokes.js` — [KanjiVG](https://kanjivg.tagaini.net) (Copyright © 2009-2011 Ulrich Apel)의 획 경로를 추출한 것으로 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)을 따름
 - 한자·동사 데이터: `japanese/study.js` (동사는 표기·읽기·그룹만 넣으면 활용형이 자동 생성됨)
 - 콘텐츠 수정: `japanese/data.js` (듣기는 `LISTENING`: `w` 어구 조각을 이으면 문장과 같아야 함. 읽기 `r`에서 조사 は/へ는 `_は`, `_へ`로 표기하면 로마자가 wa/e로 변환됨)
+
+## 주제별 영어 독해 사이트 (`english/`)
+
+역사·철학·문학·생명공학·물리학·기계공학·의학·자연과학 8개 주제의 영어 지문(현재 16편)을 읽는 독립 페이지입니다 (`<Pages 주소>/english/`). 빌드 없이 정적 파일만 사용합니다.
+
+- 기능: 주제·난이도·검색, 단어 클릭 뜻풀이, 음성 듣기(브라우저 TTS), 한국어 요약, 이해도 문제, 내 단어장(암기 모드), 진행 상황 저장(localStorage)
+- 지문 추가: `english/data.js`의 `PASSAGES`에 객체를 추가 (`vocab[].f`는 본문에 실제로 나오는 표현이어야 강조됨)
