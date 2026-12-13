@@ -1,5 +1,5 @@
-const V = "tr-v1";
-const FILES = ["./", "index.html", "style.css", "data.js", "app.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png"];
+const V = "tr-v2";
+const FILES = ["./", "index.html", "style.css", "data.js", "chunks.js", "app.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png"];
 self.addEventListener("install", e => e.waitUntil(caches.open(V).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener("activate", e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 // 네트워크 우선, 실패(오프라인) 시 캐시

@@ -132,6 +132,7 @@
         ${q.o.map((o, k) => `<label class="opt"><input type="radio" name="q${n}" value="${k}"> ${esc(o)}</label>`).join("")}
         <div class="ex" hidden></div></div>`).join("")}
         <button class="btn pri" id="check">정답 확인</button><div class="score" id="score"></div></div>
+      <div id="chunkbox"></div>
       ${next ? `<p><a class="btn" href="#read/${next.id}">다음 지문 →</a></p>` : ""}</div>`;
 
     const refresh = () => { app.querySelectorAll(".w").forEach(w => w.classList.toggle("saved", hasWord(p.vocab[w.dataset.i].f)));
@@ -190,7 +191,38 @@
       const prev = progress[p.id];
       progress[p.id] = { best: Math.max(ok, prev ? prev.best : 0), total: p.quiz.length };
       save("tr_progress", progress);
+      showChunks(p);
     };
+  }
+
+  /* ── 직독직해(끊어 읽기) ── */
+  function showChunks(p) {
+    const box = $("#chunkbox"), data = typeof CHUNKS !== "undefined" && CHUNKS[p.id];
+    if (!data) return;
+    const sents = data.map(s => { const [e, k] = s.split(" | "); const ea = e.split(" / "), ka = k.split(" / "); return ea.map((x, i) => [x, ka[i]]); });
+    box.innerHTML = `<h2>✂️ 끊어 읽기 (직독직해)</h2>
+      <p class="meta">영어 순서 그대로 / 표시마다 끊어 읽고, 아래 한국어 뜻을 이어서 이해하세요.</p>
+      <div class="tools"><label><input type="checkbox" id="ck-ko" checked> 한국어 뜻 보기</label>
+        <button class="btn" id="ck-play">🔊 끊어서 듣기</button></div>
+      <div class="chunks" id="chunks">${sents.map((c, n) => `<div class="sent"><span class="no">${n + 1}</span>${c.map(([e, k], i) =>
+        `<span class="ch" data-s="${n}" data-c="${i}"><span class="en">${esc(e)}</span><span class="ko">${esc(k)}</span></span>`).join("")}</div>`).join("")}</div>`;
+    $("#ck-ko").onchange = e => $("#chunks").classList.toggle("noko", !e.target.checked);
+    $("#chunks").onclick = e => { const c = e.target.closest(".ch"); if (c) speak(c.querySelector(".en").textContent); };
+    const pb = $("#ck-play");
+    if (!tts) pb.hidden = true;
+    else {
+      let on = false;
+      const stop = () => { on = false; stopSpeech(); pb.textContent = "🔊 끊어서 듣기"; box.querySelectorAll(".ch.sp").forEach(x => x.classList.remove("sp")); };
+      pb.onclick = () => {
+        if (on) return stop();
+        on = true; pb.textContent = "■ 정지";
+        const all = [...box.querySelectorAll(".ch")];
+        const go = i => { box.querySelectorAll(".ch.sp").forEach(x => x.classList.remove("sp")); if (!on || i >= all.length) return stop();
+          all[i].classList.add("sp"); speak(all[i].querySelector(".en").textContent, () => setTimeout(() => go(i + 1), 350)); };
+        go(0);
+      };
+    }
+    box.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
   function closePop() { const p = $("#pop"); if (p) p.remove(); }
