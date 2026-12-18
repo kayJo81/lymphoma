@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:56:29+00:00",
+ "updated": "2026-12-18T00:41:33+00:00",
  "items": [
   {
    "nct": "NCT06564038",
@@ -37,28 +37,6 @@
    ],
    "start": "2025-01-30",
    "updated": "2026-12-16"
-  },
-  {
-   "nct": "NCT07109219",
-   "title": "Study of AZD4512 Monotherapy or in Combination With Anticancer Agents in Participants With Acute Lymphoblastic Leukemia",
-   "phase": "Phase 1/Phase 2",
-   "status": "모집 중",
-   "sponsor": "AstraZeneca",
-   "conditions": [
-    "B-cell Acute Lymphoblastic Leukemia (B-ALL)"
-   ],
-   "interventions": [
-    "AZD4512 monotherapy"
-   ],
-   "korea": true,
-   "sites": [
-    {
-     "name": "Research Site",
-     "city": "Seoul"
-    }
-   ],
-   "start": "2025-11-12",
-   "updated": "2026-12-15"
   },
   {
    "nct": "NCT06091865",
@@ -128,6 +106,50 @@
    "updated": "2026-12-15"
   },
   {
+   "nct": "NCT07109219",
+   "title": "Study of AZD4512 Monotherapy or in Combination With Anticancer Agents in Participants With Acute Lymphoblastic Leukemia",
+   "phase": "Phase 1/Phase 2",
+   "status": "모집 중",
+   "sponsor": "AstraZeneca",
+   "conditions": [
+    "B-cell Acute Lymphoblastic Leukemia (B-ALL)"
+   ],
+   "interventions": [
+    "AZD4512 monotherapy"
+   ],
+   "korea": true,
+   "sites": [
+    {
+     "name": "Research Site",
+     "city": "Seoul"
+    }
+   ],
+   "start": "2025-11-12",
+   "updated": "2026-12-15"
+  },
+  {
+   "nct": "NCT05358379",
+   "title": "A Study to Investigate THT140, in Subjects With Advanced Solid Tumors and Lymphoma",
+   "phase": "Phase 1/Phase 2",
+   "status": "모집 중",
+   "sponsor": "Tethra Biosciences Inc.",
+   "conditions": [
+    "Solid Tumor, Adult Lymphoma"
+   ],
+   "interventions": [
+    "THT140"
+   ],
+   "korea": true,
+   "sites": [
+    {
+     "name": "Seoul National University Hospital",
+     "city": "Seoul"
+    }
+   ],
+   "start": "2022-04-14",
+   "updated": "2026-12-14"
+  },
+  {
    "nct": "NCT07519772",
    "title": "A Clinical Study of MK-1045 in People With Non-Hodgkin Lymphoma (MK-1045-008)",
    "phase": "Phase 1/Phase 2",
@@ -156,25 +178,58 @@
    "updated": "2026-12-14"
   },
   {
-   "nct": "NCT05358379",
-   "title": "A Study to Investigate THT140, in Subjects With Advanced Solid Tumors and Lymphoma",
-   "phase": "Phase 1/Phase 2",
+   "nct": "NCT06717347",
+   "title": "A Study to Evaluate Zilovertamab Vedotin (MK-2140) Combination With Rituximab Plus Cyclophosphamide, Doxorubicin, and Prednisone (R-CHP) Versus Rituximab Plus Cyclophosphamide, Doxorubicin, Vincristine, and Prednisone (R-CHOP) in Participants With Previously Untreated DLBCL (MK-2140-010)",
+   "phase": "Phase 3",
    "status": "모집 중",
-   "sponsor": "Tethra Biosciences Inc.",
+   "sponsor": "Merck Sharp & Dohme LLC",
    "conditions": [
-    "Solid Tumor, Adult Lymphoma"
+    "Diffuse Large B-Cell Lymphoma"
    ],
    "interventions": [
-    "THT140"
+    "Zilovertamab vedotin",
+    "Rituximab",
+    "Cyclophosphamide",
+    "Doxorubicin",
+    "Rituximab Biosimilar",
+    "Prednisone",
+    "Prednisolone",
+    "Vincristine",
+    "Rescue medication",
+    "Methylprednisolone"
    ],
    "korea": true,
    "sites": [
     {
-     "name": "Seoul National University Hospital",
+     "name": "National Cancer Center- Center for Hemotologic malignancy ( Site 3806)",
+     "city": "Goyang-si"
+    },
+    {
+     "name": "Pusan National University Hospital ( Site 3804)",
+     "city": "Busan"
+    },
+    {
+     "name": "Chungnam National University Hospital ( Site 3801)",
+     "city": "Daejeon"
+    },
+    {
+     "name": "Severance Hospital, Yonsei University Health System ( Site 3802)",
+     "city": "Seoul"
+    },
+    {
+     "name": "Asan Medical Center ( Site 3803)",
+     "city": "Seoul"
+    },
+    {
+     "name": "Samsung Medical Center ( Site 3807)",
+     "city": "Seoul"
+    },
+    {
+     "name": "St.Mary's H., Youido ( Site 3805)",
      "city": "Seoul"
     }
    ],
-   "start": "2022-04-14",
+   "start": "2025-01-27",
    "updated": "2026-12-14"
   },
   {
@@ -264,61 +319,6 @@
    "updated": "2026-12-14"
   },
   {
-   "nct": "NCT06717347",
-   "title": "A Study to Evaluate Zilovertamab Vedotin (MK-2140) Combination With Rituximab Plus Cyclophosphamide, Doxorubicin, and Prednisone (R-CHP) Versus Rituximab Plus Cyclophosphamide, Doxorubicin, Vincristine, and Prednisone (R-CHOP) in Participants With Previously Untreated DLBCL (MK-2140-010)",
-   "phase": "Phase 3",
-   "status": "모집 중",
-   "sponsor": "Merck Sharp & Dohme LLC",
-   "conditions": [
-    "Diffuse Large B-Cell Lymphoma"
-   ],
-   "interventions": [
-    "Zilovertamab vedotin",
-    "Rituximab",
-    "Cyclophosphamide",
-    "Doxorubicin",
-    "Rituximab Biosimilar",
-    "Prednisone",
-    "Prednisolone",
-    "Vincristine",
-    "Rescue medication",
-    "Methylprednisolone"
-   ],
-   "korea": true,
-   "sites": [
-    {
-     "name": "National Cancer Center- Center for Hemotologic malignancy ( Site 3806)",
-     "city": "Goyang-si"
-    },
-    {
-     "name": "Pusan National University Hospital ( Site 3804)",
-     "city": "Busan"
-    },
-    {
-     "name": "Chungnam National University Hospital ( Site 3801)",
-     "city": "Daejeon"
-    },
-    {
-     "name": "Severance Hospital, Yonsei University Health System ( Site 3802)",
-     "city": "Seoul"
-    },
-    {
-     "name": "Asan Medical Center ( Site 3803)",
-     "city": "Seoul"
-    },
-    {
-     "name": "Samsung Medical Center ( Site 3807)",
-     "city": "Seoul"
-    },
-    {
-     "name": "St.Mary's H., Youido ( Site 3805)",
-     "city": "Seoul"
-    }
-   ],
-   "start": "2025-01-27",
-   "updated": "2026-12-14"
-  },
-  {
    "nct": "NCT05139017",
    "title": "A Study of Zilovertamab Vedotin (MK-2140) in Combination With Standard of Care in Participants With Relapsed or Refractory Diffuse Large B-Cell Lymphoma (rrDLBCL) (MK-2140-003)",
    "phase": "Phase 2/Phase 3",
@@ -349,6 +349,41 @@
    ],
    "start": "2022-01-14",
    "updated": "2026-12-14"
+  },
+  {
+   "nct": "NCT06090539",
+   "title": "A Study to Assess BMS-986458 Alone and in Combination With Anti-lymphoma Agents in Participants With Non-Hodgkin Lymphomas",
+   "phase": "Phase 1/Phase 2",
+   "status": "모집 중",
+   "sponsor": "Bristol-Myers Squibb",
+   "conditions": [
+    "Non-Hodgkin Lymphoma"
+   ],
+   "interventions": [
+    "BMS-986458",
+    "Rituximab",
+    "Glofitamab/Obinutuzumab",
+    "Mosunetuzumab",
+    "Epcoritamab",
+    "Golcadomide"
+   ],
+   "korea": true,
+   "sites": [
+    {
+     "name": "Local Institution - 0077",
+     "city": "Seoul"
+    },
+    {
+     "name": "Local Institution - 0123",
+     "city": "Seoul"
+    },
+    {
+     "name": "Asan Medical Center",
+     "city": "Seoul"
+    }
+   ],
+   "start": "2023-12-29",
+   "updated": "2026-12-10"
   },
   {
    "nct": "NCT06765109",
@@ -395,41 +430,6 @@
    "updated": "2026-12-10"
   },
   {
-   "nct": "NCT06090539",
-   "title": "A Study to Assess BMS-986458 Alone and in Combination With Anti-lymphoma Agents in Participants With Non-Hodgkin Lymphomas",
-   "phase": "Phase 1/Phase 2",
-   "status": "모집 중",
-   "sponsor": "Bristol-Myers Squibb",
-   "conditions": [
-    "Non-Hodgkin Lymphoma"
-   ],
-   "interventions": [
-    "BMS-986458",
-    "Rituximab",
-    "Glofitamab/Obinutuzumab",
-    "Mosunetuzumab",
-    "Epcoritamab",
-    "Golcadomide"
-   ],
-   "korea": true,
-   "sites": [
-    {
-     "name": "Local Institution - 0077",
-     "city": "Seoul"
-    },
-    {
-     "name": "Local Institution - 0123",
-     "city": "Seoul"
-    },
-    {
-     "name": "Asan Medical Center",
-     "city": "Seoul"
-    }
-   ],
-   "start": "2023-12-29",
-   "updated": "2026-12-10"
-  },
-  {
    "nct": "NCT07215585",
    "title": "AZD0486 1L Therapy for Elderly or Unfit Participants With LBCL",
    "phase": "Phase 3",
@@ -451,51 +451,6 @@
    ],
    "start": "2025-11-11",
    "updated": "2026-12-09"
-  },
-  {
-   "nct": "NCT05006716",
-   "title": "A Dose-Escalation and Expansion Study of Tacabrutideg (BGB-16673) in Participants With B-Cell Malignancies",
-   "phase": "Phase 1/Phase 2",
-   "status": "모집 중",
-   "sponsor": "BeOne Medicines",
-   "conditions": [
-    "B-cell Malignancy",
-    "Marginal Zone Lymphoma",
-    "Follicular Lymphoma",
-    "Non-Hodgkin Lymphoma"
-   ],
-   "interventions": [
-    "Tacabrutideg"
-   ],
-   "korea": true,
-   "sites": [
-    {
-     "name": "Pusan National University Hospital",
-     "city": "Seogu"
-    },
-    {
-     "name": "Samsung Medical Center",
-     "city": "GangnamGu"
-    },
-    {
-     "name": "The Catholic University of Korea, Seoul St Marys Hospital",
-     "city": "SeochoGu"
-    },
-    {
-     "name": "Severance Hospital Yonsei University Health System",
-     "city": "SeodaemunGu"
-    },
-    {
-     "name": "Seoul National University Hospital",
-     "city": "Seoul"
-    },
-    {
-     "name": "Asan Medical Center",
-     "city": "SongpaGu"
-    }
-   ],
-   "start": "2021-09-13",
-   "updated": "2026-12-08"
   },
   {
    "nct": "NCT07155226",
@@ -565,55 +520,81 @@
    "updated": "2026-12-08"
   },
   {
-   "nct": "NCT07123454",
-   "title": "A Phase I/II Study of AZD4512 Monotherapy or in Combination With Anticancer Agents in Participants With Relapsed/Refractory B-cell Non-Hodgkin Lymphoma",
+   "nct": "NCT05006716",
+   "title": "A Dose-Escalation and Expansion Study of Tacabrutideg (BGB-16673) in Participants With B-Cell Malignancies",
    "phase": "Phase 1/Phase 2",
    "status": "모집 중",
-   "sponsor": "AstraZeneca",
+   "sponsor": "BeOne Medicines",
    "conditions": [
-    "B-cell Non-Hodgkin Lymphoma"
+    "B-cell Malignancy",
+    "Marginal Zone Lymphoma",
+    "Follicular Lymphoma",
+    "Non-Hodgkin Lymphoma"
    ],
    "interventions": [
-    "AZD4512",
-    "Surovatamig"
+    "Tacabrutideg"
    ],
    "korea": true,
    "sites": [
     {
-     "name": "Research Site",
-     "city": "Seoul"
-    }
-   ],
-   "start": "2025-09-24",
-   "updated": "2026-12-07"
-  },
-  {
-   "nct": "NCT04728893",
-   "title": "Efficacy and Safety of Nemtabrutinib (MK-1026) in Participants With Hematologic Malignancies (MK-1026-003)",
-   "phase": "Phase 2",
-   "status": "모집 중",
-   "sponsor": "Merck Sharp & Dohme LLC",
-   "conditions": [
-    "Hematologic Malignancies",
-    "Waldenstroms Macroglobulinaemia",
-    "Non-Hodgkins Lymphoma",
-    "Chronic Lymphocytic Leukaemia"
-   ],
-   "interventions": [
-    "Nemtabrutinib"
-   ],
-   "korea": true,
-   "sites": [
+     "name": "Pusan National University Hospital",
+     "city": "Seogu"
+    },
     {
-     "name": "Severance Hospital Yonsei University Health System ( Site 2201)",
+     "name": "Samsung Medical Center",
+     "city": "GangnamGu"
+    },
+    {
+     "name": "The Catholic University of Korea, Seoul St Marys Hospital",
+     "city": "SeochoGu"
+    },
+    {
+     "name": "Severance Hospital Yonsei University Health System",
+     "city": "SeodaemunGu"
+    },
+    {
+     "name": "Seoul National University Hospital",
      "city": "Seoul"
     },
     {
-     "name": "Samsung Medical Center ( Site 2200)",
+     "name": "Asan Medical Center",
+     "city": "SongpaGu"
+    }
+   ],
+   "start": "2021-09-13",
+   "updated": "2026-12-08"
+  },
+  {
+   "nct": "NCT06806033",
+   "title": "Evaluate Optimization of CRS Profile for Glofit Monotherapy and Glofit+GemOx in R/R Aggressive B-NHL",
+   "phase": "Phase 2",
+   "status": "모집 중",
+   "sponsor": "Hoffmann-La Roche",
+   "conditions": [
+    "Relapsed or Refractory Aggressive B-Cell Non-Hodgkins Lymphoma"
+   ],
+   "interventions": [
+    "Obinutuzumab",
+    "Glofitamab",
+    "Gemcitabine",
+    "Oxaliplatin"
+   ],
+   "korea": true,
+   "sites": [
+    {
+     "name": "Seoul National University Bundang Hospital",
+     "city": "Seongnam-si"
+    },
+    {
+     "name": "Seoul National University Hospital",
+     "city": "Seoul"
+    },
+    {
+     "name": "Asan Medical Center",
      "city": "Seoul"
     }
    ],
-   "start": "2021-04-05",
+   "start": "2025-03-05",
    "updated": "2026-12-07"
   },
   {
@@ -671,36 +652,32 @@
    "updated": "2026-12-07"
   },
   {
-   "nct": "NCT06806033",
-   "title": "Evaluate Optimization of CRS Profile for Glofit Monotherapy and Glofit+GemOx in R/R Aggressive B-NHL",
+   "nct": "NCT04728893",
+   "title": "Efficacy and Safety of Nemtabrutinib (MK-1026) in Participants With Hematologic Malignancies (MK-1026-003)",
    "phase": "Phase 2",
    "status": "모집 중",
-   "sponsor": "Hoffmann-La Roche",
+   "sponsor": "Merck Sharp & Dohme LLC",
    "conditions": [
-    "Relapsed or Refractory Aggressive B-Cell Non-Hodgkins Lymphoma"
+    "Hematologic Malignancies",
+    "Waldenstroms Macroglobulinaemia",
+    "Non-Hodgkins Lymphoma",
+    "Chronic Lymphocytic Leukaemia"
    ],
    "interventions": [
-    "Obinutuzumab",
-    "Glofitamab",
-    "Gemcitabine",
-    "Oxaliplatin"
+    "Nemtabrutinib"
    ],
    "korea": true,
    "sites": [
     {
-     "name": "Seoul National University Bundang Hospital",
-     "city": "Seongnam-si"
-    },
-    {
-     "name": "Seoul National University Hospital",
+     "name": "Severance Hospital Yonsei University Health System ( Site 2201)",
      "city": "Seoul"
     },
     {
-     "name": "Asan Medical Center",
+     "name": "Samsung Medical Center ( Site 2200)",
      "city": "Seoul"
     }
    ],
-   "start": "2025-03-05",
+   "start": "2021-04-05",
    "updated": "2026-12-07"
   },
   {
@@ -736,19 +713,42 @@
    "updated": "2026-12-07"
   },
   {
-   "nct": "NCT05091424",
-   "title": "A Study Evaluating the Safety, Efficacy, and Pharmacokinetics of Mosunetuzumab and a Combined Regimen of Mosunetuzumab and Venetoclax in Participants With Relapsed or Refractory Chronic Lymphocytic Leukemia",
-   "phase": "Phase 1",
+   "nct": "NCT07123454",
+   "title": "A Phase I/II Study of AZD4512 Monotherapy or in Combination With Anticancer Agents in Participants With Relapsed/Refractory B-cell Non-Hodgkin Lymphoma",
+   "phase": "Phase 1/Phase 2",
    "status": "모집 중",
-   "sponsor": "Hoffmann-La Roche",
+   "sponsor": "AstraZeneca",
    "conditions": [
-    "Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma"
+    "B-cell Non-Hodgkin Lymphoma"
    ],
    "interventions": [
-    "Mosunetuzumab",
-    "Tocilizumab",
-    "Venetoclax",
-    "Rituximab"
+    "AZD4512",
+    "Surovatamig"
+   ],
+   "korea": true,
+   "sites": [
+    {
+     "name": "Research Site",
+     "city": "Seoul"
+    }
+   ],
+   "start": "2025-09-24",
+   "updated": "2026-12-07"
+  },
+  {
+   "nct": "NCT07101328",
+   "title": "A Study of LY4152199 in Participants With Previously Treated B-cell Malignancies (BAF_FRontier-1 )",
+   "phase": "Phase 1",
+   "status": "모집 중",
+   "sponsor": "Eli Lilly and Company",
+   "conditions": [
+    "Lymphoma, Non-Hodgkin",
+    "B-cell Lymphoma",
+    "Lymphoma, Large B-Cell, Diffuse",
+    "Lymphoma, Follicular"
+   ],
+   "interventions": [
+    "LY4152199 - IV"
    ],
    "korea": true,
    "sites": [
@@ -757,15 +757,49 @@
      "city": "Seoul"
     },
     {
-     "name": "Seoul St Mary's Hospital",
-     "city": "Seoul"
-    },
-    {
-     "name": "Yeouido St. Mary's Hospital",
+     "name": "Asan Medical Center",
      "city": "Seoul"
     }
    ],
-   "start": "2022-03-07",
+   "start": "2026-05-28",
+   "updated": "2026-12-04"
+  },
+  {
+   "nct": "NCT05254743",
+   "title": "A Study of Pirtobrutinib (LOXO-305) Versus Ibrutinib in Participants With Chronic Lymphocytic Leukemia (CLL)/Small Lymphocytic Lymphoma (SLL)",
+   "phase": "Phase 3",
+   "status": "모집 중",
+   "sponsor": "Loxo Oncology, Inc.",
+   "conditions": [
+    "Chronic Lymphocytic Leukemia",
+    "Leukemia, Lymphocytic",
+    "Leukemia, B-cell",
+    "Small Lymphocytic Lymphoma"
+   ],
+   "interventions": [
+    "Pirtobrutinib",
+    "Ibrutinib"
+   ],
+   "korea": true,
+   "sites": [
+    {
+     "name": "Inje Univ Busan Paik Hospital",
+     "city": "Busan"
+    },
+    {
+     "name": "The Catholic University of Korea-Seoul St. Mary's Hospital",
+     "city": "Seocho-Gu"
+    },
+    {
+     "name": "Seoul National University Hospital",
+     "city": "Seoul"
+    },
+    {
+     "name": "Samsung Medical Center",
+     "city": "Seoul"
+    }
+   ],
+   "start": "2022-07-22",
    "updated": "2026-12-04"
   },
   {
@@ -881,19 +915,19 @@
    "updated": "2026-12-04"
   },
   {
-   "nct": "NCT07101328",
-   "title": "A Study of LY4152199 in Participants With Previously Treated B-cell Malignancies (BAF_FRontier-1 )",
+   "nct": "NCT05091424",
+   "title": "A Study Evaluating the Safety, Efficacy, and Pharmacokinetics of Mosunetuzumab and a Combined Regimen of Mosunetuzumab and Venetoclax in Participants With Relapsed or Refractory Chronic Lymphocytic Leukemia",
    "phase": "Phase 1",
    "status": "모집 중",
-   "sponsor": "Eli Lilly and Company",
+   "sponsor": "Hoffmann-La Roche",
    "conditions": [
-    "Lymphoma, Non-Hodgkin",
-    "B-cell Lymphoma",
-    "Lymphoma, Large B-Cell, Diffuse",
-    "Lymphoma, Follicular"
+    "Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma"
    ],
    "interventions": [
-    "LY4152199 - IV"
+    "Mosunetuzumab",
+    "Tocilizumab",
+    "Venetoclax",
+    "Rituximab"
    ],
    "korea": true,
    "sites": [
@@ -902,49 +936,15 @@
      "city": "Seoul"
     },
     {
-     "name": "Asan Medical Center",
+     "name": "Seoul St Mary's Hospital",
+     "city": "Seoul"
+    },
+    {
+     "name": "Yeouido St. Mary's Hospital",
      "city": "Seoul"
     }
    ],
-   "start": "2026-05-28",
-   "updated": "2026-12-04"
-  },
-  {
-   "nct": "NCT05254743",
-   "title": "A Study of Pirtobrutinib (LOXO-305) Versus Ibrutinib in Participants With Chronic Lymphocytic Leukemia (CLL)/Small Lymphocytic Lymphoma (SLL)",
-   "phase": "Phase 3",
-   "status": "모집 중",
-   "sponsor": "Loxo Oncology, Inc.",
-   "conditions": [
-    "Chronic Lymphocytic Leukemia",
-    "Leukemia, Lymphocytic",
-    "Leukemia, B-cell",
-    "Small Lymphocytic Lymphoma"
-   ],
-   "interventions": [
-    "Pirtobrutinib",
-    "Ibrutinib"
-   ],
-   "korea": true,
-   "sites": [
-    {
-     "name": "Inje Univ Busan Paik Hospital",
-     "city": "Busan"
-    },
-    {
-     "name": "The Catholic University of Korea-Seoul St. Mary's Hospital",
-     "city": "Seocho-Gu"
-    },
-    {
-     "name": "Seoul National University Hospital",
-     "city": "Seoul"
-    },
-    {
-     "name": "Samsung Medical Center",
-     "city": "Seoul"
-    }
-   ],
-   "start": "2022-07-22",
+   "start": "2022-03-07",
    "updated": "2026-12-04"
   },
   {
@@ -1218,63 +1218,6 @@
    "updated": "2026-11-27"
   },
   {
-   "nct": "NCT06500273",
-   "title": "Consolidation of First-Line MRD+ Remission With Cema-cel in Patients With LBCL",
-   "phase": "Phase 2",
-   "status": "모집 중",
-   "sponsor": "Allogene Therapeutics",
-   "conditions": [
-    "Large B-cell Lymphoma"
-   ],
-   "interventions": [
-    "cemacabtagene ansegedleucel",
-    "Fludarabine",
-    "Cyclophosphamide",
-    "Foresight CLARITY™ IUO MRD test, powered by PhasED-Seq™"
-   ],
-   "korea": true,
-   "sites": [
-    {
-     "name": "Pusan National University Hospital",
-     "city": "Seogu"
-    },
-    {
-     "name": "National Cancer Center",
-     "city": "Goyang-si"
-    },
-    {
-     "name": "Ajou University Hospital",
-     "city": "Suwon"
-    },
-    {
-     "name": "Chonnam National University, Hwasun Hospital",
-     "city": "Hwasun"
-    },
-    {
-     "name": "Seoul National University",
-     "city": "Seoul"
-    },
-    {
-     "name": "Severance Hospital, Yonsei University Health System",
-     "city": "Seoul"
-    },
-    {
-     "name": "Asan Medical Center",
-     "city": "Seoul"
-    },
-    {
-     "name": "Samsung Medical Center",
-     "city": "Seoul"
-    },
-    {
-     "name": "The Catholic University of Korea, Yeouido St. Mary's Hospital",
-     "city": "Seoul"
-    }
-   ],
-   "start": "2024-06-18",
-   "updated": "2026-11-25"
-  },
-  {
    "nct": "NCT05952024",
    "title": "Study of Acalabrutinib and Rituximab in Untreated Elderly and/or Frail Patients With DLBCL",
    "phase": "Phase 2",
@@ -1349,6 +1292,63 @@
     }
    ],
    "start": "2026-12-30",
+   "updated": "2026-11-25"
+  },
+  {
+   "nct": "NCT06500273",
+   "title": "Consolidation of First-Line MRD+ Remission With Cema-cel in Patients With LBCL",
+   "phase": "Phase 2",
+   "status": "모집 중",
+   "sponsor": "Allogene Therapeutics",
+   "conditions": [
+    "Large B-cell Lymphoma"
+   ],
+   "interventions": [
+    "cemacabtagene ansegedleucel",
+    "Fludarabine",
+    "Cyclophosphamide",
+    "Foresight CLARITY™ IUO MRD test, powered by PhasED-Seq™"
+   ],
+   "korea": true,
+   "sites": [
+    {
+     "name": "Pusan National University Hospital",
+     "city": "Seogu"
+    },
+    {
+     "name": "National Cancer Center",
+     "city": "Goyang-si"
+    },
+    {
+     "name": "Ajou University Hospital",
+     "city": "Suwon"
+    },
+    {
+     "name": "Chonnam National University, Hwasun Hospital",
+     "city": "Hwasun"
+    },
+    {
+     "name": "Seoul National University",
+     "city": "Seoul"
+    },
+    {
+     "name": "Severance Hospital, Yonsei University Health System",
+     "city": "Seoul"
+    },
+    {
+     "name": "Asan Medical Center",
+     "city": "Seoul"
+    },
+    {
+     "name": "Samsung Medical Center",
+     "city": "Seoul"
+    },
+    {
+     "name": "The Catholic University of Korea, Yeouido St. Mary's Hospital",
+     "city": "Seoul"
+    }
+   ],
+   "start": "2024-06-18",
    "updated": "2026-11-25"
   },
   {
@@ -1664,28 +1664,6 @@
    "updated": "2026-10-29"
   },
   {
-   "nct": "NCT06137118",
-   "title": "AZD0486 as Monotherapy in B-cell Acute Lymphoblastic Leukaemia",
-   "phase": "Phase 1/Phase 2",
-   "status": "모집 중",
-   "sponsor": "AstraZeneca",
-   "conditions": [
-    "B-cell Acute Lymphoblastic Leukemia (B-ALL)"
-   ],
-   "interventions": [
-    "Surovatamig"
-   ],
-   "korea": true,
-   "sites": [
-    {
-     "name": "Research Site",
-     "city": "Seoul"
-    }
-   ],
-   "start": "2023-12-29",
-   "updated": "2026-10-13"
-  },
-  {
    "nct": "NCT06137144",
    "title": "AZD3470 as Monotherapy or in Combination With Anticancer Agent(s) in Participants With Haematologic Malignancies.",
    "phase": "Phase 1/Phase 2",
@@ -1734,6 +1712,28 @@
    "updated": "2026-10-13"
   },
   {
+   "nct": "NCT06137118",
+   "title": "AZD0486 as Monotherapy in B-cell Acute Lymphoblastic Leukaemia",
+   "phase": "Phase 1/Phase 2",
+   "status": "모집 중",
+   "sponsor": "AstraZeneca",
+   "conditions": [
+    "B-cell Acute Lymphoblastic Leukemia (B-ALL)"
+   ],
+   "interventions": [
+    "Surovatamig"
+   ],
+   "korea": true,
+   "sites": [
+    {
+     "name": "Research Site",
+     "city": "Seoul"
+    }
+   ],
+   "start": "2023-12-29",
+   "updated": "2026-10-13"
+  },
+  {
    "nct": "NCT06454149",
    "title": "Cohort Study for Gastric MALT Lymphoma",
    "phase": "",
@@ -1764,43 +1764,6 @@
    "updated": "2026-09-28"
   },
   {
-   "nct": "NCT04094610",
-   "title": "A Study of Repotrectinib in Pediatric and Young Adult Subjects Harboring ALK, ROS1, OR NTRK1-3 Alterations",
-   "phase": "Phase 1/Phase 2",
-   "status": "모집 중",
-   "sponsor": "Turning Point Therapeutics, Inc.",
-   "conditions": [
-    "Locally Advanced Solid Tumors",
-    "Metastatic Solid Tumors",
-    "Lymphoma",
-    "Primary CNS Tumors"
-   ],
-   "interventions": [
-    "Oral repotrectinib (TPX-0005)"
-   ],
-   "korea": true,
-   "sites": [
-    {
-     "name": "Local Institution - 6303",
-     "city": "Seoul"
-    },
-    {
-     "name": "Seoul National University Hospital",
-     "city": "Seoul"
-    },
-    {
-     "name": "Asan Medical Center",
-     "city": "Seoul"
-    },
-    {
-     "name": "Local Institution - 6304",
-     "city": "Seoul"
-    }
-   ],
-   "start": "2020-03-12",
-   "updated": "2026-09-25"
-  },
-  {
    "nct": "NCT06784752",
    "title": "Study to Evaluate the Efficacy and Safety of [177Lu]Lu-DOTA-TATE in Patients With Grade 1 and Grade 2 Advanced GEP-NET",
    "phase": "Phase 3",
@@ -1823,60 +1786,6 @@
    ],
    "start": "2025-05-30",
    "updated": "2026-09-11"
-  },
-  {
-   "nct": "NCT06184009",
-   "title": "Treatment of Newly Diagnosed High Risk Pediatric Acute Lymphoblastic Leukemia",
-   "phase": "Phase 2",
-   "status": "모집 중",
-   "sponsor": "Jae Wook Lee",
-   "conditions": [
-    "Pediatric Acute Lymphoblastic Leukemia"
-   ],
-   "interventions": [
-    "ALL, High risk"
-   ],
-   "korea": true,
-   "sites": [
-    {
-     "name": "Seoul National University Hospital",
-     "city": "Seoul"
-    },
-    {
-     "name": "Samsung Medical Center",
-     "city": "Seoul"
-    },
-    {
-     "name": "Inha University Hospital",
-     "city": "Incheon"
-    },
-    {
-     "name": "Korea University Anam Hospital",
-     "city": "Seoul"
-    },
-    {
-     "name": "Severance Hospital",
-     "city": "Seoul"
-    },
-    {
-     "name": "Asan Medical Center",
-     "city": "Seoul"
-    },
-    {
-     "name": "Seoul saint Mary's Hospital",
-     "city": "Seoul"
-    },
-    {
-     "name": "Ajou University Hospital",
-     "city": "Suwon"
-    },
-    {
-     "name": "Pusan National University Yangsan Hospital",
-     "city": "Yangsan"
-    }
-   ],
-   "start": "2024-08-10",
-   "updated": "2026-07-29"
   },
   {
    "nct": "NCT06257394",
@@ -1935,6 +1844,60 @@
     }
    ],
    "start": "2024-10-20",
+   "updated": "2026-07-29"
+  },
+  {
+   "nct": "NCT06184009",
+   "title": "Treatment of Newly Diagnosed High Risk Pediatric Acute Lymphoblastic Leukemia",
+   "phase": "Phase 2",
+   "status": "모집 중",
+   "sponsor": "Jae Wook Lee",
+   "conditions": [
+    "Pediatric Acute Lymphoblastic Leukemia"
+   ],
+   "interventions": [
+    "ALL, High risk"
+   ],
+   "korea": true,
+   "sites": [
+    {
+     "name": "Seoul National University Hospital",
+     "city": "Seoul"
+    },
+    {
+     "name": "Samsung Medical Center",
+     "city": "Seoul"
+    },
+    {
+     "name": "Inha University Hospital",
+     "city": "Incheon"
+    },
+    {
+     "name": "Korea University Anam Hospital",
+     "city": "Seoul"
+    },
+    {
+     "name": "Severance Hospital",
+     "city": "Seoul"
+    },
+    {
+     "name": "Asan Medical Center",
+     "city": "Seoul"
+    },
+    {
+     "name": "Seoul saint Mary's Hospital",
+     "city": "Seoul"
+    },
+    {
+     "name": "Ajou University Hospital",
+     "city": "Suwon"
+    },
+    {
+     "name": "Pusan National University Yangsan Hospital",
+     "city": "Yangsan"
+    }
+   ],
+   "start": "2024-08-10",
    "updated": "2026-07-29"
   },
   {
@@ -2246,6 +2209,28 @@
    "updated": "2026-04-23"
   },
   {
+   "nct": "NCT04627753",
+   "title": "Study of Lenalidomide/Rituximab Maintenance for Transplantation Ineligible Patients With PCNSL.",
+   "phase": "Phase 2",
+   "status": "모집 중",
+   "sponsor": "Kim, Seok Jin",
+   "conditions": [
+    "Primary CNS Lymphoma"
+   ],
+   "interventions": [
+    "Rituximab, lenalidomide"
+   ],
+   "korea": true,
+   "sites": [
+    {
+     "name": "Samsung Medical Center",
+     "city": "Seoul"
+    }
+   ],
+   "start": "2020-11-02",
+   "updated": "2026-04-23"
+  },
+  {
    "nct": "NCT05245656",
    "title": "A Study Comparing Rituximab/Bendamustin(RB) Alternating With Rituximab/Bendamustin/Cytarabin(RBAC) With RB Therapy in Elderly Patients With Mentle Cell Lymphoma",
    "phase": "Phase 2",
@@ -2266,28 +2251,6 @@
     }
    ],
    "start": "2022-10-18",
-   "updated": "2026-04-23"
-  },
-  {
-   "nct": "NCT04627753",
-   "title": "Study of Lenalidomide/Rituximab Maintenance for Transplantation Ineligible Patients With PCNSL.",
-   "phase": "Phase 2",
-   "status": "모집 중",
-   "sponsor": "Kim, Seok Jin",
-   "conditions": [
-    "Primary CNS Lymphoma"
-   ],
-   "interventions": [
-    "Rituximab, lenalidomide"
-   ],
-   "korea": true,
-   "sites": [
-    {
-     "name": "Samsung Medical Center",
-     "city": "Seoul"
-    }
-   ],
-   "start": "2020-11-02",
    "updated": "2026-04-23"
   },
   {
